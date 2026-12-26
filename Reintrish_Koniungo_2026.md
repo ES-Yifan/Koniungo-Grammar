@@ -64,7 +64,7 @@
 
 2.4.1 If an argument begins directly with `y/ey/yu/ye/u/e + l(i/y/iy) + <space>` (`<preceding argument and its trailing y> + ul/el` or `<verb and its trailing y/u/e> + l`), then that argument is treated as a complement and does not occupy the standard case-filling sequence mentioned in 2.1.  `(y)ul` is followed by a complement corresponding to the preceding argument, while `(y)el` is followed by a complement of the successing argument. `(y)el A yul B` is equivalent to passing a keyword argument `(A=B)`.  A complement itself can take further complements by adding another `yul` after a `yul...` that is already a complement. 
 
-2.4.2 `-liy` (often written briefly as `-li`, sometimes even as `-l`) denotes a 'be/become'-type complement, and `-ly` (abbreviated to `-l`) denotes an 'then-do'-type complement. Except that in `lyl/lel` and in keyword arguments the `-l` means `-li(y)`, `-l` in other cases means `-ly` by default.
+2.4.2 `-liy` (often written briefly as `-li`, sometimes even as `-l`) denotes a 'be/become'-type complement, and `-ly` (abbreviated to `-l`) denotes a 'then-do'-type complement. Except that in `lyl/lel` and in keyword arguments the `-l` means `-li(y)`, `-l` in other cases means `-ly` by default.
 
 2.5. If an argument is passed as `ty` and only `ty`, it indicates that this argument is skipped – it can be anything and we do not care – but it still occupies the slot. If the case occupied by `t` is the outermost ergative among all arguments, we can usually understand it as 'equivalent to not having been passed'.
 
@@ -87,14 +87,13 @@
 
 2.8. If, among the arguments of a heavy verb, there are no further arguments after a `(y)el` complement before closure by `o / end-of-sentence` (or an `eyl` complement in a light verb), that complement is treated as a complement of the topic. Alternatively, a `(y)ul` at the very front of a heavy verb's argument sequence (or `-yl` in a light verb) is defined as always indicating a complement of the topic.
 
-2.9. Combining 2.7 and 2.8, it follows that in phrases formed by `N1 N2eo` or `N1 N2eyl`, `N1` serves as the first absolutive; in `N1 N2uo` or `N1 N2yl`, `N1` serves as the first ergative.
+2.9. Combining 2.7 and 2.8, it follows that in phrases formed by `N1 N2eo` or `N1 N2eyl`, `N1` serves as the first absolutive; in `N1 N2uo` or `N1 N2yl`, `N1` serves as the first ergative. `N1 N2(e)y` with no argument is seen the same as `N1 N2` in the semantics of the genitive. 
 
 2.10. When `No` forms an `N` and serves as a genitive, it plays a role similar to an adverbial, though syntactically it remains a noun. `No + u/y/e/ey` indicates that the following argument has 'ablative' semantics (in this language, meaning that the entity in that case moves away / disappears / is removed / is negated because of the action represented by `N`). (Verbs nominalised via `-o` must form `-oro + u/y/e/ey` to express the above meaning.)
 
 2.11. Although the capacity for infinitely many arguments is reserved, most words only have one or two absolutives. Words can generally be used with only absolutive arguments supplied, and when there is no ergative (or when the sole ergative is equivalent to `t`), they behave like the middle voice. If a word receives more absolutives than defined, the additional absolutives semantically express 'then-do'-type complements (and can still take stacked complements), with no syntactic effect, as if temporarily extending the meaning of the absolutive. Arguments can also be freely added via 'keyword arguments'.
 
 
-*`N1 N2y` with no argument is seen the same as `N1 N2` in the sematics of the genitive.    
 *A 'then-do' type complement means: the constituent the complement refers to, in a 'as a result' manner, acts as a topic of the phrase inside the complement as a whole.*   
 *In rules 2.5 – end of Chapter 2, the `-ul/el/yl` notation also takes `-liy/li/ly` complements into account, as they are structuraly the same if considering its impact on other cases.*
 
@@ -260,7 +259,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 ### 9. Lists
 
 9.1. There are two ways to construct a list:
-- `N1ćy N2ćy ... N_last ly` (expressing genitive semantics towards the following constituent) or `N1ćy N2ćy ... N_last (y)` (forming an argument of a higher-level heavy verb, or appearing at sentence end). `lu N1ćy N2ćy ... N_last (l)yo` can package the entire list into a single noun so it can serve as a whole to form a genitive (without affecting percolation). To add `-u/e` to the list as a whole, one must form `leu N1ćy N2ćy ... N_last yu/ye`.
+- `N1ćy N2ćy ... N_last ly` (expressing genitive semantics towards the following constituent) or `N1ćy N2ćy ... N_last (y)` (forming an argument of a higher-level heavy verb, or appearing at sentence end). `lu N1ćy N2ćy ... N_last yo` can package the entire list into a single noun so it can serve as a whole to form a genitive (without affecting percolation). To add `-u/e` to the list as a whole, one must form `leu N1ćy N2ćy ... N_last yu/ye`.
 - `ćeu X1yeu X2yeu ... X_last yU(y) / yo` (`yU(y)` expresses verbal semantics towards the following constituent; `yo` indicates nominalisation of the whole without affecting percolation).
 
 9.2. `Nćy` is defined as: inspect the outermost verb record in its argument's return value; if it is `-l`, build a list with that outermost verb as the last item and add the list item `N`; if it is `-ć`, continue adding list items; otherwise, build a list with the following unit as a whole as the last item. To make an argument whose outermost verb is `-l` serve as a whole as the last item of the list, the final `ćy` must use `ću`.
@@ -293,7 +292,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 10.2. `nü` is the negation percolator `P_N`, attached after a noun, whose discharger is `zućyu/gućyu`. `nü` turns the entire sentence branch (an item in a `ćy`-list) negative, and emphasises that the preceding noun is the focus of negation (meaning the source of negation most likely lies there, though not guaranteed).
 
-10.3. Expressions like 'merely' and 'only' contain not only an affirmative component, but also the negation of other things. In this language, an affirmative word cannot negate the existence of other things, so this negation must be indicated explicitly. The full form for 'only `N`' is `N lu loćy hininü lyo` (structure: `lu...yo` acts on the entire `ćy`-list structure; one branch of this list is the placeholder `lo`, and the other is `hini+nü` ['not ... not']). It is almost always written in brief form as `ćinin`.
+10.3. Expressions like 'merely' and 'only' contain not only an affirmative component, but also the negation of other things. In this language, an affirmative word cannot negate the existence of other things, so this negation must be indicated explicitly. The full form for 'only `N`' is `N lu loćy hininü yo` (structure: `lu...yo` acts on the entire `ćy`-list structure; one branch of this list is the placeholder `lo`, and the other is `hini+nü` ['not ... not']). It is almost always written in brief form as `ćinin`.
 
 10.4. The ablative can often express implicit negation; for example, `forp` means 'ban / prohibition', and `forpoy` means 'prohibit / forbid'. The first argument of `Nou` denotes the thing eliminated or moved away, and the second argument denotes another thing used to replace it in that action. In fact, `nou/noy` itself originates from the ablative. `nou A yu B` means 'not `A`, but `B`'.
 
