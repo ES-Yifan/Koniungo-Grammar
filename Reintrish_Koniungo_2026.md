@@ -28,7 +28,7 @@
 
 1.2. `Ny` forms a `V`. `y` is the primitive verb.
 
-1.3. In `V1V2`, `V2` is an argument of `V1`. When an `N` serves as an argument, it must be written as `Ny`. When there are multiple `V`s, they obey right-associativity. When `V` receives an argument, it returns (combined semantics of `V` and the argument, {contained percolated features}, `V` itself), where the third element is used only by a few special words (currently only `ly/ćy`) to construct list/genitive sequences with a 'pseudo-left-associativity' property.
+1.3. In `V1V2`, `V2` is an argument of `V1`. When an `N` serves as an argument, it must be written as `Ny`. When there are multiple `V`s, they obey right-associativity. When `V` receives an argument, it returns (combined semantics of `V` and the argument, {contained percolated features}, `V` itself), where the third element is used only by a few special words (currently only `ly/ćy/ćey`) to construct list/genitive sequences with a 'pseudo-left-associativity' property.
 
 1.4. Operations between `N`s take precedence over operations between `V`s.
 
@@ -48,7 +48,7 @@
 
 1.12. By special convention, hereafter `Nuy` is always treated as macro-expanded to `Neoy`. (does not affect `-yuy`.)
 
-1.13. `Ho U/y` and `HYyo` (excluding `No U/y`) mean the `H` reopens its scope, but the existence of `o` may have other effects, so it is different from `Hy`.
+1.13. `Ho U/y` and `HYyo U/y` (excluding `No U/y`) mean the `H` reopens its scope, but the existence of `o` may have other effects, so it is different from `Hy`.
 
 
 ---
@@ -94,6 +94,7 @@
 2.11. Although the capacity for infinitely many arguments is reserved, most words only have one or two absolutives. Words can generally be used with only absolutive arguments supplied, and when there is no ergative (or when the sole ergative is equivalent to `t`), they behave like the middle voice. If a word receives more absolutives than defined, the additional absolutives semantically express 'then-do'-type complements (and can still take stacked complements), with no syntactic effect, as if temporarily extending the meaning of the absolutive. Arguments can also be freely added via 'keyword arguments'.
 
 
+*`N1 N2y` with no argument is seen the same as `N1 N2` in the sematics of the genitive.    
 *A 'then-do' type complement means: the constituent the complement refers to, in a 'as a result' manner, acts as a topic of the phrase inside the complement as a whole.*   
 *In rules 2.5 – end of Chapter 2, the `-ul/el/yl` notation also takes `-liy/li/ly` complements into account, as they are structuraly the same if considering its impact on other cases.*
 
