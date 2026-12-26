@@ -1,0 +1,413 @@
+# Reintrish Language Koniungo (2026 Edition)
+*by Emushi SAKURABA | ver 0.1.1*
+
+
+>**Notation Rules:**  
+>Uppercase letters denote words or phrases; lowercase letters denote specific spellings.  
+>`N`: Noun  
+>`V`: (Light) verb  
+>`H`: Heavy verb  
+>`U`: `u/e`  
+>`A/B/C/...`: Noun phrase  
+>`Xy/Yy/Zy/Wy/Py/Qy...`: Verb phrase ending in `y`, containing no unclosed `u/yu/e/ye`
+
+
+    % LaTeX template formatting:
+    % `...` -> \code{...}. 
+    % Any chunk of letter(s) denote specific spellings in this language must be put inside of \eg{}, including those already inside \code{...}
+    % -... -... -> \begin{numlist} \item ... \item ... \end{numlist}
+
+---
+## MORPHOSYNTAX
+
+### 1. Syntactic Rules
+
+1.0. This is an agglutinative language. The most fundamental part-of-speech is noun `N`. Nouns and verbs generally differ only structurally, not necessarily semantically.
+
+1.1. In `N1N2`, `N1` is the genitive of `N2` (`N2` of `N1`, though it can simultaneously carry broader meanings). `N1N2` as a whole is equivalent to a single `N`. When there are multiple `N`s, they obey left-associativity.
+
+1.2. `Ny` forms a `V`. `y` is the primitive verb.
+
+1.3. In `V1V2`, `V2` is an argument of `V1`. When an `N` serves as an argument, it must be written as `Ny`. When there are multiple `V`s, they obey right-associativity. When `V` receives an argument, it returns (combined semantics of `V` and the argument, {contained percolated features}, `V` itself), where the third element is used only by a few special words (currently only `ly/ćy`) to construct list/genitive sequences with a 'pseudo-left-associativity' property.
+
+1.4. Operations between `N`s take precedence over operations between `V`s.
+
+1.5. Structures of the form `leu XyU` constitute a heavy verb `H_X`. When `X` as a whole is a noun, it is written in brief form as `XU`; thus, a single verb `Ny` can form a heavy verb by changing `y` to `U`.
+
+1.6. `H_X Yy` treats `X` as a unified verb, fills `Yy` as a whole into an argument of `X`, and supports closing the scope after `Yy`; it therefore differs from a light verb. The scope of a heavy verb is closed by `£` and opened by `U`; if `£U` is at the same level as `H`, it can serve as an argument separator. `HYy£U` is also a heavy verb.
+
+1.7. `£` signifies a right parenthesis, though no letter `£` actually exists. Instead, whenever multiple letters belonging to `{u, y, e, o}` are directly adjacent, a `£` is considered to exist between every two adjacent letters, except that no `£` is considered to exist after `o`. If structures like `e£` or `u£` occur in a cluster analysed this way, the parenthesis is treated as closed on the spot. For non-default representations, a space must be added. Below, `£` is omitted according to this rule.
+
+1.8. If two particle sequences parse to the same number of unclosed left parentheses and the same number of unclosed right parentheses respectively, and either both end in `y` or neither ends in `y`, then the two particle sequences are structurally equivalent. A particle closed on the spot is treated as a whole, rather than as having received an empty argument.
+
+1.9. `Uy` is structurally equivalent to a single `y` in a sentence. Semantically, `u` corresponds to `y`, and `e` corresponds to `ey`; structurally, `u` and `e` are identical, and `y`, `ey`, and `uy` are identical.
+
+1.10. `Hy` forms a light verb; `Ho` and `HYyo` form an `N`. Heavy verbs without same-level arguments, such as `leu XyU` and `NU`, are nominalised as `leu Xyo` and `NUo`, respectively. `H0 H1yU` can pass `H1` back as an argument to the higher-level heavy verb. `No` also forms an `N`.
+
+1.11. Unclosed left parentheses automatically close before a full-stop or comma, and unclosed right parentheses close at the beginning of the entire sentence or at a anti-comma (`‘`). The `-y` attached to a noun at the end of a sentence may be omitted.
+
+1.12. By special convention, hereafter `Nuy` is always treated as macro-expanded to `Neoy`. (does not affect `-yuy`.)
+
+1.13. `Ho U/y` and `HYyo` (excluding `No U/y`) mean the `H` reopens its scope, but the existence of `o` may have other effects, so it is different from `Hy`.
+
+
+---
+### 2. Cases
+
+2.0. This is an ergative–absolutive language. For the genitive of a verbal noun without a primitive verb, such as `N1 N2`, `N1` is generally always the absolutive of `N2`. When a noun `N2` without specific definition of arguments becomes a predicate, it generally means '-'s `N2`' or 'do / be done with `N2`' instead of 'is `N2`'.
+
+2.1. `u/y` indicates that the first argument following it is the first absolutive, the second argument (if any) is the second absolutive, and so on; `e/ey` indicates that the first argument following it is the ergative, the second argument (if any) is the first absolutive, and so on. Adding an absolutive to a verb that already has an $n$-th absolutive indicates the $(n+1)$-th absolutive; adding an ergative to a verb that already has an ergative indicates a causative (second ergative), and so on up to the $n$-th ergative. (Immediate closure of a particle does not mean an empty case slot is introduced.)
+
+2.2. In multi-argument constructions, `e` and `u` can be mixed, forming patterns such as `Ne Xyu Yye Zyu Wyu Qyu Pye`. `yu/ye` indicates whether the next case is absolutive or ergative, respectively.
+
+2.3. `ue` and `yue` are structurally equivalent to `u` and `yu`. What follows `H...ue` and `Nue` is a description of the predicate and does not occupy the standard case-filling sequence in 2.1. `Neu` and `Nu/e...yeu` are syntactically similar to `-ue`, except that what follows is an appositive to the predicate, which semantically shares arguments with the predicate.
+
+2.4.1 If an argument begins directly with `y/ey/yu/ye/u/e + l(i/y/iy) + <space>` (`<preceding argument and its trailing y> + ul/el` or `<verb and its trailing y/u/e> + l`), then that argument is treated as a complement and does not occupy the standard case-filling sequence mentioned in 2.1.  `(y)ul` is followed by a complement corresponding to the preceding argument, while `(y)el` is followed by a complement of the successing argument. `(y)el A yul B` is equivalent to passing a keyword argument `(A=B)`.  A complement itself can take further complements by adding another `yul` after a `yul...` that is already a complement. 
+
+2.4.2 `-liy` (often written briefly as `-li`, sometimes even as `-l`) denotes a 'be/become'-type complement, and `-ly` (abbreviated to `-l`) denotes an 'then-do'-type complement. Except that in `lyl/lel` and in keyword argument the `-l` means `-li(y)`, `-l` in other cases means `-ly` by default.
+
+2.5. If an argument is passed as `ty` and only `ty`, it indicates that this argument is skipped – it can be anything and we do not care – but it still occupies the slot. If the case occupied by `t` is the outermost ergative among all arguments, we can usually understand it as 'equivalent to not having been passed'.
+
+2.6. For light verbs of the form `N1N2y/N1N2ey` and heavy verbs of the form `N1N2U` or `N1leuXyU`, the genitive `N1` is called the topic `T` of that (light/heavy) verb. The segmentation of `N1N2` is usually (but not necessarily) required such that `N2` is indivisible. When there is no `N1`, or in rigorous analysis that does not allow segmentation ambiguity, the topic is treated as `t`. `T` can *double-as* an argument of a light/heavy verb.
+
+2.7.1. For heavy verbs closed in the `Ho` manner:
+- If the final `U` of `H` is `e`, `yu Ty` is filled in as the last argument of `H` and occupies the case.
+- If the final `U` of `H` is `u`, `ye Ty` is filled in as the last argument of `H` and occupies the case.
+
+2.7.2. For heavy verbs closed in the `H...yo / end-of-sentence` manner:
+- If `H...yo / end-of-sentence` already includes an absolutive argument, the semantic effect of `T` doubling-as a argument is as if filling in `ye Ty` as the last argument of `H`, without occupying the case.
+- If `H...yo / end-of-sentence` does not include an absolutive argument, but includes at least one ergative argument, the semantic effect of `T` doubling-as a argument is as if filling in `yu Ty` as the last argument of `H`, without occupying the case.
+- If `H...yo / end-of-sentence` includes neither an absolutive argument nor an ergative argument, the semantic effect of `T` is limited solely to the topic itself; it neither doubles-as nor occupies any case.
+
+2.7.3. For light verbs, an `Hy` ending in `-yuy(l)` or an `Ny` whose following argument is not a complement, is evaluated for topic-filling behaviour as 'first normally passing an argument via `yu(l)/u`, then being closed by `yo / end-of-sentence`'. Similarly, an `Hy` ending in `-yey(l)` or an `Ney` whose following argument is not a complement is evaluated for topic-filling behaviour as 'first normally passing an argument via `ye(l)/e`, then being closed by `yo / end-of-sentence`'.
+
+2.7.4. `Nyl` is evaluated for topic-filling behaviour as 'first normally passing a complement via `ul`, then being closed by `uo/yuo`'. Similarly, `Neyl` is evaluated for topic-filling behaviour as 'first normally passing a complement via `el`, then being closed by `eo/yeo`'.
+
+*In the items above, 'argument / absolutive argument / ergative argument' all refer to arguments at the same level as `H`. 'Occupying' a case means: when the heavy verb is reopened after being closed, its subsequent arguments can no longer fill that case.*
+
+2.8. If, among the arguments of a heavy verb, there are no further arguments after a `(y)el` complement before closure by `o / end-of-sentence` (or an `eyl` complement in a light verb), that complement is treated as a complement of the topic. Alternatively, a `(y)ul` at the very front of a heavy verb's argument sequence (or `-yl` in a light verb) is defined as always indicating a complement of the topic.
+
+2.9. Combining 2.7 and 2.8, it follows that in phrases formed by `N1 N2eo` or `N1 N2eyl`, `N1` serves as the first absolutive; in `N1 N2uo` or `N1 N2yl`, `N1` serves as the first ergative.
+
+2.10. When `No` forms an `N` and serves as a genitive, it plays a role similar to an adverbial, though syntactically it remains a noun. `No + u/y/e/ey` indicates that the following argument has 'ablative' semantics (in this language, meaning that the entity in that case moves away / disappears / is removed / is negated because of the action represented by `N`). (Verbs nominalised via `-o` must form `-oro + u/y/e/ey` to express the above meaning.)
+
+2.11. Although the capacity for infinitely many arguments is reserved, most words only have one or two absolutives. Words can generally be used with only absolutive arguments supplied, and when there is no ergative (or when the sole ergative is equivalent to `t`), they behave like the middle voice. If a word receives more absolutives than defined, the additional absolutives semantically express 'then-do'-type complements (and can still take stacked complements), with no syntactic effect, as if temporarily extending the meaning of the absolutive. Arguments can also be freely added via 'keyword arguments'.
+
+
+*A 'then-do' type complement means: the constituent the complement refers to, in a 'as a result' manner, acts as a topic of the phrase inside the complement as a whole*
+*In rules 2.5 – end of Chapter 2, the `-ul/el/yl` notation also takes `-liy/li/ly` complements into account, as they are structuraly the same if considering its impact on other cases.*
+
+---
+### 3. Copula Operator and Pipe Operators
+
+3.0. `l` is the nominal core that forms the copula. `d/x/j` are called 'pipe operators'.
+
+3.1. Semantically, `ly/lu` means 'exist in', 'be at', 'do / be done', or '-'s'; `dy/du` means 'do'; `dey/de` means 'be done'; `xy/xu/xey/xe` means 'be forced to / unfortunately do (or be done)'; `jy/ju/jey/je` means 'do to oneself'.
+
+3.2. The words `d`, `x`, and `j` do not conform to the case-filling rules or genitives' doubling-as rules of the previous chapter. Besides, as `ly` (as well as `ćy/ćey` to be mentioned below) has a special effect on following arguments, its actual result may differ from applying `lu/ću/će` to the same arguments.
+
+---
+
+3.3. `l` is a more fundamental operator. It typically forms structures such as `(T) leu Xyu/ye Yyu/ye...` and `(T) le Pyeu Xyu/ye Qyu/ye`, where `X` is the verb-core, and `yu/ye Y`, `e P`, `yu/ye Q`, along with any further `ye/yu` added afterwards, pass arguments to the verb-core as if the verb-core and `l` formed a single whole. The absolutive, ergative, and topic mentioned above are all the absolutive, ergative, and topic of the verb-core as a whole (the verb-core internally may have its own absolutive, ergative, or topic, but `lu/le` always affects the absolutive, ergative, or genitive of the whole). The usage `le Pyeu X` is equivalent to placing the ergative `P` before the verb-core `X`.
+
+3.4. In forming heavy verbs, the `leu XyU` construction is introduced primarily to treat an `N1yN2y` structure as a whole acting upon following arguments (simply changing the last `y` to `U` causes many problems, such as nominalising only `N2y` upon nominalisation). `N1N2y` can also use `T leu N1N2yu/ye` to treat `N1N2` as a whole and attach an overall topic to it, without facing the segmentation ambiguity of `TN1N2`.
+
+3.5.1. In `N ly V`, `N` is the topic of `l` and can be used to express the genitive/topic of `V` as a whole (for exceptions, see the next item), semantically similar to `N leu Vyo`, without suffering from the restriction of noun left-contraction; `N` can often semantically serve as the ergative/absolutive of `V` as a whole. `A ley Xy` means 'the genitive/topic of something done by / related to `X` as a whole is `A`'; `A ley ...` is frequently repurposed to express 'a topic that does not double-as an ergative or absolutive'.
+
+3.5.2. The strict definition of `ly` is: inspect the outermost verb record in its argument's return value; if the outermost verb is another `A ly`, introduce a whole-level genitive on the outermost verb of its argument as a whole (otherwise, operate on the whole as usual). If there are already multiple layers of `Nly`, subsequent genitive relations are updated synchronously. Thus, `Aly Bly Cly V` forms a pseudo-left-associativity (similar to `(((A)(B))(C))(V)`). Therefore, if `V = N0ly V0` in the previous item, it cannot receive the whole-unit operation. By contrast, `lu` lacks the ability to access its argument's outermost verb; `ley` can access it, but ignores it; therefore, the latter two always denote an operation on the whole.
+
+3.6. `lyl/leyl` and `lul` are the light and heavy verbs connecting the topic of `l` with its `be/become` complement – that is, the copula in the usual sense. `lyl` and `leyl` have basically the same meaning (there is little difference between 'exist, then' and 'be existed-in, then'), and the shorter `lyl` is generally used. The inversion of `lyl/leyl` is `A lyl/leyl B -> lel B ye/yu A`.
+
+---
+
+3.7. For the pipe particle `d`, the following brief forms are permitted:
+- `A deu Xyeo-u/e ... -> A de Xyu/ye ...`;
+- `A deu Xyuo-u/e ... -> A du Xyu/ye ...`.
+
+The first case following `du/de` is always the verb-core (called the 'zeroth case'), and the topic of `d` always serves as the next ergative / outer first ergative of the verb-core as a whole (`du`) or the next absolutive / outer first absolutive of the verb-core as a whole (`de`). Although any `ye/yu` added afterwards is also passed to the verb-core, it does not cause semantic drift of the topic as in ordinary genitive assignment.
+
+3.8. `A dey X(y)` means that `A` 'is acted upon by `X`', treating `A` as the absolutive of `X` as a whole. In `A de Xyu/ye ...`, `A` fills the next absolutive / outer first absolutive of `X`, and subsequent `yu` starts from the next case following `A`; the ergative is unaffected by `A`'s presence. `A dy X(y)` means that `A` 'does `X`', treating `A` as the ergative of `X` as a whole. In `A du Xye/yu ...`, `A` serves as the next ergative / outer first ergative of `X`, and any `ye` added afterwards follows after it; the absolutive is unaffected by `A`'s presence.
+
+3.9. `j` has the same syntax as `d`. Although the semantics of `j` indicate that the participants of the first ergative and the first absolutive are identical, this does not mean both arguments are filled simultaneously in syntax. The first `ye` after `je` still indicates the first ergative, and the first `yu` after `ju` still indicates the first absolutive. This is mainly to express that having the same participant semantically in both cases does not mean the two arguments are completely identical, as well as to reserve an argument indicating the mode/pattern for later list constructions expressing actions upon oneself. `jyl` can mean 'do by oneself / on one's own'.
+
+3.10. `x` has the same syntax as `d`, except that semantically it carries an 'adversative / involuntary' nuance, usually expressing doing something or having something done involuntarily or unfortunately. `xyl` can syntactically and trivially express 'do while suffering / do as a victim'.
+
+---
+
+3.11. The standard nominalised SVO (EVA) sentence pattern is `N_E N_V u N_A yo`, and the standard SOV (EAV) sentence pattern is `N_E du/lu N_A (ly/dey) Vo`. However, there are many other ways to express these.
+
+3.12. A freer basic sentence pattern is `leu Aly Bly ... Xy Yy ... Zyu/ye Wyu/ye ... P(yo C)`, where the sentence-initial `leu` may be omitted. This allows sentences composed solely of `Ny`-form verbs without `Nu/Ne` forms, and `leu` can be added as needed as a standalone left parenthesis (even resembling *that* in English subordinate clauses). However, this usage does not completely replace `Nu/Ne`.
+
+3.13. Adding `deo` after `T` indicates that `T` always doubles-as the first absolutive (forming a complement of the first absolutive if duplicated by a subsequent argument); adding `duo` indicates that it doubles-as the first ergative (forming a complement of the first ergative if duplicated by a subsequent argument); adding `lo` restores `T` to the original meaning of a topic, without specifying whether and which case it doubles-as. In such cases, if the verb's closure requires occupying a case different from the one specified by the above suffixes, `t` is treated as occupying the required case. Note: `du` and `de` can force same-level `ye/yu` constituents following them to bypass the ergative/absolutive forcibly occupied by the topic (because they have a built-in underlying closing effect), whereas `duo` and `deo` only control the genitive and do not have the ability to force the following verb to alter argument assignment. Therefore, when using `duo/deo`, both the topic and a following argument may represent the same case; in such instances, the genitive often represents a 'be / become'-type complement corresponding to that following case.
+
+3.14. In 2.7.2, if the topic causes a content word to double-as but not occupy – a certain case, and the closed verb is opened again, the argument that re-occupies that case represents a complement of that content word. (As in 3.13, the later-arriving element represents the complement, though the order of the topic and the argument differs in these two examples.)
+
+3.15. `N1 lo N2` and `N1 N2` are similar in both meaning and syntax, but adding `lo` serves to emphasise the '... 's ...' meaning (without having any syntactic segmentation function). A `lo` with no preceding noun defaults to referring to the genitive of the higher-level verb (loosely speaking).
+
+
+*The overall first ergative/absolutive of a compound verb is often equivalent or approximately equivalent to the next ergative/absolutive that its final verb would take. The overall second and higher ergatives/absolutives follow by analogy.*  
+*When forming a pseudo-left-associativity, only light verbs can perform the pseudo-left-associativity function on following arguments. In addition, when the next verb is a heavy verb, note that the outermost verb does not necessarily represent the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` acts on `N1lu...o N2y` as a whole.*  
+*Do not overuse `ly` when there is no ambiguity.*
+
+
+---
+## SEMANTIC BASICS
+
+### 4. Noun Classes
+
+4.1. In principle, `N` by itself can only denote a class; only an article + noun can denote an instance. In our language, however, for conciseness, every `N` automatically adds an article when it becomes the genitive or argument of something else. Therefore, we add `hi` after a noun to indicate that it is a class and to input it into the higher level as a class.
+
+4.2. Syntactically, `hi` removes automatic instantiation from the preceding noun as a whole and is called the 'anti-article'. When `hi` attaches to a non-single-letter noun, it is often shortened to `-i`.
+
+4.4. When a word containing `hi/i` is followed by another noun without `hi/i`, or by `vo/ro/to/so`, `zu...yo`, etc., it becomes instantiated.
+
+4.5. `N1i N2` denotes an `N2` belonging to `N1`. `N1i N2i` denotes intersection. `Ahiu Bhiyu Chiyo(i)` denotes the union of `A`, `B`, and `C`.
+
+4.6. `Nhin` returns a noun meaning 'something that is not `N`' (`N1hini N2` means 'an `N2` that is not `N1`').
+
+4.7. If a class is to be instantiated as an instance different from a current entity of the same name, it can end in `-io`. For example, 'a new sun' is expressed as `sori novio` or `novz sorio` (`sor`: sun; `nov`: something new).
+
+4.8. When a class `Ni` in put in a 'be/become' complement, it means 'is a `N`'.
+
+
+---
+### 5. Person, Reference, and Tense/Aspect
+
+5.1. Relative person and relative tense are used. A verb may overlay its arguments with a base layer of person and tense.
+
+5.2. `v` means 'have'; `r` means 'be at / in'; `s` means 'towards' (abstract 'towards', whereas `ś` denotes physical 'towards'); `t` means 'about' / 'a matter of ...'.
+
+5.3. `vay/ray/say/tay` respectively impart a past, present, future, or temporally-neutral colouring to their arguments.
+
+5.4. The nouns `vo/ro/so/to` denote proximal, medial, distal, and wildcard reference, respectively.
+
+5.5. The nouns `vao/rao/sao/tao` denote perfective (completed), progressive (ongoing), prospective (preparatory), and 'merely proposed', respectively.
+
+5.6. The verbs `vy/ry/sy/ty` carry both their original basic meanings and their aspectual meanings. `bay` means 'be able to / can'. These tense/aspect verbs do not automatically indicate that the 'subject' of the next verb is the same as that of the tense/aspect verb; to carry it over, `lo` is often inserted between the two verbs. (In fact, `-l/-ly` are more oftenly used, since ascpects are low-key complements of those physical directions).
+
+5.7. `mi` is the first-person pronoun, `ria` is the second-person pronoun, and `sio` is the third-person pronoun. `milir` denotes the first-person plural, `vilir` denotes the first-and-second-person (inclusive) plural, `rialir` denotes the second-person plural, and `siolir` denotes the third-person plural.
+
+5.8. `vi` is a pronoun dedicated to imperative sentences.
+
+5.9. A common noun placed before a proper noun or pronoun acts as an appositive.
+
+5.10. Because pronouns use relative reference, the same pronoun in different verb layers does not necessarily refer to the same entity. `lo + <pronoun>` can be used to carry over the reference from the previous layer. In colloquial speech, two pronouns can also be used consecutively, such as `sovo/siomi` in reported speech.
+
+5.11. Tenses and aspects can have addition. Such as `vaysay` (would), `sayvy` (will have done), etc.
+
+5.12. `k` denotes entry into or switching of tense/aspect (`ky` denotes the ingressive/inchoative punctual aspect of an action, e.g., `kyvy`: 'become completed'), and can also denote the boundary of a physical region.
+
+5.13. In this language, the outermost tense is not marked unless necessary. 
+
+5.14. `mil/vil/rial/siol` indicates a trivial noun meaning 'person from us(exc.)/us(inc.)/you(plu.)/them'. `mili/vili/riali/sioli` hence forms a class.
+
+---
+### 6. Other Usages
+
+6.1. Numerals are generally placed after nouns so that in the form `N1 + <numeral> + N2` it is clear that the numeral acts only on `N1`. Cardinal numerals are `Ni + <numeral>` (`i` is often omitted), and ordinal numerals are `N + ro/so + <numeral>`. The classifier construction is `<classifier/counter> + <numeral> + N`. Rules not used in formal/strict language: when a numeral is at the very front of a noun phrase, it applies to the entire noun phrase.
+
+6.2. Prepositional roots must take `-ry/-sy/-ty/-śy/-oy` to be transitive in a 'relative to' manner. Directly adding `-y` usually cannot express a relative relation.
+
+6.3. `A anry/anoy B` means '`A` is inside `B`', and `A ēxry/ēxoy B` means '`A` is outside `B`'. Standalone `A ēx` and `A an` mean '`A` is outside / inside'. To express 'the outside / inside of `A`', one needs to use `ēxry A` and `anry A`; to use a noun phrase, one needs to use `A re-ēxyo` and `A re-anyo`, or `ēxru Ayo` and `anru Ayo`. `då` means below/downward and `sop` means above/upward, with similar usage. (Note: `dåruz` means 'upper / above', and `sopruz` means 'lower / below' – the presence of `-uz` reverses the meaning.)
+
+
+---
+### 7. Punctuation
+
+7.1. The end of a complete sentence can only be a full-stop.
+
+7.2. In this language, the question mark `?` and exclamation mark `!` are equivalent to light verbs, do not serve to segment sentences, and are placed at the beginning of an interrogative sentence or interrogative clause.
+
+7.3. Regarding 1.11, we consider full-stops and commas to have an inexhaustible supply of right parentheses. However, additional constituents may follow after a comma.
+
+7.4. The comma in this language functions more like a parenthesis closer. For ordinary rhythmic pause markers, en-dashes (between words) and hyphens (within words) are used; neither of these two symbols has any effect on structure.  
+
+7.5. There is also a anti-comma `‘` that can pair with a comma; when paired as `‘...,`, the comma closes only the unclosed parentheses within the paired region without affecting anything before the anti-comma, effectively making `‘...,` form a nominal whole. Double anti-commas and double commas form quotation marks: `‘‘...,,`. However, using commas to close parentheses is generally not recommended.
+
+
+---
+## FEATURE PERCOLATION
+
+For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a `P_F` marker, the head of that constituent carries the `P_F` marker, and the head of that head likewise carries `P_F`, so that all outer heads continue to carry `P_F` until it is acted upon by a discharger (denoted `D_F`) as a head.
+
+---
+### 8. Interrogatives
+
+8.1. `his` and `hü` are interrogative percolators `P_Q`, whose discharger `D_Q` is the action of `z/g/f/?` on an absolutive. Something marked by `his` cancels its `his` marker and participates in the meaning when it becomes an absolutive (not an ergative) of `z/g/f/?`.
+
+8.2. Special (wh-) questions use `his`; polar (yes–no) questions and alternative questions use `hü`. Moreover, `his` and `hü` can be discharged simultaneously. An alternative question is simply a sentence that uses multiple `hü`s.
+
+8.3. `his/hü/nü` is generally placed after the noun under discussion. If `his` is preceded by a noun, it means 'what kind of `<noun>` / which `<noun>`' (querying an instance from the class represented by the preceding noun); if there is no preceding noun, it means 'what'.
+
+8.4. `his/hü` forms restrictive clauses together with `z`, such as `zu ... his ... yo` or `his ... z`. The absolutive of `z` is the condition to be satisfied, and the ergative of `z` is the thing being restricted. `z` may lack an ergative.
+
+8.5. `g/f` and `z` are syntactically identical, but semantically different. `g` denotes non-restrictive modification of an instance, whereas `z` denotes restriction of a class. `fu/fy` means 'when'. `z` finds an instance within a class, whereas `fu` finds a segment along an instance's worldline. `f/g` may also lack an ergative.
+
+8.6. The ergative of `z` generally takes `Ni`, because restriction operates on a class, even though this `-i` is almost always omitted. A noun preceding `his` always represents a class and does not need an extra `hi`. `f` and `g` take an instance as their ergative most of the time. `f` and `g` may also take `Ni` as their ergative, but this has no effect on restricting the class.
+
+8.7. If `z` has multiple absolutives, it means finding an ergative for which the conjunction (AND) of those absolutives holds. If `g` has multiple absolutives, it means finding an ergative for which the disjunction (OR) of those absolutives holds. Multiple absolutives of `f`: `A fu B yu C yu D yo E` means 'if `A` satisfies 'if (if `B`, then `C`), then `D`', then `AE` holds'.
+
+8.8. If a phrase ending in `z` is placed directly before a noun, that `z`-phrase is considered a pre-modifier of the noun. (Segmentation ambiguity also exists for the noun after `z`; in this case, `zey/ze` or `zly/zlu` can be used to indicate that everything following is what is being restricted.) Special rule: in `H...hisyoz`, if `z` is followed by a noun, it can be written in brief form as `H...z` (omitting both `his` and the right parenthesis), as if `z` itself contained the right parenthesis in this case (structurally, `z` in this situation can be treated as `o`). Examples include configurations such as `u/e...yz`, `Nuz`, and `Nez`. In `Nu Xyz M`, the `his` corresponding to `M` serves as an argument of `X` itself, whereas in `Nu Xyuz M`, it serves as the next argument of `N`.
+
+8.9. In particular, if there is no `his` inside `zu/gu ... yo`, `his` defaults to being just before the final `yo`. If there is no `his` inside `fu .. yo`, it symply means the ergative of `f` does not correspond to a constituent in `fu .. yo`.
+
+8.10. In pre-modifying `-z` modifiers, one generally tries to use constituent inversion to form the pattern in 8.8 so as to avoid an explicit `his`.
+
+8.11. `lyl/lul + zu ...` and similar constructs can be used as lambda calculus.
+
+---
+### 9. Lists
+
+9.1. There are two ways to construct a list:
+- `N1ćy N2ćy ... N_last ly` (expressing genitive semantics towards the following constituent) or `N1ćy N2ćy ... N_last (y)` (forming an argument of a higher-level heavy verb, or appearing at sentence end). `lu N1ćy N2ćy ... N_last (l)yo` can package the entire list into a single noun so it can serve as a whole to form a genitive (without affecting percolation). To add `-u/e` to the list as a whole, one must form `leu N1ćy N2ćy ... N_last yu/ye`.
+- `ćeu X1yeu X2yeu ... X_last yU(y) / yo` (`yU(y)` expresses verbal semantics towards the following constituent; `yo` indicates nominalisation of the whole without affecting percolation).
+
+9.2. `Nćy` is defined as: inspect the outermost verb record in its argument's return value; if it is `-l`, build a list with that outermost verb as the last item and add the list item `N`; if it is `-ć`, continue adding list items; otherwise, build a list with the following unit as a whole as the last item. To make an argument whose outermost verb is `-l` serve as a whole as the last item of the list, the final `ćy` must use `ću`.
+
+9.3. A list is a percolator `P_L`. When a list acts as a head upon a non-list, each item acts distributively. Any non-list head acting upon a list also acts distributively on each item and returns a list that continues to carry `P_L`.
+
+9.4. The list discharger `D_L`, the anti-list, has two ways of construction:
+- `N1ćey N2ćey ... N_last (l)y`. The counterpart to `ću` is `će`.
+- `H ćye/yu Xye/yu ćye/yu ...`. The placeholder symbol `ć` inside a `u/e` argument denotes 'fill from list items'. If all remaining positions from a certain item onward are `ćyu/ćye`, one only needs to write a single `ćyu/ćye` as the last formal argument; the `yu/ye` of this formal argument also carries the responsibility of passing in the list. Even if the last argument is not `ć`, one still needs to form `ćyu/ćye` at the end to signal passing in the list. The most common forms are `Nećyu/Nućyu`.
+
+9.5. When neither has discharged or been discharged, when a list becomes an argument of an anti-list, pairwise matching and joining are triggered, and the list structure ceases to exist (aside from verbal argument filling, 'joining' has not yet been defined). When neither has been discharged by another discharger, two list phrases express a parallel relation (if their lengths differ, it indicates 'one item may correspond to multiple items', left to context; disallowed in strict grammar). When neither has discharged another list, two anti-lists meeting span a larger anti-list via Cartesian product. (All lists mentioned above include lists returned after percolating upward distributively.)
+
+9.6. Typically, if a `P_L` is terminated by `Nećyu/Nućyu`, that `P_L` is unpacked to become a series of arguments of that `Ne/Nu`.
+
+9.7. `Nićuo` (written in brief form `Nćo`) denotes a `ćy`-list composed of multiple instances of the same name/kind.
+
+9.8. `<empty genitive> + zućyu` denotes the conjunction (AND) of all list elements; `<empty genitive> + gućyu` denotes the disjunction (OR) of all list elements. A `ćy`-list that remains undischarged at the end of a sentence defaults to 'and'.
+
+9.9. Lists can be used to question multiple things simultaneously, which is the general way to construct alternative questions.
+
+9.10. If `his` appears repeatedly in a special question or on the same list branch within the same `z/g/f/?` layer, it refers to the same entity. To ask about different things simultaneously on the same list branch within the same `z/g/f/?` layer, use `hićis`, `hićas`, `hićos`. If `hićis/hićas/hićos` are used, `z/g/f/?` will return a list, or a list inside the original list.
+
+9.11. If there are multiple nested layers of `z/g/f/?`, and a `his` belonging to an outer layer is placed inside an inner `z/g/f/?`, that `his` must become `lohis`.
+
+
+---
+### 10. Negation
+
+10.1. `noy/nou ...` can express negation of an argument. Essentially, both `hin` and `noy/nou` output the negation of something as a single 'true' whole.
+
+10.2. `nü` is the negation percolator `P_N`, attached after a noun, whose discharger is `zućyu/gućyu`. `nü` turns the entire sentence branch (an item in a `ćy`-list) negative, and emphasises that the preceding noun is the focus of negation (meaning the source of negation most likely lies there, though not guaranteed).
+
+10.3. Expressions like 'merely' and 'only' contain not only an affirmative component, but also the negation of other things. In this language, an affirmative word cannot negate the existence of other things, so this negation must be indicated explicitly. The full form for 'only `N`' is `N lu loćy hininü lyo` (structure: `lu...yo` acts on the entire `ćy`-list structure; one branch of this list is the placeholder `lo`, and the other is `hini+nü` ['not ... not']). It is almost always written in brief form as `ćinin`.
+
+10.4. The ablative can often express implicit negation; for example, `forp` means 'ban / prohibition', and `forpoy` means 'prohibit / forbid'. The first argument of `Nou` denotes the thing eliminated or moved away, and the second argument denotes another thing used to replace it in that action. In fact, `nou/noy` itself originates from the ablative. `nou A yu B` means 'not `A`, but `B`'.
+
+10.5. The effect of `nü` penetrates through `noy/nou`. `noy A ly B nü` means 'It is false that `A` did not do `B`, and what `A` did not do is most likely non-`B`'.
+
+10.6. Multiple occurrences of `nü` on the same branch before discharge denote a single negation with multiple foci.
+
+
+---
+## USAGE
+
+### 11. Notes to the Previous Sections
+
+11.1. `hi/i` may be omitted before `vo/ro/to/so` and `z`. (This actually stems from two different equivalent interpretations: intersecting first and then instantiating; or instantiating as usual while taking apposition into account.)
+
+11.2. `fu his`, `zu his`, and `gu his` (when directly adjacent) can be written in brief form as `fus`, `zus`, and `gus`. Their `y`-versions work analogously: `fys/zys/gys`.
+
+11.3. The construction `N1z N2` is allowed for modifying `N2`, where `N1` does not contain `his`. This usage is common when `N1` denotes 'something with property X' rather than the fact of 'having property X', and one wants to express 'an `N2` with property X'. However, things that can already be expressed with `N1 N2` need not be written as `N1z N2`.
+
+11.4. Adverbial clauses can use `...yue...`, `...yely...`, `...yozus...`, `...yofus...`, `<certain prepositional roots>+u...yu`, `yel...yul...`, and so on. One generally looks for the most concise way.
+
+11.5. `fu...yo` phrases can, but do not have to be placed after a noun; they can actually also form `fu...yo N...`, or even `fu..., N...`. Additionally, `safu/safy` means 'if' (condition in the future), while `vafu/vafy` means conditions in the past. `vafu/vafy + <future tense>`, `safu/safy + <past tense>`, and `rafu/rafy + <any>` can denote subjunctive mood. (Notably, the head of `safu...o` do not have to add extra `say/sao`; same for `vafu`.)
+ 
+11.6. `(lu) N1ćy N2ćy ... N_last yu/ye ćyu/ćye` is permitted, indicating the unpacking and elimination of a list followed by building a new list.
+
+11.7. What follows `ćeu ... yuy` and `leu ... yuy` are arguments that the verb needs to act upon, rather than serving to build lists and genitive sequences the way `ćy/ćey` and `ly` do.
+
+11.8. Pronouns can actually also be understood as percolators that 'discharge at certain specific heads' – for example, personal pronouns discharging at verbs capable of expressing reported speech, `vi` discharging at an exclamation mark, and so on. However, there is generally no need to make it that complicated.
+
+11.9 When restricting pronoun, it is `mil/vil/rial/siol` that should be used as the ergative of `z`.
+
+---
+### 12. Expressions
+
+12.1. `by/bu` means 'exceed in degree'. Comparative sentences commonly use `bećyu Xy ... ćy ...` or `bećyu ... ćy ... ly X` to compare `X`. Comparing an instance with an instance is equivalent to the comparative; comparing an instance with a class indicates that the instance exceeds in degree all instances in that class other than itself; if this instance belongs to the latter class, the expression is equivalent to the superlative (however, forming this sentence does not automatically imply that the instance belongs to that class, which differs from ordinary languages). `b` can also have no compared object: `buo` means 'more ...', `beo` means 'less ...'.
+
+12.2. 'Because' is generally expressed with `gys-cey`. `gys-nävisoy` means 'but', `gys-pacoy` means 'Although'.
+
+12.3. `ve ... yu ...` can express the meaning 'give'.
+
+12.4. `N + ś + y/u` can transitivise a noun. For example, `mor` means 'mouth', and `morśy` means 'eat'. Notably, `Nś` are two words, hence speical constructs such as `l...eu NśyU` and `śU NyU/yo` must be used. (e.g. `śey mory` or `leu morśye` means `be eaten by`)
+
+12.5. Some other basic vocabulary: `c` means 'cause / prompt', `p` means 'force / compel'. `kon` means 'common / together', and `kony/konu` means 'and / with' in the sense of 'together'.
+
+12.6. `vl` is the root meaning 'want / desire', forming e.g. `vly/vlo`, etc. `śuy/śeo/śeo-u` means `should`.
+
+12.7. When `N mo` and `N co` form an ergative, they can express a putative or emphatic causative meaning.
+
+12.8. `griqu ... yel ... (gri) ...` means `the more ..., the more ...`.
+
+12.9. `Nofo` can also mean `when N`, where `N` does not have to include a `his`.
+
+12.10. *The North Wind and the Sun*:
+    Vay Nortven konu Soryo ryl räsɜmy ? vilhis pom buo. Ro tamo ky kälz vēs tɜkuz vakzɜ var. Siolir föty – śuy dixy vilzus frimo cy vakzɜ roy lo vēsyo pom buo. Ky Nortvenly säpomo vennuo. Gys-nävisoy griqu sio ven pomyel vakzɜly majo śany lo vēs. Nortven xy oato dētanoy lo pēt. Posuo ky Sorly kälo lixuo. Vakzɜly brev tamo dētɜkoy lo vēs. Ro cy Nortven xy vērdixy bećyu Sorćy mily pom.
+
+
+---
+### 13. Glossary of Allowed Non-grammatical Omissions and Brief Forms
+
+.
+
+
+---
+## LEXICON
+
+### 14. Orthography and Syllable Rules
+
+Letters allowed to appear in roots:
+
+A Simple vowels: `a e i u(/u/) o(/ɒ/ /ə/)`  
+Ä Complex vowels: `ä(/ai/) å(/au/) ē(/ei/) ü(/y/) ö(/œ/) ɜ(ɜ) ia io iu oa`  
+L Liquids: `l r(/ɹ/) v(/v/, both a liquid and a fricative)`  
+B Plosives: `b p d t g(/g/) k`  
+S Fricatives: `s ś(/ʃ/) j(/ʒ/) x(/x/) h(/h/) f v(/v/, both a liquid and a fricative)`  
+C Affricates: `c(/ts/) ć(/tʃ/)`  
+N Nasals: `m n ʌ(ŋ)`  
+Vowel separator: `q(ʔ)`
+
+Letters generally disallowed in roots:  
+`y (/ɨ/ /j/) z (/z/, /əz/)`
+
+Letters reserved for loanwords: `pf/dz/dj/w`.
+
+Root syllable structure (parentheses indicate optionality):  
+`(L/B/S/C/m/n)+A/Ä+(n/m/r/v/p/t/k/s/j/x/ʌ)`, excluding the `ɜr` combination  
+`(L/B/S/C/m/n)+A+l/r/n/m+p/t/k/s`, excluding the `np/mt/mk/ms` combinations  
+`b/p/s/f/v+l+(A+(n/m/r/v/p/t/k/s/j/x/ʌ))`  
+`b/p/f/g/k/ć/ś/+r+(A+(n/m/r/v/p/t/k/s/j/x/ʌ))`  
+`g/k/s+v+(A+(n/m/r/v/p/t/k/s/j/x/ʌ))`  
+`s+m/n+(A+(n/m/r/v/p/t/k/s/j/x/ʌ))`
+
+*`r/v/m/n` are allowed to form syllable nuclei on their own.*  
+*A small number of words in the root list may violate the rules above, but no further such words are allowed, except for loanwords.*
+
+To prevent confusion with the particles `u/e`: if `u/e` is at the end of a root, it must be written as `uq/eq`. If `u/e` is separated from the end of a root by only one consonant letter and is followed by another vowel, that consonant letter must be doubled, including `q`.
+
+When root vowels of two different syllables meet directly, they must be separated by `q`.
+
+There is also an entirely newly designed script in which each consonant letter relies on stroke-corner shapes to attach vowel markings and adjust pronunciation, stacked within the same syllable like Hangul.
+
+
+---
+### 15. Selected Basic Morphology (Incomplete)
+
+15.1. `an` corresponds to the Latin root *in*, and `ēx` corresponds to the Latin root *ex*. These spatial roots can serve not only as prepositions, but also as prefixes, suffixes, and so on. In addition, `pēx` means 'explode / explosion' and `pan` means 'contract / shrink'; more words of this kind can be formed.
+
+15.2. Some suffixes: adding `-om` after a root means 'a situation/state having this appearance/feeling'. Adding `-or` means 'a concrete thing' (often used to form concrete nouns); for example, many nouns end in `-zor` (`zor` may be written as `zr`). Even when there is no need to emphasise an 'adverbial' or 'concrete thing', consonant-final roots sometimes take `-o/or` for ease of pronunciation, though it is not mandatory. Adding `-im` after a root denotes a 'group / collective'; adding `-ir` denotes the plural (in this language, the plural has only a semantic function, as its syntactic function is replaced by lists; `-ir` is used only when emphasising plurality); adding `-iv` denotes 'repetition / tendency'. Adding `sē` after a root denotes 'the property of ...'. `-ēn` can denote the 'primitive' (elementary unit) of X, and `-oa` can denote the region where X is located. `-ɜ` denotes a person associated with X, often forming `-zɜ`.
+
+15.3. `sä` denotes the extreme of a degree; for example, `smy` means 'be like / resemble', and `säsmy` means 'be identical to'.
+
+15.4. `nä ...` means `not sufficiently` `unsuccessfully`.
+
+15.5. `dē-` means 'in reverse / anti-', `rē-` means 'repeated', `rä-` means 'backwards'. `dēNoy` can have a meaning of 'eliminating the result of `Ny`', often forming the antonym of `Ny`.
+
+---
+### 16. Root List
+
+(See attachment)

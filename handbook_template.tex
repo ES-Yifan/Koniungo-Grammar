@@ -1,0 +1,633 @@
+
+% =============================================================================
+% Two-Column Linguistic / Technical Grammar LaTeX Template
+% Compile with: lualatex (or xelatex) — run twice for cross-references.
+%
+% Required local fonts:
+%   - Body text        : Lexend Light
+%   - Semi-bold / Med  : Lexend (Regular)     -> \textmed{...}
+%   - Bold             : Lexend Bold          -> \textbf{...}
+%   - Example text     : Noto Sans            -> \eg{...}, egblock, \gloss
+%   - Monospace / Code : Source Code Pro      -> \code{...}, codeblock
+% =============================================================================
+
+\documentclass[11pt,a4paper,twocolumn]{article}
+
+% -----------------------------------------------------------------------------
+% 1. Page Geometry & Compact Margins
+% -----------------------------------------------------------------------------
+\usepackage[
+  a4paper,
+  top=11mm,
+  bottom=17mm,
+  left=8mm,
+  right=12mm,
+  columnsep=5.2mm,
+  footskip=9.5mm
+]{geometry}
+
+\usepackage{luacode}
+
+\emergencystretch=3em
+
+\begin{luacode*}
+local hlist_id = node.id("hlist")
+local MAX_STRETCH = 2.0
+luatexbase.add_to_callback("post_linebreak_filter", function(head)
+  for n in node.traverse_id(hlist_id, head) do
+    if n.glue_order == 0 and n.glue_sign == 1 and n.glue_set > MAX_STRETCH then
+      n.glue_sign = 0
+      n.glue_set = 0
+    end
+  end
+  return head
+end, "fallback_ragged_on_loose_lines")
+\end{luacode*}
+
+\usepackage{ragged2e}
+\usepackage{microtype}
+
+% -----------------------------------------------------------------------------
+% 2. Core Packages
+% -----------------------------------------------------------------------------
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{fancyvrb}
+\usepackage{tikz}
+\usepackage{calc}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{etoolbox}
+\usepackage{hyperref}
+\usepackage[skins,breakable,most]{tcolorbox}
+\usepackage{enumitem}
+
+% -----------------------------------------------------------------------------
+% 3. Color Palette
+% -----------------------------------------------------------------------------
+\definecolor{accent}{RGB}{216, 67, 126}       % Magenta/berry for L1 & L3
+\definecolor{accentlight}{RGB}{246, 221, 230} % Soft rose tint for L2 bar
+\colorlet{codebg}{gray!16}      % Light gray code block fill
+\colorlet{codebar}{gray!30}     % Thin left accent bar for code
+\definecolor{ink}{RGB}{13, 13, 13}            % Main body text color
+\definecolor{footergray}{RGB}{160, 160, 160}  % Subtle page footer (1 L / R 1)
+
+\hypersetup{
+  colorlinks = false
+}
+
+% -----------------------------------------------------------------------------
+% 4. Local Fonts (No Fallback)
+%    Note: Lexend has no native italic face, so AutoFakeSlant=0.18 enables
+%    clean oblique italics for \textit{} and \emph{}.
+% -----------------------------------------------------------------------------
+\setmainfont{Lexend Light}[
+  Scale         = 0.90,
+  BoldFont      = {Lexend SemiBold},
+  AutoFakeSlant = 0.3,
+  BoldFeatures  = {AutoFakeSlant=0.18},
+  Ligatures     = TeX
+]
+
+\newfontfamily\lexendmed{Lexend}[
+  Scale         = 0.90,
+  BoldFont      = {Lexend SemiBold},
+  AutoFakeSlant = 0.3,
+  Ligatures     = TeX
+]
+
+\newfontfamily\lexendsemibold{Lexend SemiBold}[
+  Scale         = 0.90,
+  BoldFont      = {Lexend Bold},
+  AutoFakeSlant = 0.3,
+  Ligatures     = TeX
+]
+
+\newfontfamily\lexendbold{Lexend Bold}[
+  Scale         = 0.90,
+  AutoFakeSlant = 0.3,
+  Ligatures     = TeX
+]
+
+\newfontfamily\egfont{Noto Sans}[
+  Scale     = 0.95,
+  Ligatures = TeX
+]
+
+\setmonofont{Source Code Pro}[
+  Scale =  0.95
+]
+
+% Convenience inline font commands
+\newcommand{\textmed}[1]{{\lexendmed #1}}
+\newcommand{\eg}[1]{{\egfont \textit{#1}}}
+\usepackage{luacolor,lua-ul}
+
+\newtcbox{\tcboxcode}{
+  on line,                  % 
+  arc=2.5pt,                %
+  colback=gray!12,          % 
+  colframe=gray!25,         % 
+  boxrule=0.4pt,            % 
+  boxsep=0pt,               % 
+  left=3pt, right=3pt,      % 
+  top=1.5pt, bottom=1.5pt,  % 
+  tcbox raise base,         % 
+  fontupper=\ttfamily % 
+}
+
+\newcommand{\code}[1]{\tcboxcode{\fontsize{10pt}{0pt}\,\vphantom{Ệ}\ttfamily #1\,}}
+% -----------------------------------------------------------------------------
+% 5. Column-Relative Base Indentation & Paragraph Rhythm
+%    Body text & Level 4 indent: \bodyindent
+%    Level 3 indent            : \subsecindent
+%    Level 1 & Level 2 banners : 0pt (full column width)
+% -----------------------------------------------------------------------------
+\newlength{\bodyindent}
+\setlength{\bodyindent}{5mm}
+
+\newlength{\subsecindent}
+\setlength{\subsecindent}{2.5mm}
+
+\newlength{\quoteextraindent}
+\setlength{\quoteextraindent}{3.75mm}
+
+\color{ink}
+\linespread{1.18}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt plus 1pt minus 0.5pt}
+
+% Apply base left indent to all body paragraphs
+\AtBeginDocument{\setlength{\leftskip}{\bodyindent}}
+
+% -----------------------------------------------------------------------------
+% 6. Page Footer ("1 L" on bottom-left, "R 1" on bottom-right)
+% -----------------------------------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[L]{\color{footergray}\fontsize{10.5pt}{10pt}\selectfont \hspace{20pt}\thepage\ L}
+\fancyfoot[R]{\color{footergray}\fontsize{10.5pt}{10pt}\selectfont R\ \thepage \hspace{15pt}}
+
+% -----------------------------------------------------------------------------
+% 7. Automatic Numbering & Cross-Referencing for Headings (4 Levels)
+%    Level 1: \section{...}       -> Magenta banner (1 / TITLE)
+%    Level 2: \subsection{...}    -> Soft pink full-column bar (1.1 Title)
+%    Level 3: \subsubsection{...} -> Magenta indented heading (1.1.1 Title)
+%    Level 4: \paragraph{...}     -> Black body-indented heading (1.1.2.1 Title)
+% -----------------------------------------------------------------------------
+\setcounter{secnumdepth}{4}
+\setcounter{tocdepth}{3}
+
+% Counters for code blocks and examples (reset per Level 1 section)
+\newcounter{codeblock}[section]
+\renewcommand{\thecodeblock}{\thesection-\arabic{codeblock}}
+
+\newcounter{eg}[section]
+\renewcommand{\theeg}{\thesection-\arabic{eg}}
+
+\newcounter{fakeeg}[section]
+\renewcommand{\thefakeeg}{\thesection-\arabic{fakeeg}}
+
+% Cross-reference helper macros
+\newcommand{\coderef}[1]{Code~\ref{#1}}
+\newcommand{\egref}[1]{e.g.~\ref{#1}}
+\newcommand{\fakeegref}[1]{Fake~e.g.~\ref{#1}}
+
+% --- Level 1: Full-column Magenta Banner (\section) ---
+\makeatletter
+
+\newlength{\headtoheadskip}  \setlength{\headtoheadskip}{4pt} 
+\newlength{\bodytoheadskip}  \setlength{\bodytoheadskip}{15pt}
+
+\RenewDocumentCommand{\section}{s o m}{%
+  \par\addvspace{2pt}%
+  \IfBooleanF{#1}{\refstepcounter{section}}%
+  \begingroup
+  \setlength{\leftskip}{0pt}%
+  \setlength{\parskip}{0pt}%
+  \noindent
+  \IfBooleanTF{#1}{%
+    \begin{tikzpicture}
+      \node[
+        fill=accent,
+        text=white,
+        inner xsep=1.5mm,
+        inner ysep=4.5mm,
+        text width=\dimexpr\linewidth-3mm\relax,
+        align=right
+      ] {%
+        \vspace*{4mm}%
+        {\lexendbold\fontsize{22pt}{26pt}\selectfont\MakeUppercase{#3}\par}%
+      };
+    \end{tikzpicture}%
+  }{%
+    \addcontentsline{toc}{section}{\protect\numberline{\thesection}\IfValueTF{#2}{#2}{#3}}%
+    \begin{tikzpicture}
+      \node[
+        fill=accent,
+        text=white,
+        inner xsep=1.5mm,
+        inner ysep=4.5mm,
+        text width=\dimexpr\linewidth-3mm\relax,
+        align=left
+      ] {%
+        {\lexendbold\fontsize{22pt}{26pt}\selectfont\thesection\par}%
+        {\raggedleft\lexendbold\fontsize{22pt}{26pt}\selectfont\MakeUppercase{#3}\par}%
+      };
+    \end{tikzpicture}%
+  }%
+  \par\endgroup
+  \nobreak\vspace{2pt}%
+  \@afterheading
+}
+
+% --- Level 2: Full-column Soft Pink Bar (\subsection) ---
+\RenewDocumentCommand{\subsection}{s o m}{%
+  \par
+  \if@nobreak
+    \vspace{\dimexpr\headtoheadskip-\lastskip\relax}
+  \else
+    \addvspace{\bodytoheadskip+8pt}
+  \fi
+  \IfBooleanF{#1}{\refstepcounter{subsection}}%
+  \begingroup
+  \setlength{\leftskip}{0pt}%
+  \setlength{\parskip}{0pt}%
+  \noindent
+  \IfBooleanTF{#1}{%
+    \colorbox{accentlight}{%
+      \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+        \vspace{3.5pt}%
+        {\lexendmed\fontsize{13.5pt}{16pt}\selectfont\color{ink}%
+          \hspace*{\dimexpr\subsecindent-\fboxsep\relax}#3}%
+        \vspace{3.5pt}%
+      }%
+    }%
+  }{%
+    \addcontentsline{toc}{subsection}{\protect\numberline{\thesubsection}#3}%
+    \colorbox{accentlight}{%
+      \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+        \vspace{3.5pt}%
+        {\lexendmed\fontsize{13.5pt}{16pt}\selectfont\color{ink}%
+          \hspace*{\dimexpr\subsecindent-\fboxsep\relax}\makebox[9.5mm][l]{\thesubsection}#3}%
+        \vspace{3.5pt}%
+      }%
+    }%
+  }%
+  \par\endgroup
+  \nobreak\vspace{9pt}%
+  \@afterheading
+}
+
+% --- Level 3: Magenta Indented Heading (\subsubsection) ---
+\RenewDocumentCommand{\subsubsection}{s o m}{%
+  \par
+  \if@nobreak
+    \vspace{\dimexpr\headtoheadskip-\lastskip\relax-1pt}
+  \else
+    \addvspace{\bodytoheadskip}
+  \fi
+  \IfBooleanF{#1}{\refstepcounter{subsubsection}}%
+  \begingroup
+  \setlength{\leftskip}{\subsecindent}%
+  \setlength{\parskip}{0pt}%
+  \noindent
+  \IfBooleanTF{#1}{%
+    {\lexendsemibold\fontsize{11.5pt}{12.5pt}\selectfont\color{accent}#3}%
+  }{%
+    \addcontentsline{toc}{subsubsection}{{\protect\numberline{\thesubsubsection}#3}}%
+    {\lexendsemibold\fontsize{11.5pt}{12.5pt}\selectfont\color{accent}%
+      \makebox[11mm][l]{\thesubsubsection}{#3}}%
+  }%
+  \par\endgroup
+  \nobreak\vspace{2.3pt}%
+  \@afterheading
+}
+
+
+% --- Level 4: Black Indented Heading (\paragraph) ---
+\newlength{\paraindent}
+\setlength{\paraindent}{5mm}
+
+\RenewDocumentCommand{\paragraph}{s o m}{%
+  \par
+  \if@nobreak
+    \vspace{\dimexpr\headtoheadskip-\lastskip\relax}
+  \else
+    \addvspace{\bodytoheadskip}
+  \fi
+  \IfBooleanF{#1}{\refstepcounter{paragraph}}%
+  \begingroup
+  \setlength{\leftskip}{\paraindent}%
+  \setlength{\parskip}{0pt}%
+  \noindent
+  \IfBooleanTF{#1}{%
+    {\lexendmed\fontsize{11pt}{12pt}\selectfont\color{ink}#3}%
+  }{%
+    \addcontentsline{toc}{paragraph}{\protect\numberline{\theparagraph}#3}%
+    {\lexendmed\fontsize{11pt}{12pt}\selectfont\color{ink}%
+      \makebox[13mm][l]{\theparagraph}#3}%
+  }%
+  \par\endgroup
+  \nobreak\vspace{1pt}%
+  \@afterheading
+}
+
+
+\makeatother
+
+% -----------------------------------------------------------------------------
+% 8. Embedded Code Block Environment (Source Code Pro + Gray Fill + Left Bar)
+%    Usage:
+%      \begin{codeblock}[<label>]{<optional italic caption, or empty {}>}
+%        ... verbatim code (supports Unicode like ō, ɛ, >>) ...
+%      \end{codeblock}
+%      \begin{codeblock*}  (unnumbered, no caption)
+%        ...
+%      \end{codeblock*}
+% -----------------------------------------------------------------------------
+\makeatletter
+\newsavebox{\codeboxcontent}
+\newcommand{\cb@label}{}
+\newcommand{\cb@caption}{}
+\newif\ifcb@numbered
+
+\newenvironment{codeblock}[2][]{%
+  \cb@numberedtrue
+  \def\cb@label{#1}%
+  \def\cb@caption{#2}%
+  \addvspace{8pt}
+  \VerbatimEnvironment
+  \begin{lrbox}{\codeboxcontent}%
+  \begin{minipage}{\dimexpr\linewidth-\bodyindent-12.5pt\relax}%
+  \setlength{\leftskip}{0pt}%
+  \fontsize{10pt}{10pt}\selectfont
+  \begin{Verbatim}[tabsize=4]%
+}{%
+  \end{Verbatim}%
+  \end{minipage}%
+  \end{lrbox}%
+  \par\addvspace{4pt}%
+  \begingroup
+  \setlength{\leftskip}{0pt}%
+  \setlength{\parskip}{0pt}%
+  \noindent\hspace*{\bodyindent}%
+  \begin{tikzpicture}[baseline=(box.base)]
+    \node[
+      fill=codebg,
+      inner xsep=4.5pt,
+      inner ysep=4pt,
+      text width=\dimexpr\linewidth-\bodyindent-12.5pt\relax,
+      align=left
+    ] (box) {\usebox{\codeboxcontent}};
+    \fill[codebar]
+      ([xshift=-3.5pt]box.north west) rectangle ([xshift=1.05pt]box.south west);
+  \end{tikzpicture}%
+  \par\nobreak
+  \ifcb@numbered
+    \refstepcounter{codeblock}%
+    \ifx\cb@label\@empty\else\label{\cb@label}\fi
+    \vspace{1.5pt}%
+    {\setlength{\leftskip}{\bodyindent}\noindent\hfill%
+      \normalfont\itshape\fontsize{9pt}{10pt}\selectfont Code~\thecodeblock\par}%
+    \ifx\cb@caption\@empty\else
+      \vspace{0.5pt}%
+      {\setlength{\leftskip}{\bodyindent}\noindent\hfill%
+        \normalfont\itshape\fontsize{9pt}{10pt}\selectfont \cb@caption\par}%
+    \fi
+  \fi
+  \endgroup
+  \par\addvspace{2pt}%
+}
+
+
+
+\newenvironment{codeblock*}{%
+  \cb@numberedfalse
+  \VerbatimEnvironment
+  \addvspace{8pt}
+  \begin{lrbox}{\codeboxcontent}%
+  \begin{minipage}{\dimexpr\linewidth-\bodyindent-12.5pt\relax}%
+  \setlength{\leftskip}{0pt}%
+  \fontsize{10pt}{10pt}\selectfont
+  \begin{Verbatim}[tabsize=4]%
+}{%
+  \end{Verbatim}%
+  \end{minipage}%
+  \end{lrbox}%
+  \par\addvspace{4pt}%
+  \begingroup
+  \setlength{\leftskip}{0pt}%
+  \setlength{\parskip}{0pt}%
+  \noindent\hspace*{\bodyindent}%
+  \begin{tikzpicture}[baseline=(box.base)]
+    \node[
+      fill=codebg,
+      inner xsep=4.5pt,
+      inner ysep=4pt,
+      text width=\dimexpr\linewidth-\bodyindent-12.5pt\relax,
+      align=left
+    ] (box) {\usebox{\codeboxcontent}};
+    \fill[codebar]
+      ([xshift=-3.5pt]box.north west) rectangle ([xshift=1.5pt]box.south west);
+  \end{tikzpicture}%
+  \par
+  \endgroup \addvspace{4pt}%
+}
+
+\makeatother
+
+
+
+% -----------------------------------------------------------------------------
+% 9. Embedded Example Blocks (Noto Sans) & Above-Word Glossing
+%    Example labels ("e.g. 1-1", "Fake e.g. 1-1") use body font italic.
+%    Usage:
+%      \begin{egblock}[<label>]       -> numbered "e.g. 1-1"
+%      \begin{fakeegblock}[<label>]   -> numbered "Fake e.g. 1-1"
+%      \begin{egblock*}               -> unnumbered standalone example
+%
+%    Gloss macros (inside egblock or standalone):
+%      \egbody{...}                            -> Lexend
+%      \gloss{Teacher}{Lekyzɛ}        -> small gloss above italic word
+%      \nogloss{<Not a CEF>}          -> unglossed segment aligned to baseline
+% -----------------------------------------------------------------------------
+
+\newcommand{\egbody}[1]{{\normalfont #1}}
+
+\newcommand{\gloss}[2]{%
+  \begingroup
+  \begin{tabular}[b]{@{}l@{}}%
+    {\normalfont\fontsize{9.5pt}{9.5pt}\selectfont\color{ink}#1}\\[-0.5pt]%
+    {\egfont\fontsize{11pt}{12.5pt}\selectfont\textit{#2}}%
+  \end{tabular}%
+  \hspace{0.45em}%
+  \endgroup
+}
+
+\NewDocumentCommand{\nogloss}{s m}{%
+  \begingroup
+  \begin{tabular}[b]{@{}l@{}}%
+    \vphantom{\normalfont\fontsize{9.5pt}{9.5pt}\selectfont X}\\[-0.5pt]%
+    {\IfBooleanTF{#1}{\normalfont}{\egfont}\fontsize{11pt}{12.5pt}\selectfont #2}%
+  \end{tabular}%
+  \hspace{0.45em}%
+  \endgroup
+}
+
+\makeatletter
+\NewDocumentEnvironment{egblock}{o}{%
+  \par\addvspace{5.5pt}%
+  \refstepcounter{eg}%
+  \IfValueT{#1}{\label{#1}}%
+  \begingroup
+  \setlength{\leftskip}{\bodyindent}%
+  \setlength{\parskip}{0pt}%
+  \centering
+  \egfont\fontsize{11pt}{13.5pt}\selectfont
+}{%
+  \par\nobreak%
+  {\setlength{\leftskip}{\bodyindent}\noindent\hfill%
+    \normalfont\itshape\fontsize{9pt}{7pt}\selectfont e.g.~\theeg\par}%
+  \endgroup
+  \par\addvspace{3.5pt}%
+}
+
+\NewDocumentEnvironment{fakeegblock}{o}{%
+  \par\addvspace{4pt}%
+  \refstepcounter{fakeeg}%
+  \IfValueT{#1}{\label{#1}}%
+  \begingroup
+  \setlength{\leftskip}{\bodyindent}%
+  \setlength{\parskip}{0pt}%
+  \centering
+  \lexendmed\fontsize{10.5pt}{13.5pt}\selectfont
+}{%
+  \par\nobreak\vspace{1.5pt}%
+  {\setlength{\leftskip}{\bodyindent}\noindent\hfill%
+    \normalfont\itshape\fontsize{9pt}{10pt}\selectfont Fake~e.g.~\thefakeeg\par}%
+  \endgroup
+  \par\addvspace{3.5pt}%
+}
+
+\NewDocumentEnvironment{egblock*}{}{%
+  \par\addvspace{5.5pt}%
+  \begingroup
+  \setlength{\leftskip}{\bodyindent}%
+  \setlength{\parskip}{0pt}%
+  \centering
+  \egfont\fontsize{11pt}{13.5pt}\selectfont
+}{%
+  \par
+  \endgroup
+  \par\addvspace{4pt}%
+}
+
+\NewDocumentEnvironment{fakeegblock*}{o}{%
+  \par\addvspace{4pt}%
+  \begingroup
+  \setlength{\leftskip}{\bodyindent}%
+  \setlength{\parskip}{0pt}%
+  \centering
+  \lexendmed\fontsize{10.5pt}{13.5pt}\selectfont
+}{%
+  \par
+  \endgroup
+  \par\addvspace{4pt}%
+}
+\makeatother
+
+% -----------------------------------------------------------------------------
+% 10. Indented Definition / Quote Block & Aligned Pair List
+% -----------------------------------------------------------------------------
+
+\usepackage[skins,breakable]{tcolorbox}
+\usepackage{enumitem}
+
+\tcbset{
+  leftbar/.style={
+    blanker,
+    left skip=\bodyindent,
+    right skip=0pt,
+    borderline west={9pt}{0pt}{accentlight!95},
+    left=20pt,
+    top=1pt,
+    bottom=1pt,
+    before=\par\vspace{\dimexpr 7pt-\parskip\relax}\noindent,
+    after=\par\vspace{\dimexpr 7pt-\parskip\relax},
+  }
+}
+
+\newenvironment{indented}{%
+  \par\nopagebreak\begingroup
+  \setlength{\leftskip}{0pt}%
+  \setlength{\rightskip}{0pt}%
+  \setlength{\parindent}{0pt}%
+  \begin{tcolorbox}[
+    leftbar,
+    before upper=\setlength{\parskip}{10pt},
+  ]%
+}{%
+  \end{tcolorbox}%
+  \par\endgroup
+}
+
+\newenvironment{pairlist}[1][11mm]{%
+  \par\nopagebreak\begingroup
+  \setlength{\leftskip}{0pt}%
+  \setlength{\rightskip}{0pt}%
+  \setlength{\parindent}{0pt}%
+  \begin{tcolorbox}[
+    leftbar,
+    before upper=\setlength{\parskip}{10pt},
+  ]%
+  \newcommand{\pair}[2]{\noindent\makebox[#1][l]{##1}##2\par}%
+}{%
+  \end{tcolorbox}%
+  \par\endgroup
+}
+\newcounter{numlistitem}
+
+\tcbset{
+  numitembar/.style={
+    leftbar,                       
+    left skip=0pt, 
+    borderline west={9.5pt}{0pt}{accentlight!95},
+    top=1.5pt, bottom=1.5pt,
+    before=\par\vspace{\dimexpr 3pt-\parskip\relax}\noindent,
+    after=\par\vspace{\dimexpr 3pt-\parskip\relax}\noindent,
+    before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{1pt}},
+    overlay unbroken and first={
+      \node[
+        anchor=north,
+        text=black!95,                      
+        inner sep=0pt,
+        yshift=-3pt,                   
+      ] at ([xshift=4.25pt]frame.north west) {\arabic{numlistitem}};
+    },
+  }
+}
+
+\newenvironment{numlist}{%
+  \par\nopagebreak
+  \setcounter{numlistitem}{0}%
+  \def\endnumlistitem{}%
+  \renewcommand{\item}{%
+    \noindent
+    \endnumlistitem
+    \begin{tcolorbox}[numitembar]%
+    \def\endnumlistitem{\end{tcolorbox}}%
+    \refstepcounter{numlistitem}%
+    \ignorespaces
+  }%
+}{%
+  \endnumlistitem
+  \par\vspace{\dimexpr 2pt-\parskip\relax}%
+}
+
+
+\usepackage{tikz}
+\usepackage{graphicx}
