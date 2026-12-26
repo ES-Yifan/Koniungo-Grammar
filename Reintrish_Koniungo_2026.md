@@ -64,7 +64,7 @@
 
 2.4.1 If an argument begins directly with `y/ey/yu/ye/u/e + l(i/y/iy) + <space>` (`<preceding argument and its trailing y> + ul/el` or `<verb and its trailing y/u/e> + l`), then that argument is treated as a complement and does not occupy the standard case-filling sequence mentioned in 2.1.  `(y)ul` is followed by a complement corresponding to the preceding argument, while `(y)el` is followed by a complement of the successing argument. `(y)el A yul B` is equivalent to passing a keyword argument `(A=B)`.  A complement itself can take further complements by adding another `yul` after a `yul...` that is already a complement. 
 
-2.4.2 `-liy` (often written briefly as `-li`, sometimes even as `-l`) denotes a 'be/become'-type complement, and `-ly` (abbreviated to `-l`) denotes an 'then-do'-type complement. Except that in `lyl/lel` and in keyword argument the `-l` means `-li(y)`, `-l` in other cases means `-ly` by default.
+2.4.2 `-liy` (often written briefly as `-li`, sometimes even as `-l`) denotes a 'be/become'-type complement, and `-ly` (abbreviated to `-l`) denotes an 'then-do'-type complement. Except that in `lyl/lel` and in keyword arguments the `-l` means `-li(y)`, `-l` in other cases means `-ly` by default.
 
 2.5. If an argument is passed as `ty` and only `ty`, it indicates that this argument is skipped – it can be anything and we do not care – but it still occupies the slot. If the case occupied by `t` is the outermost ergative among all arguments, we can usually understand it as 'equivalent to not having been passed'.
 
@@ -94,7 +94,7 @@
 2.11. Although the capacity for infinitely many arguments is reserved, most words only have one or two absolutives. Words can generally be used with only absolutive arguments supplied, and when there is no ergative (or when the sole ergative is equivalent to `t`), they behave like the middle voice. If a word receives more absolutives than defined, the additional absolutives semantically express 'then-do'-type complements (and can still take stacked complements), with no syntactic effect, as if temporarily extending the meaning of the absolutive. Arguments can also be freely added via 'keyword arguments'.
 
 
-*A 'then-do' type complement means: the constituent the complement refers to, in a 'as a result' manner, acts as a topic of the phrase inside the complement as a whole*
+*A 'then-do' type complement means: the constituent the complement refers to, in a 'as a result' manner, acts as a topic of the phrase inside the complement as a whole.*   
 *In rules 2.5 – end of Chapter 2, the `-ul/el/yl` notation also takes `-liy/li/ly` complements into account, as they are structuraly the same if considering its impact on other cases.*
 
 ---
@@ -146,7 +146,7 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 
 *The overall first ergative/absolutive of a compound verb is often equivalent or approximately equivalent to the next ergative/absolutive that its final verb would take. The overall second and higher ergatives/absolutives follow by analogy.*  
-*When forming a pseudo-left-associativity, only light verbs can perform the pseudo-left-associativity function on following arguments. In addition, when the next verb is a heavy verb, note that the outermost verb does not necessarily represent the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` acts on `N1lu...o N2y` as a whole.*  
+*When forming a pseudo-left-associativity, only light verbs can perform the pseudo-left-associativity function on following arguments. In addition, when the next verb is a heavy verb, note that the outermost verb is necessarily the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` still acts on `N1lu...o N2y` as a whole.*  
 *Do not overuse `ly` when there is no ambiguity.*
 
 
