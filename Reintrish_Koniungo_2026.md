@@ -146,7 +146,7 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 
 *The overall first ergative/absolutive of a compound verb is often equivalent or approximately equivalent to the next ergative/absolutive that its final verb would take. The overall second and higher ergatives/absolutives follow by analogy.*  
-*When forming a pseudo-left-associativity, only light verbs can perform the pseudo-left-associativity function on following arguments. In addition, when the next verb is a heavy verb, note that the outermost verb is necessarily the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` still acts on `N1lu...o N2y` as a whole.*  
+*When forming a pseudo-left-associativity, only light verbs can perform the pseudo-left-associativity function on following arguments. In addition, when the next verb is a heavy verb, note that the outermost verb is not necessarily the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` still acts on `N1lu...o N2y` as a whole.*  
 *Do not overuse `ly` when there is no ambiguity.*
 
 
