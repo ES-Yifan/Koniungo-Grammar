@@ -322,7 +322,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 11.8. Pronouns can actually also be understood as percolators that 'discharge at certain specific heads' – for example, personal pronouns discharging at verbs capable of expressing reported speech, `vi` discharging at an exclamation mark, and so on. However, there is generally no need to make it that complicated.
 
-11.9 When restricting pronoun, it is `mil/vil/rial/siol` that should be used as the ergative of `z`.
+11.9 When restricting a pronoun, it is `mil/vil/rial/siol` that should be used as the ergative of `z`.
 
 ---
 ### 12. Expressions
