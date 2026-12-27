@@ -141,13 +141,13 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 3.13. Adding `deo` after `T` indicates that `T` always doubles-as the first absolutive (forming a complement of the first absolutive if duplicated by a subsequent argument); adding `duo` indicates that it doubles-as the first ergative (forming a complement of the first ergative if duplicated by a subsequent argument); adding `lo` restores `T` to the original meaning of a topic, without specifying whether and which case it doubles-as. In such cases, if the verb's closure requires occupying a case different from the one specified by the above suffixes, `t` is treated as occupying the required case. Note: `du` and `de` can force same-level `ye/yu` constituents following them to bypass the ergative/absolutive forcibly occupied by the topic (because they have a built-in underlying closing effect), whereas `duo` and `deo` only control the genitive and do not have the ability to force the following verb to alter argument assignment. Therefore, when using `duo/deo`, both the topic and a following argument may represent the same case; in such instances, the genitive often represents a 'be / become'-type complement corresponding to that following case.
 
-3.14. In 2.7.2, if the topic causes a content word to double-as but not occupy – a certain case, and the closed verb is opened again, the argument that re-occupies that case represents a complement of that content word. (As in 3.13, the later-arriving element represents the complement, though the order of the topic and the argument differs in these two examples.)
+3.14. In 2.7.2, if the topic causes a content word to double-as – but not occupy – a certain case, and the closed verb is opened again, the argument that re-occupies that case represents a complement of that content word. (As in 3.13, the later-arriving element represents the complement, though the order of the topic and the argument differs in these two examples.)
 
 3.15. `N1 lo N2` and `N1 N2` are similar in both meaning and syntax, but adding `lo` serves to emphasise the '... 's ...' meaning (without having any syntactic segmentation function). A `lo` with no preceding noun defaults to referring to the genitive of the higher-level verb (loosely speaking).
 
 
 *The overall first ergative/absolutive of a compound verb is often equivalent or approximately equivalent to the next ergative/absolutive that its final verb would take. The overall second and higher ergatives/absolutives follow by analogy.*  
-*When forming a pseudo-left-associativity, only light verbs can perform the pseudo-left-associativity function on following arguments. In addition, when the next verb is a heavy verb, note that the outermost verb is not necessarily the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` still acts on `N1lu...o N2y` as a whole.*  
+*Only light verbs (including those formed from `Hy` but with no `-eu` argument in `H`) can perform the pseudo-left-associativity function on following arguments. In addition, when the next verb is a heavy verb, note that the outermost verb is not necessarily the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` still acts on `N1lu...o N2y` as a whole.*  
 *Do not overuse `ly` when there is no ambiguity.*
 
 
@@ -160,15 +160,15 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 4.2. Syntactically, `hi` removes automatic instantiation from the preceding noun as a whole and is called the 'anti-article'. When `hi` attaches to a non-single-letter noun, it is often shortened to `-i`.
 
-4.4. When a word containing `hi/i` is followed by another noun without `hi/i`, or by `vo/ro/to/so`, `zu...yo`, etc., it becomes instantiated.
+4.3. When a word containing `hi/i` is followed by another noun without `hi/i`, or by `vo/ro/to/so`, `zu...yo`, etc., it becomes instantiated.
 
-4.5. `N1i N2` denotes an `N2` belonging to `N1`. `N1i N2i` denotes intersection. `Ahiu Bhiyu Chiyo(i)` denotes the union of `A`, `B`, and `C`.
+4.4. `N1i N2` denotes an `N2` belonging to `N1`. `N1i N2i` denotes intersection. `Ahiu Bhiyu Chiyo(i)` denotes the union of `A`, `B`, and `C`.
 
-4.6. `Nhin` returns a noun meaning 'something that is not `N`' (`N1hini N2` means 'an `N2` that is not `N1`').
+4.5. `Nhin` returns a noun meaning 'something that is not `N`' (`N1hini N2` means 'an `N2` that is not `N1`').
 
-4.7. If a class is to be instantiated as an instance different from a current entity of the same name, it can end in `-io`. For example, 'a new sun' is expressed as `sori novio` or `novz sorio` (`sor`: sun; `nov`: something new).
+4.6. If a class is to be instantiated as an instance different from a current entity of the same name, it can end in `-io`. For example, 'a new sun' is expressed as `sori novio` or `novz sorio` (`sor`: sun; `nov`: something new).
 
-4.8. When a class `Ni` in put in a 'be/become' complement, it means 'is a `N`'.
+4.7. When a class `Ni` in put in a 'be/become' complement, it means 'is a `N`'.
 
 
 ---
@@ -236,7 +236,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 8.1. A list is a percolator `P_L`. When a list acts as a head upon a non-list, each item acts distributively. Any non-list head acting upon a list also acts distributively on each item and returns a list that continues to carry `P_L`. The list discharger `D_L` is called the anti-list.
 
-8.2. `Nćy` is defined as: inspect the outermost verb record in its argument's return value; if it is `-l`, build a list with that outermost verb as the last item and add the list item `N`; if it is `-ć`, continue adding list items; otherwise, build a list with the following unit as a whole as the last item. To make an argument whose outermost verb is `-l` serve as a whole as the last item of the list, the final `ćy` must use `ću`. `ćey` obey similar rules, but what it constructs is an anti-list. The action of `ćue...yUy` on the following argument can also have the aforementioned list-building feature, but that of `ćeu...yUy` does not. (`ćeu` can form a list in a different way.)
+8.2. `Nćy` is defined as: inspect the outermost verb record in its argument's return value; if it is `-l`, build a list with that outermost verb as the last item and add the list item `N`; if it is `-ć`, continue adding list items; otherwise, build a list with the following unit as a whole as the last item. To make an argument whose outermost verb is `-l` serve as a whole as the last item of the list, the final `ćy` must use `ću`. `Nćey` obeys similar rules, but what it constructs is an anti-list. The action of `ćue...yUy` on the following argument can also have the aforementioned list-building feature, but that of `ćeu...yUy` does not. (`ćeu` can form a list in a different way.)
 
 8.3.1. There are multiple ways to construct a list:
 - `N1ćy N2ćy ... N_last ly` (expressing genitive semantics towards the following constituent) or `N1ćy N2ćy ... N_last (y)` (forming an argument of a higher-level heavy verb, or appearing at sentence end). 
@@ -247,19 +247,22 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 8.4. The anti-list has two ways of construction:
 - `N1ćey N2ćey ... N_last (l)y`. The counterpart to `ću` is `će`; the counterpart to `ćue...yuy` is `ćue...yey`.
-- `H ćye/yu Xye/yu ćye/yu ...`. The placeholder symbol `ć` inside a `u/e` argument denotes 'fill from list items'. If all remaining positions from a certain item onward are `ćyu/ćye`, one only needs to write a single `ćyu/ćye` as the last formal argument; the `yu/ye` of this formal argument also carries the responsibility of passing in the list. Even if the last argument is not `ć`, one still needs to form `ćyu/ćye` at the end to signal passing in the list. The most common forms are `Nećyu/Nućyu`.
+- `H ćye/yu Xye/yu ćye/yu ...`. The placeholder symbol `ć` inside a `u/e` argument denotes 'fill from list items'. If all remaining positions from a certain item onward are `ćyu/ćye`, one only needs to write a single `ćyu/ćye` as the last formal argument; the `yu/ye` of this formal argument also carries the responsibility of passing in the list. Even if the last argument is not `ć`, one still needs to form `ćyu/ćye` at the end to signal passing in the list.
 
-8.5.1. When neither has discharged or been discharged, when a list becomes an argument of an anti-list, pairwise matching and joining are triggered, and the list structure ceases to exist. Joining with a `H ćye/yu Xye/yu ćye/yu ...` is already defined in 8.4. When `N1ćueV1yuy N2ćueV2yuy... N_last (l)y` is discharged by `N01ćueV01yey ćueV02yey ... N0_last (l)y`, it means `N01V01 ‘<branch of N1>,V1 N02V02 ‘<branch of N2>,V2 ... N0_last ly <branch of N_last>` (when anti-list is the head of the list. Reverse situation is `‘<branch of N1>,V1N01V01` and so on.) When a term is `Nć(e)y` instead of `Nćue V yuy/yey`, its corresponding `V` is treated as `ly`. When the lengths differ, the shorter (anti-)list is seen to add `tć(e)y` terms to compensate. `N1ćueV1yuy N2ćueV2yuy... N_last (l)y` can be discharged by `ćeyly` to mean `‘<branch of N1>,V1 ‘<branch of N2>,V2 ... <branch of N_last>`.
+8.5.1. When neither has discharged or been discharged, when a list becomes an argument/genitive of an anti-list, pairwise matching and joining are triggered, and the list structure ceases to exist. Joining with `H ćye/yu Xye/yu ćye/yu ...` is already defined in 8.4. When `N1ćueV1yuy N2ćueV2yuy... N_last (l)y` is discharged by `N01ćueV01yey ćueV02yey ... N0_last (l)y`, it means `N01V01 ‘<branch of N1>,V1 N02V02 ‘<branch of N2>,V2 ... N0_last ly <branch of N_last>`. When a term is `Nć(e)y` instead of `Nćue V yuy/yey`, its corresponding `V` is treated as `ly`. When the lengths differ, the shorter (anti-)list is seen to add `tć(e)y` terms at its end to compensate. `N1ćueV1yuy N2ćueV2yuy... N_last (l)y` can be discharged by `ćeyly` to mean `‘<branch of N1>,V1 ‘<branch of N2>,V2 ... <branch of N_last>`.
 
 8.5.2. When neither has been discharged by another discharger, two list phrases express a parallel relation (if their lengths differ, it indicates 'one item may correspond to multiple items', left to context; disallowed in strict grammar). 
 
-8.5.3 When neither has discharged another list, two anti-lists meeting span a larger anti-list via Cartesian product. (All lists mentioned above include lists returned after percolating upward distributively.)
+8.5.3 When neither has discharged another list, two anti-lists meeting span a larger anti-list via Cartesian product. (All lists mentioned in 8.5 include lists returned after percolating upward distributively.)
 
-8.6. Typically, if a `P_L` is terminated by `Nećyu/Nućyu`, that `P_L` is unpacked to become a series of arguments of that `Ne/Nu`.
+8.6. Typically, the most common forms of anti-lists are `Nećyu/Nućyu`. If a `P_L` is terminated by `Nećyu/Nućyu`, that `P_L` is unpacked to become a series of arguments of that `Ne/Nu`.
 
-8.7. `Nićuo` (written in brief form `Nćo`) denotes a `ćy`-list composed of multiple instances of the same name/kind.
+8.7. `(leu) N1ćy N2ćy ... N_last yu/ye ćyu/ćye` and `N1ćy N2ćy ... N_last ly N01ćey...` are permitted, indicating the unpacking and elimination of a list followed by building a new list. (In this case, the list is not an argument/genitive of the anti-list, hence they are not reduced.)
 
-*For a chain of `Nly/ćy/ćey` light verbs where each verb except the first is eligible to form pseudo-left-associativity with its preceding verb, it follows complete inter-verb left-associativity. For example, `N0ly N1ćy N2ly N3ly V_ordinary` means '((V) of (N3 of (N1 and N2))) of N0'.*    
+8.8. `Nićuo` (written in brief form `Nćo`) denotes a `ćy`-list composed of multiple instances of the same name/kind.
+
+*For a chain of `Nly/ćy/ćey` light verbs where each verb except the first is eligible to form pseudo-left-associativity with its preceding verb, it follows complete inter-verb left-associativity. For example, `N0ly N1ćy N2ly N3ly V_ordinary` means '((V) of (N3 of (N1 and N2))) of N0'.*        
+*What follows `ćeu ... yuy` and `leu ... yuy` are arguments that the verb needs to act upon, rather than serving to build lists and genitive sequences the way `ćy/ćey` and `ly` do.*
 
 ---
 ### 9. Interrogatives
@@ -288,7 +291,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 9.12. If a phrase ending in `z` is placed directly before a noun, that `z`-phrase is considered a pre-modifier of the noun. (Segmentation ambiguity also exists for the noun after `z`; in this case, `zey/ze` or `zly/zlu` can be used to indicate that everything following is what is being restricted.) Special rule: in `H...hisyoz`, if `z` is followed by a noun, it can be written in brief form as `H...z` (omitting both `his` and the right parenthesis), as if `z` itself contained the right parenthesis in this case (structurally, `z` in this situation can be treated as `o`). Examples include configurations such as `u/e...yz`, `Nuz`, and `Nez`. In `Nu Xyz M`, the `his` corresponding to `M` serves as an argument of `X` itself, whereas in `Nu Xyuz M`, it serves as the next argument of `N`.
 
-9.13. In particular, if there is no `his` inside `zu/gu ... yo`, `his` defaults to being just before the final `yo`. If there is no `his` inside `fu .. yo`, it symply means the ergative of `f` does not correspond to a constituent in `fu .. yo`.
+9.13. In particular, if there is no `his` inside `zu/gu ... yo`, `his` defaults to being just before the final `yo`. If there is no `his` inside `fu ... yo`, it symply means the ergative of `f` does not correspond to a constituent in `fu ... yo`. (the ergative only gives a worldline to select from)
 
 
 ---
@@ -298,7 +301,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 10.2. `nü` is the negation percolator `P_N`, attached after a noun, whose discharger is `zućyu/gućyu`. `nü` turns the entire sentence branch (an item in a `ćy`-list) negative, and emphasises that the preceding noun is the focus of negation (meaning the source of negation most likely lies there, though not guaranteed).
 
-10.3. Expressions like 'merely' and 'only' contain not only an affirmative component, but also the negation of other things. In this language, an affirmative word cannot negate the existence of other things, so this negation must be indicated explicitly. The full form for 'only `N`' is `N lu loćy hininü yo` (structure: `lu...yo` acts on the entire `ćy`-list structure; one branch of this list is the placeholder `lo`, and the other is `hini+nü` ['not ... not']). It is almost always written in brief form as `ćinin`.
+10.3. Expressions like 'merely' and 'only' contain not only an affirmative component, but also the negation of other things. In this language, an affirmative word cannot negate the existence of other things, so this negation must be indicated explicitly. The full form for 'only `N`' is `N lu loćy hininü yo` (structure: `lu...yo` acts on the entire `ćy`-list structure; one branch of this list is the placeholder `lo`, and the other is `hini+nü` ('no non-...')). It is almost always written in brief form as `ćinin`.
 
 10.4. The ablative can often express implicit negation; for example, `forp` means 'ban / prohibition', and `forpoy` means 'prohibit / forbid'. The first argument of `Nou` denotes the thing eliminated or moved away, and the second argument denotes another thing used to replace it in that action. In fact, `nou/noy` itself originates from the ablative. `nou A yu B` means '`A` in not true, but `B` is true'.
 
@@ -312,15 +315,15 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 10.9. When both `his` and `hü` appear in the same list branch within the same `z/g/f/?` layer, it adds an interrogative focus on `hü`. This expression still asks about `his` (if the `his` can have a value to make the expression true) or a `nori` with a negation focus on the interrogative focus.
 
-10.10. A statement (a whole sentence that is not an argument of anything (such as not acted by `?`)) is seen as having a default outermost head: `<EVENT CHECKER>`. `<EVENT CHECKER>` is a discharger of any perlocator. `<EVENT CHECKER>` acting on a statement returns `vēri`/`nori` based on whether the listener thinks the statement is true.
+10.10. A statement (a whole sentence that is not an argument of anything (such as not acted on by `?`)) is seen as having a default outermost head: `<EVENT CHECKER>`. `<EVENT CHECKER>` is a discharger of any perlocator. `<EVENT CHECKER>` acting on a statement returns `vēri`/`nori` based on whether the listener thinks the statement is true.
 
-10.11.`?/<EVENT CHECKER>` also discharges `nü`. Hence, judging/answering a sentence with a `nü` not discharged by any word depeneds on the truthfulness of the whole expression after the `nü` has been discharged. Though `<EVENT CHECKER>` discharges `P_L` and `P_Q`, it still returns a list when they are multiple questions.
+10.11.`?/<EVENT CHECKER>` also discharges `nü`. Hence, judging/answering a sentence with a `nü` not discharged by any word depeneds on the truthfulness of the whole expression after the `nü` has been discharged. Though `<EVENT CHECKER>` discharges `P_L` and `P_Q`, it still returns a list when there are multiple questions.
 
 10.12. Finding a return value of `z/?/<EVENT CHECKER>` is a duty of the listener.
 
 10.13. 'Answering a question' or 'judging a statement' is the action the listener expresses the return value of the sentence they have listened. Such return value is refered to as the first `ro` in their response. Hence they can answer by `(ro lyl) vēri/nori/...`. (Specially, for a selective question, they only have to answer `<the noun preceding hü>` for branches that are true.)
 
-10.14. Quantifiers: `Nićuezyo` (or `Nizaćo`) means 'for every `N`', while `Nićuegyo` (or `Nigoćo`) meas 'for at leat one `N`'. They have to be discharged by `ćeyly`.
+10.14. Quantifiers: `Nićuezyo` (or `Nizaćo` for vocal clarity) means 'for every `N`', while `Nićuegyo` (or `Nigoćo`) meas 'for at leat one `N`'. They have to be discharged by `ćeyly`.
 
 ---
 ## USAGE
@@ -331,35 +334,31 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 11.2. `fu his`, `zu his`, and `gu his` (when directly adjacent) can be written in brief form as `fus`, `zus`, and `gus`. Their `y`-versions work analogously: `fys/zys/gys`.
 
-11.3. The construction `N1z N2` is allowed for modifying `N2`, where `N1` does not contain `his`. This usage is common when `N1` denotes 'something with property X' rather than the fact of 'having property X', and one wants to express 'an `N2` with property X'. However, things that can already be expressed with `N1 N2` need not be written as `N1z N2`.
+11.3. The construction `N1z N2` is allowed for modifying `N2`, where `N1` does not contain `his`. This usage is common when `N1` denotes 'something with ... property' rather than the fact of 'having ... property', and one wants to express 'an `N2` with ... property'. However, things that can already be expressed with `N1 N2` need not be written as `N1z N2`.
 
-11.4. In pre-modifying `-z` modifiers, one generally tries to use constituent inversion to form the pattern in 9.8 so as to avoid an explicit `his`.
+11.4. In pre-modifying `-z` modifiers, one generally tries to use constituent inversion to form the pattern in 9.12 so as to avoid an explicit `his`.
 
 11.5. Adverbial clauses can use `...yue...`, `...yely...`, `...yozus...`, `...yofus...`, `<certain prepositional roots>+u...yu`, `yel...yul...`, and so on. One generally looks for the most concise way.
 
 11.6. `fu...yo` phrases can, but do not have to be placed after a noun; they can actually also form `fu...yo N...`, or even `fu..., N...`. Additionally, `safu/safy` means 'if' (condition in the future), while `vafu/vafy` means conditions in the past. `vafu/vafy + <future tense>`, `safu/safy + <past tense>`, and `rafu/rafy + <any>` can denote subjunctive mood. (Notably, the head of `safu...o` do not have to add extra `say/sao`; same for `vafu`.)
- 
-11.7. `(lu) N1ćy N2ćy ... N_last yu/ye ćyu/ćye` is permitted, indicating the unpacking and elimination of a list followed by building a new list.
 
-11.8. What follows `ćeu ... yuy` and `leu ... yuy` are arguments that the verb needs to act upon, rather than serving to build lists and genitive sequences the way `ćy/ćey` and `ly` do.
+11.7. Pronouns can actually also be understood as percolators that 'discharge at certain specific heads' – for example, personal pronouns discharging at verbs capable of expressing reported speech, `vi` discharging at an exclamation mark, and so on. However, there is generally no need to make it that complicated.
 
-11.9. Pronouns can actually also be understood as percolators that 'discharge at certain specific heads' – for example, personal pronouns discharging at verbs capable of expressing reported speech, `vi` discharging at an exclamation mark, and so on. However, there is generally no need to make it that complicated.
+11.8. When restricting a pronoun, it is `mil/vil/rial/siol` that should be used as the ergative of `z`.
 
-11.10. When restricting a pronoun, it is `mil/vil/rial/siol` that should be used as the ergative of `z`.
-
-11.11. `lyl/lul + zu ...` and similar constructs can be used as lambda calculus.
+11.9. `lyl/lul + zu ...` and similar constructs can be used as lambda calculus.
 
 
 ---
 ### 12. Expressions
 
-12.1. `by/bu` means 'exceed in degree'. Comparative sentences commonly use list expressions such as `bećyu Xy ... ćy ...`, `bećyu ... ćy ... ly X`, or `ćeyly Xy ... ćuebyu ...` to compare `X`. Comparing an instance with an instance is equivalent to the comparative; comparing an instance with a class indicates that the instance exceeds in degree all instances in that class other than itself; if this instance belongs to the latter class, the expression is equivalent to the superlative (however, forming this sentence does not automatically imply that the instance belongs to that class, which differs from ordinary languages). `b` can also have no compared object: `buo` means 'more ...', `beo` means 'less ...'.
+12.1. `by/bu` means 'exceed in degree'. Comparative sentences commonly use list expressions such as `bećyu Xy ... ćy ...`, `bećyu ... ćy ... ly X`, or `ćeyly Xy ... ćuebyu ...` to compare `X`. Comparing an instance with an instance is equivalent to the comparative; comparing an instance with a class indicates that the instance exceeds in degree all instances in that class other than itself; if this instance belongs to the latter class, the expression is equivalent to the superlative (however, forming this sentence does not automatically imply that the instance belongs to that class, which differs from ordinary languages). `b` can also have no specified object for comparison: `buo` means 'more ...', `beo` means 'less ...'.
 
-12.2. 'Because' is generally expressed with `gys-cey`. `gys-nävisoy` means 'but', `gys-pacoy` means 'Although'.
+12.2. 'Because' is generally expressed with `gys-cey`. `gys-nävisoy` means 'but', `gys-pacoy` means 'although'.
 
 12.3. `ve ... yu ...` can express the meaning 'give'.
 
-12.4. `N + ś + y/u` can transitivise a noun. For example, `mor` means 'mouth', and `morśy` means 'eat'. Notably, `Nś` are two words, hence speical constructs such as `l...eu NśyU` and `śU NyU/yo` must be used. (e.g. `śey mory` or `leu morśye` means `be eaten by`)
+12.4. `N + ś + y/u` can transitivise a noun. For example, `mor` means 'mouth', and `morśy` means 'eat'. Notably, if one wish invert `Nś`'s arguments, speical constructs such as `l...eu NśyU` and `śU NyU/yo` must be used. (e.g. `śey mory` or `leu morśye` means `be eaten by`)
 
 12.5. Some other basic vocabulary: `c` means 'cause / prompt', `p` means 'force / compel'. `kon` means 'common / together', and `kony/konu` means 'and / with' in the sense of 'together'.
 
@@ -371,9 +370,9 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 12.9. `Nofo` can also mean `when N`, where `N` does not have to include a `his`.
 
-12.10. `Hz ...` usually means '... that is being `H`-en'; rather, `Htyulz ...` means '...that is `H`-en' (resulted thing). But `Hz` is also used if it is not necessary to distinguish those meanings.
+12.10. `Hz ...` usually means '... that is being `H`-en'; rather, `Htyulz ...` means '... that has been `H`-en' (resulted thing). But `Hz` is also used if it is not necessary to distinguish those meanings.
 
-12.11. *The North Wind and the Sun*:
+12.11. *The North Wind and the Sun*:    
     Vay Nortven konu Soryo ryl räsɜmy ? vilhis pom buo. Ro tamo ky kälz vēs tɜkuz vakzɜ var. Siolir föty – śuy dixy vilzus frimo cy vakzɜ roy lo vēsyo pom buo. Ky Nortvenly säpomo vennuo. Gys-nävisoy griqu sio ven pomyel vakzɜly majo śany lo vēs. Nortven xy oato dētanoy lo pēt. Posuo ky Sorly kälo lixuo. Vakzɜly brev tamo dētɜkoy lo vēs. Ro cy Nortven xy vērdixy bećyu Sorćy mily pom.
 
 
@@ -405,8 +404,8 @@ Letters generally disallowed in roots:
 Letters reserved for loanwords: `pf/dz/dj/w`.
 
 Root syllable structure (parentheses indicate optionality):  
-`(L/B/S/C/m/n)+A/Ä+(n/m/r/v/p/t/k/s/j/x/ʌ)`, excluding the `ɜr` combination  
-`(L/B/S/C/m/n)+A+l/r/n/m+p/t/k/s`, excluding the `np/mt/mk/ms` combinations  
+`(L/B/S/C/m/n)+A/Ä+(n/m/r/v/p/t/k/s/j/x/ʌ)`, excluding the `ɜr` combination (allowed between syllables)
+`(L/B/S/C/m/n)+A+l/r/n/m+p/t/k/s`, excluding the `np/mt/mk/ms` combinations (allowed between syllables)
 `b/p/s/f/v+l+(A+(n/m/r/v/p/t/k/s/j/x/ʌ))`  
 `b/p/f/g/k/ć/ś/+r+(A+(n/m/r/v/p/t/k/s/j/x/ʌ))`  
 `g/k/s+v+(A+(n/m/r/v/p/t/k/s/j/x/ʌ))`  
@@ -417,7 +416,7 @@ Root syllable structure (parentheses indicate optionality):
 
 To prevent confusion with the particles `u/e`: if `u/e` is at the end of a root, it must be written as `uq/eq`. If `u/e` is separated from the end of a root by only one consonant letter and is followed by another vowel, that consonant letter must be doubled, including `q`.
 
-When root vowels of two different syllables meet directly, they must be separated by `q`.
+When root vowels of two different syllables meet directly, they must be separated by `q`. But when `-ɜ` touches another vowel, it turns `-ɜr`.
 
 There is also an entirely newly designed script in which each consonant letter relies on stroke-corner shapes to attach vowel markings and adjust pronunciation, stacked within the same syllable like Hangul.
 
@@ -427,13 +426,13 @@ There is also an entirely newly designed script in which each consonant letter r
 
 15.1. `an` corresponds to the Latin root *in*, and `ēx` corresponds to the Latin root *ex*. These spatial roots can serve not only as prepositions, but also as prefixes, suffixes, and so on. In addition, `pēx` means 'explode / explosion' and `pan` means 'contract / shrink'; more words of this kind can be formed.
 
-15.2. Some suffixes: adding `-om` after a root means 'a situation/state having this appearance/feeling'. Adding `-or` means 'a concrete thing' (often used to form concrete nouns); for example, many nouns end in `-zor` (`zor` may be written as `zr`). Even when there is no need to emphasise an 'adverbial' or 'concrete thing', consonant-final roots sometimes take `-o/or` for ease of pronunciation, though it is not mandatory. Adding `-im` after a root denotes a 'group / collective'; adding `-ir` denotes the plural (in this language, the plural has only a semantic function, as its syntactic function is replaced by lists; `-ir` is used only when emphasising plurality); adding `-iv` denotes 'repetition / tendency'. Adding `sē` after a root denotes 'the property of ...'. `-ēn` can denote the 'primitive' (elementary unit) of X, and `-oa` can denote the region where X is located. `-ɜ` denotes a person associated with X, often forming `-zɜ`.
+15.2. Some suffixes: adding `-om` after a root means 'a situation/state having this appearance/feeling'. Adding `-or` means 'a concrete thing' (often used to form concrete nouns); for example, many nouns end in `-zor` (`zor` may be written as `zr`). Even when there is no need to emphasise an 'adverbial' or 'concrete thing', consonant-final roots sometimes take `-o/or` for ease of pronunciation, though it is not mandatory. Adding `-im` after a root denotes a 'group / collective'; adding `-ir` denotes the plural (in this language, the plural has only a semantic function, as its syntactic function is replaced by lists; `-ir` is used only when emphasising plurality); adding `-iv` denotes 'repetition / tendency'. Adding `sē` after a root denotes 'the property of ...'. `-ēn` can denote the 'elementary unit of ...', and `-oa` can denote 'the region where ... is located'. `-ɜ` denotes 'a person associated with ...', often forming `-zɜ`.
 
 15.3. `sä` denotes the extreme of a degree; for example, `smy` means 'be like / resemble', and `säsmy` means 'be identical to'.
 
-15.4. `nä ...` means `not sufficiently` `unsuccessfully`.
+15.4. `nä ...` means `not sufficiently`, `unsuccessfully`.
 
-15.5. `dē-` means 'in reverse / anti-', `rē-` means 'repeated', `rä-` means 'backwards'. `dēNoy` can have a meaning of 'eliminating the result of `Ny`', often forming the antonym of `Ny`.
+15.5. `dē-` means 'in reverse / anti-'; `rē-` means 'repeated'; `rä-` means 'backwards'. `dēNoy` can have a meaning of 'eliminating the result of `Ny`', often forming the antonym of `Ny`.
 
 ---
 ### 16. Root List
