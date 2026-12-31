@@ -113,11 +113,13 @@
 
 3.3. `l` is a more fundamental operator. It typically forms structures such as `(T) leu Xyu/ye Yyu/ye...` and `(T) le Pyeu Xyu/ye Qyu/ye`, where `X` is the verb-core, and `yu/ye Y`, `e P`, `yu/ye Q`, along with any further `ye/yu` added afterwards, pass arguments to the verb-core as if the verb-core and `l` formed a single whole. The absolutive, ergative, and topic mentioned above are all the absolutive, ergative, and topic of the verb-core as a whole (the verb-core internally may have its own absolutive, ergative, or topic, but `lu/le` always affects the absolutive, ergative, or genitive of the whole). The usage `le Pyeu X` is equivalent to placing the ergative `P` before the verb-core `X`.
 
-3.4. In forming heavy verbs, the `leu XyU` construction is introduced primarily to treat an `N1yN2y` structure as a whole acting upon following arguments (simply changing the last `y` to `U` causes many problems, such as nominalising only `N2y` upon nominalisation). `N1N2y` can also use `T leu N1N2yu/ye` to treat `N1N2` as a whole and attach an overall topic to it, without facing the segmentation ambiguity of `TN1N2`.
+3.4. In forming heavy verbs, the `leu XyU` construction is introduced primarily to treat an `N1yN2y` structure as a whole acting upon following arguments (simply changing the last `y` to `U` causes many problems, such as nominalising only `N2y` upon nominalisation). `N1N2y` can also use `T leu N1N2yu/ye` to treat `N1N2` as a whole and attach an overall topic to it, without the segmentation ambiguity of `TN1N2`.
 
-3.5.1. In `N ly V`, `N` is the topic of `l` and can be used to express the genitive/topic of `V` as a whole (for exceptions, see the next item), semantically similar to `N leu Vyo`, without suffering from the restriction of noun left-contraction; `N` can often semantically serve as the ergative/absolutive of `V` as a whole. `A ley Xy` means 'the genitive/topic of something done by / related to `X` as a whole is `A`'; `A ley ...` is frequently repurposed to express 'a topic that does not double-as an ergative or absolutive'.
+3.5.1. `ly` can form pseudo-left-associativity with subsequent `-l`. It inspects the outermost-verb record in its argument's return value; if the outermost verb is another `-l`, introduce a genitive on the whole outermost verb (otherwise, operate on the whole argument as usual). If there are already multiple layers of `Nly`, subsequent genitive relations are updated synchronously. Thus, `Aly Bly Cly V` has a gentive structure of `(((A)(B))(C))(V)` (if the `V` is not `N0ly V0`; otherwise, `V` cannot receive the whole-argument operation). By contrast, `lu/ley` lacks the ability to access its argument's outermost verb; they always denote an operation on the whole.
 
-3.5.2. The strict definition of `ly` is: inspect the outermost verb record in its argument's return value; if the outermost verb is another `-l`, introduce a whole-level genitive on the outermost verb as a whole (otherwise, operate on the whole argument as usual). If there are already multiple layers of `Nly`, subsequent genitive relations are updated synchronously. Thus, `Aly Bly Cly V` forms a pseudo-left-associativity (similar to `(((A)(B))(C))(V)`). Therefore, if `V` in the previous item is `N0ly V0`, it cannot receive the whole-unit operation. By contrast, `lu` lacks the ability to access its argument's outermost verb; `ley` can access it, but ignores it; therefore, the latter two always denote an operation on the whole.
+3.5.2. In `N ly V`, `N` is the topic of `l` and can be used to express the genitive/topic of `V` as a whole (if the `V` is not `N0ly V0`), semantically similar to `N leu Vyo`, without suffering from the restriction of noun left-contraction; `N` can often semantically serve as the ergative/absolutive of `V` as a whole. `A ley Xy` means 'the genitive/topic of something done by / related to `X` as a whole is `A`'; `A ley ...` is frequently repurposed to express 'a topic that does not double-as an ergative or absolutive'.
+
+3.5.3 `lu/leu ... yo` can nominalise a whole phrase.
 
 3.6. `lyl/leyl` and `lul` are the light and heavy verbs connecting the topic of `l` with its `be/become` complement – that is, the copula in the usual sense. `lyl` and `leyl` have basically the same meaning (there is little difference between 'exist, then' and 'be existed-in, then'), and the shorter `lyl` is generally used. The inversion of `lyl/leyl` is `A lyl/leyl B -> lel B ye/yu A`.
 
@@ -147,9 +149,7 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 3.15. `N1 lo N2` and `N1 N2` are similar in both meaning and syntax, but adding `lo` serves to emphasise the '... 's ...' meaning (without having any syntactic segmentation function). A `lo` with no preceding noun defaults to referring to the genitive of the higher-level verb (loosely speaking).
 
-
-*The overall first ergative/absolutive of a compound verb is often equivalent or approximately equivalent to the next ergative/absolutive that its final verb would take. The overall second and higher ergatives/absolutives follow by analogy.*  
-*Only in light-verb forms (including those formed from `Hy` but with no `-eu` argument in `H`) can a special verb perform the pseudo-left-associativity function on following arguments. In addition, when the next verb is a heavy verb, note that the outermost verb is not necessarily the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` still acts on `N1lu...o N2y` as a whole.*  
+*The overall first ergative/absolutive of a compound verb is often equivalent or approximately equivalent to the next ergative/absolutive that its final verb would take. The overall second and higher ergatives/absolutives follow by analogy.*   
 *Do not overuse `ly` when there is no ambiguity.*
 
 
@@ -171,7 +171,6 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 4.6. If a class is to be instantiated as an instance different from a current entity of the same name, it can end in `-io`. For example, 'a new sun' is expressed as `sori novio` or `novz sorio` (`sor`: sun; `nov`: something new).
 
 4.7. When a class `Ni` in put in a 'be/become' complement, it means 'is a `N`'.
-
 
 ---
 ### 5. Person, Reference, and Tense/Aspect
@@ -205,7 +204,7 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 5.14. `mil/vil/rial/siol` indicates a trivial noun meaning 'person from us(exc.)/us(inc.)/you(plu.)/them'. `mili/vili/riali/sioli` hence forms a class.
 
 ---
-### 6. Other Usages
+### 6. Numerals and Relative Positions
 
 6.1. Numerals are generally placed after nouns so that in the form `N1 + <numeral> + N2` it is clear that the numeral acts only on `N1`. Cardinal numerals are `Ni + <numeral>` (`i` is often omitted), and ordinal numerals are `N + ro/so + <numeral>`. The classifier construction is `<classifier/counter> + <numeral> + N`. Rules not used in formal/strict language: when a numeral is at the very front of a noun phrase, it applies to the entire noun phrase.
 
@@ -214,7 +213,6 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 6.3. Prepositional roots must take `-ry/-sy/-ty/-śy/-oy` to be transitive in a 'relative to' manner. Directly adding `-y` usually cannot express a relative relation.
 
 6.4. `A anry/anoy B` means '`A` is inside `B`', and `A ēxry/ēxoy B` means '`A` is outside `B`'. Standalone `A ēx` and `A an` mean '`A` is outside / inside'. To express 'the outside / inside of `A`', one needs to use `ēxry A` and `anry A`; to use a noun phrase, one needs to use `A re-ēxyo` and `A re-anyo`, or `ēxru Ayo` and `anru Ayo`. `då` means below/downward and `sop` means above/upward, with similar usage. (Note: `dåruz` means 'upper / above', and `sopruz` means 'lower / below' – the presence of `-uz` reverses the meaning.)
-
 
 ---
 ### 7. Punctuation
@@ -258,7 +256,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 - When neither has been discharged, if a strong list is the head of another list (strong or weak), they form a larger weak list via Cartesian product. 
 
 8.5. The anti-list has two ways of construction:
-- `N1ćy N2ćy ... N_last ćey`, which can zip a list. (the form of `ćey` similar to `ćue...yuy` is `ćue...yey`)
+- `N1ćy N2ćy ... N_last ćey`, which can zip a list. (the form of `ćey` corresponding to `ćue...yuy` is `ćue...yey`)
 - `H ćye/yu Xye/yu ćye/yu ...`, which can unpack a list.
 
 8.6. When an un-discharged list becomes an argument/genitive of an anti-list, zipping and unpacking are triggered, and the list structure ceases to exist. 
@@ -274,9 +272,6 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 8.8. `(leu) N1ćy N2ćy ... N_last yu/ye ćyu/ćye` and `N1ćy N2ćy ... N_last ly ćey...` are permitted, indicating the unpacking and elimination of a list followed by building a new list. (In this case, the list is not an argument/genitive of the anti-list, hence they are not reduced.)
 
 8.9. `Nićuo` (written in brief form `Nćo`) denotes a `ćy`-list composed of multiple instances of the same name/kind.
-
-*For a chain of `Nl/ć` light verbs where each verb except the first is eligible to form pseudo-left-associativity with its preceding verb, it follows complete inter-verb left-associativity. For example, `N0ly N1ćy N2ly N3ly V_ordinary` means '((V) of (N3 of (N1 and N2))) of N0'.*        
-*What follows `ćeu ... yuy` and `leu ... yuy` are arguments that the verb needs to act upon, rather than serving to build lists and genitive sequences the way `ćy/ćey` and `ly` do.*
 
 ---
 ### 9. Interrogatives
@@ -306,7 +301,6 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 9.12. If a phrase ending in `z` is placed directly before a noun, that `z`-phrase is considered a pre-modifier of the noun. (Segmentation ambiguity also exists for the noun after `z`; in this case, `zey/ze` or `zly/zlu` can be used to indicate that everything following is what is being restricted.) Special rule: in `H...hisyoz`, if `z` is followed by a noun, it can be written in brief form as `H...z` (omitting both `his` and the right parenthesis), as if `z` itself contained the right parenthesis in this case (structurally, `z` in this situation can be treated as `o`). Examples include configurations such as `u/e...yz`, `Nuz`, and `Nez`. In `Nu Xyz M`, the `his` corresponding to `M` serves as an argument of `X` itself, whereas in `Nu Xyuz M`, it serves as the next argument of `N`.
 
 9.13. In particular, if there is no `his` inside `zu/gu ... yo`, `his` defaults to being just before the final `yo`. If there is no `his` inside `fu ... yo`, it symply means the ergative of `f` does not correspond to a constituent in `fu ... yo`. (the ergative only gives a worldline to select from)
-
 
 ---
 ### 10. Negation and Truthfulness
@@ -339,6 +333,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 10.14. Quantifiers: `Nićuezyo` (or `Nćoza`) means 'for every `N`', while `Nićuegyo` (or `Nćogo`) meas 'for at leat one `N`'. They have to be discharged by `ćey`.
 
+
 ---
 ## USAGE
 
@@ -354,13 +349,19 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 11.5. Adverbial clauses can use `...yue...`, `...yely...`, `...yozus...`, `...yofus...`, `<certain prepositional roots>+u...yu`, `yel...yul...`, and so on. One generally looks for the most concise way.
 
-11.6. `fu...yo` phrases can, but do not have to be placed after a noun; they can actually also form `fu...yo N...`, or even `fu..., N...`. Additionally, `safu/safy` means 'if' (condition in the future), while `vafu/vafy` means conditions in the past. `vafu/vafy + <future tense>`, `safu/safy + <past tense>`, and `rafu/rafy + <any>` can denote subjunctive mood. (Notably, the head of `safu...o` do not have to add extra `say/sao`; same for `vafu`.)
+11.6. `fu...yo` phrases can, but do not have to, be placed after a noun; they can actually also form `fu...yo N...`, or even `fu..., N...`. Additionally, `safu/safy` means 'if' (condition in the future), while `vafu/vafy` means conditions in the past. `vafu/vafy + <future tense>`, `safu/safy + <past tense>`, and `rafu/rafy + <any>` can denote subjunctive mood. (Notably, the head of `safu...o` do not have to add extra `say/sao`; same for `vafu`.)
 
 11.7. Pronouns can actually also be understood as percolators that 'discharge at certain specific heads' – for example, personal pronouns discharging at verbs capable of expressing reported speech, `vi` discharging at an exclamation mark, and so on. However, there is generally no need to make it that complicated.
 
 11.8. When restricting a pronoun, it is `mil/vil/rial/siol` that should be used as the ergative of `z`.
 
 11.9. `lyl/lul + zu ...` and similar constructs can be used as lambda calculus.
+
+11.10. Pseudo-left-associativity:
+- Only in light-verb forms (including those formed from `Hy` but with no `-eu` in `H`) can a special verb perform the pseudo-left-associativity function on following arguments. 
+- When the next verb is a heavy verb, note that the outermost verb is not necessarily the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` still acts on `N1lu...o N2y` as a whole.*  
+- For a chain of `Nl/ć` light verbs where each verb except the first is eligible to form pseudo-left-associativity with its preceding verb, it follows complete inter-verb left-associativity. For example, `N0ly N1ćy N2ly N3ly V_ordinary` means '((V) of (N3 of (N1 and N2))) of N0'.*        
+- What follows `ćeu ... yuy` and `leu ... yuy` are arguments that the appositive verb needs to act upon, rather than serving to build lists and genitive sequences the way `ćy/ćey` and `ly` do.*
 
 
 ---
