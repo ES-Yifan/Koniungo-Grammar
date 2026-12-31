@@ -28,7 +28,7 @@
 
 1.2. `Ny` forms a `V`. `y` is the primitive verb.
 
-1.3. In `V1V2`, `V2` is an argument of `V1`. When an `N` serves as an argument, it must be written as `Ny`. When there are multiple `V`s, they obey right-associativity. When `V` receives an argument, it returns (combined semantics of `V` and the argument, {contained percolated features}, `V` itself), where the third element is used only by a few special light verbs (currently only `ly/ćy/ćey`) to construct list/genitive sequences with a 'pseudo-left-associativity' property.
+1.3. In `V1V2`, `V2` is an argument of `V1`. When an `N` serves as an argument, it must be written as `Ny`. When there are multiple `V`s, they obey right-associativity. When `V` receives an argument, it returns (combined semantics of `V` and the argument, {contained percolated features}, `V` itself), where the third element is used only by a few special light verbs (currently only `ly/ćy`) to construct list/genitive sequences with a 'pseudo-left-associativity' property.
 
 1.4. Operations between `N`s take precedence over operations between `V`s.
 
@@ -74,18 +74,18 @@
 - If the final `U` of `H` is `e`, `yu Ty` is filled in as the last argument of `H` and occupies the case.
 - If the final `U` of `H` is `u`, `ye Ty` is filled in as the last argument of `H` and occupies the case.
 
-2.7.2. For heavy verbs closed in the `H...yo / end-of-sentence` manner:
-- If `H...yo / end-of-sentence` already includes an absolutive argument, the semantic effect of `T` doubling-as a argument is as if filling in `ye Ty` as the last argument of `H`, without occupying the case.
-- If `H...yo / end-of-sentence` does not include an absolutive argument, but includes at least one ergative argument, the semantic effect of `T` doubling-as a argument is as if filling in `yu Ty` as the last argument of `H`, without occupying the case.
-- If `H...yo / end-of-sentence` includes neither an absolutive argument nor an ergative argument, the semantic effect of `T` is limited solely to the topic itself; it neither doubles-as nor occupies any case.
+2.7.2. For heavy verbs closed in the `H...yo / <end of sentence>` manner:
+- If `H...yo / <end of sentence>` already includes an absolutive argument, the semantic effect of `T` doubling-as a argument is as if filling in `ye Ty` as the last argument of `H`, without occupying the case.
+- If `H...yo / <end of sentence>` does not include an absolutive argument, but includes at least one ergative argument, the semantic effect of `T` doubling-as a argument is as if filling in `yu Ty` as the last argument of `H`, without occupying the case.
+- If `H...yo / <end of sentence>` includes neither an absolutive argument nor an ergative argument, the semantic effect of `T` is limited solely to the topic itself; it neither doubles-as nor occupies any case.
 
-2.7.3. For light verbs, an `Hy` ending in `-yuy(l)` or an `Ny` whose following argument is not a complement, is evaluated for topic-filling behaviour as 'first normally passing an argument via `yu(l)/u`, then being closed by `yo / end-of-sentence`'. Similarly, an `Hy` ending in `-yey(l)` or an `Ney` whose following argument is not a complement is evaluated for topic-filling behaviour as 'first normally passing an argument via `ye(l)/e`, then being closed by `yo / end-of-sentence`'.
+2.7.3. For light verbs, an `Hy` ending in `-yuy(l)` or an `Ny` whose following argument is not a complement, is evaluated for topic-filling behaviour as 'first normally passing an argument via `yu(l)/u`, then being closed by `yo / <end of sentence>`'. Similarly, an `Hy` ending in `-yey(l)` or an `Ney` whose following argument is not a complement is evaluated for topic-filling behaviour as 'first normally passing an argument via `ye(l)/e`, then being closed by `yo / <end of sentence>`'.
 
 2.7.4. `Nyl` is evaluated for topic-filling behaviour as 'first normally passing a complement via `ul`, then being closed by `uo/yuo`'. Similarly, `Neyl` is evaluated for topic-filling behaviour as 'first normally passing a complement via `el`, then being closed by `eo/yeo`'.
 
 *In the items above, 'argument / absolutive argument / ergative argument' all refer to arguments at the same level as `H`. 'Occupying' a case means: when the heavy verb is reopened after being closed, its subsequent arguments can no longer fill that case.*
 
-2.8. If, among the arguments of a heavy verb, there are no further arguments after a `(y)el` complement before closure by `o / end-of-sentence` (or an `eyl` complement in a light verb), that complement is treated as a complement of the topic. Alternatively, a `(y)ul` at the very front of a heavy verb's argument sequence (or `-yl` in a light verb) is defined as always indicating a complement of the topic.
+2.8. If, among the arguments of a heavy verb, there are no further arguments after a `(y)el` complement before closure by `o / <end of sentence>` (or an `eyl` complement in a light verb), that complement is treated as a complement of the topic. Alternatively, a `(y)ul` at the very front of a heavy verb's argument sequence (or `-yl` in a light verb) is defined as always indicating a complement of the topic.
 
 2.9. Combining 2.7 and 2.8, it follows that in phrases formed by `N1 N2eo` or `N1 N2eyl`, `N1` serves as the first absolutive; in `N1 N2uo` or `N1 N2yl`, `N1` serves as the first ergative. `N1 N2(e)y` with no argument is seen the same as `N1 N2` in the semantics of the genitive. 
 
@@ -115,7 +115,7 @@
 
 3.5.1. In `N ly V`, `N` is the topic of `l` and can be used to express the genitive/topic of `V` as a whole (for exceptions, see the next item), semantically similar to `N leu Vyo`, without suffering from the restriction of noun left-contraction; `N` can often semantically serve as the ergative/absolutive of `V` as a whole. `A ley Xy` means 'the genitive/topic of something done by / related to `X` as a whole is `A`'; `A ley ...` is frequently repurposed to express 'a topic that does not double-as an ergative or absolutive'.
 
-3.5.2. The strict definition of `ly` is: inspect the outermost verb record in its argument's return value; if the outermost verb is another `A ly`, introduce a whole-level genitive on the outermost verb of its argument as a whole (otherwise, operate on the whole as usual). If there are already multiple layers of `Nly`, subsequent genitive relations are updated synchronously. Thus, `Aly Bly Cly V` forms a pseudo-left-associativity (similar to `(((A)(B))(C))(V)`). Therefore, if `V = N0ly V0` in the previous item, it cannot receive the whole-unit operation. By contrast, `lu` lacks the ability to access its argument's outermost verb; `ley` can access it, but ignores it; therefore, the latter two always denote an operation on the whole.
+3.5.2. The strict definition of `ly` is: inspect the outermost verb record in its argument's return value; if the outermost verb is another `-l`, introduce a whole-level genitive on the outermost verb as a whole (otherwise, operate on the whole argument as usual). If there are already multiple layers of `Nly`, subsequent genitive relations are updated synchronously. Thus, `Aly Bly Cly V` forms a pseudo-left-associativity (similar to `(((A)(B))(C))(V)`). Therefore, if `V` in the previous item is `N0ly V0`, it cannot receive the whole-unit operation. By contrast, `lu` lacks the ability to access its argument's outermost verb; `ley` can access it, but ignores it; therefore, the latter two always denote an operation on the whole.
 
 3.6. `lyl/leyl` and `lul` are the light and heavy verbs connecting the topic of `l` with its `be/become` complement – that is, the copula in the usual sense. `lyl` and `leyl` have basically the same meaning (there is little difference between 'exist, then' and 'be existed-in, then'), and the shorter `lyl` is generally used. The inversion of `lyl/leyl` is `A lyl/leyl B -> lel B ye/yu A`.
 
@@ -147,7 +147,7 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 
 *The overall first ergative/absolutive of a compound verb is often equivalent or approximately equivalent to the next ergative/absolutive that its final verb would take. The overall second and higher ergatives/absolutives follow by analogy.*  
-*Only light verbs (including those formed from `Hy` but with no `-eu` argument in `H`) can perform the pseudo-left-associativity function on following arguments. In addition, when the next verb is a heavy verb, note that the outermost verb is not necessarily the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` still acts on `N1lu...o N2y` as a whole.*  
+*Only in light-verb forms (including those formed from `Hy` but with no `-eu` argument in `H`) can a special verb perform the pseudo-left-associativity function on following arguments. In addition, when the next verb is a heavy verb, note that the outermost verb is not necessarily the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` still acts on `N1lu...o N2y` as a whole.*  
 *Do not overuse `ly` when there is no ambiguity.*
 
 
@@ -236,7 +236,9 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 8.1. A list is a percolator `P_L`. When a list acts as a head upon a non-list, each item acts distributively. Any non-list head acting upon a list also acts distributively on each item and returns a list that continues to carry `P_L`. The list discharger `D_L` is called the anti-list.
 
-8.2. `Nćy` is defined as: inspect the outermost verb record in its argument's return value; if it is `-l`, build a list with that outermost verb as the last item and add the list item `N`; if it is `-ć`, continue adding list items; otherwise, build a list with the following unit as a whole as the last item. To make an argument whose outermost verb is `-l` serve as a whole as the last item of the list, the final `ćy` must use `ću`. `Nćey` obeys similar rules, but what it constructs is an anti-list. The action of `ćue...yUy` on the following argument can also have the aforementioned list-building feature, but that of `ćeu...yUy` does not. (`ćeu` can form a list in a different way.)
+8.2.1 `Nćy` can form pseudo-left-associativity with subsequent `-l/ć`. It is defined as: inspect the outermost-verb record in its argument's return value; if it is `-l/ćey`, build a list (`-l`) or an anti-list (`-ćey`) with that outermost verb as the last item and add the list item `N`; if it is `-ćy`, continue adding list items; otherwise, build a list with the following argument as a whole as the last item. To make an argument whose outermost verb is `-ly` serve as a whole as the last item of the list, the final `ćy` must use `ću`. 
+
+8.2.2. The action of `ćue...yuy` on the following argument can also have the aforementioned list-building feature, but that of `ćeu...yUy` does not. (`ćeu` can form a list in a different way.)
 
 8.3.1. There are multiple ways to construct a list:
 - `N1ćy N2ćy ... N_last ly` (expressing genitive semantics towards the following constituent) or `N1ćy N2ćy ... N_last (y)` (forming an argument of a higher-level heavy verb, or appearing at sentence end). 
@@ -245,23 +247,31 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 8.3.2. `lu/leu N1ćy N2ćy ... N_last yo` can package the entire list into a single noun so it can serve as a whole to form a genitive (without affecting percolation). To add `-u/e` to the list as a whole, one must form `leu N1ćy N2ćy ... N_last yu/ye`.
 
-8.4. The anti-list has two ways of construction:
-- `N1ćey N2ćey ... N_last (l)y`. The counterpart to `ću` is `će`; the counterpart to `ćue...yuy` is `ćue...yey`.
-- `H ćye/yu Xye/yu ćye/yu ...`. The placeholder symbol `ć` inside a `u/e` argument denotes 'fill from list items'. If all remaining positions from a certain item onward are `ćyu/ćye`, one only needs to write a single `ćyu/ćye` as the last formal argument; the `yu/ye` of this formal argument also carries the responsibility of passing in the list. Even if the last argument is not `ć`, one still needs to form `ćyu/ćye` at the end to signal passing in the list.
+8.3.3. A list with the last element being empty (`N1ćy N2ćy ... N_last_occupied ćy ly`, `N1ćy N2ćy ... N_last_occupied ć(y) <end of higher-level argument>` or `ćeu X1yeu X2yeu ... X_last_occupied yeutyU(y) / yeutyo`) is called a strong list; otherwise, it is called a weak list.
 
-8.5.1. When neither has discharged or been discharged, when a list becomes an argument/genitive of an anti-list, pairwise matching and joining are triggered, and the list structure ceases to exist. Joining with `H ćye/yu Xye/yu ćye/yu ...` is already defined in 8.4. When `N1ćueV1yuy N2ćueV2yuy... N_last (l)y` is discharged by `N01ćueV01yey ćueV02yey ... N0_last (l)y`, it means `N01V01 ‘<branch of N1>,V1 N02V02 ‘<branch of N2>,V2 ... N0_last ly <branch of N_last>`. When a term is `Nć(e)y` instead of `Nćue V yuy/yey`, its corresponding `V` is treated as `ly`. When the lengths differ, the shorter (anti-)list is seen to add `tć(e)y` terms at its end to compensate. `N1ćueV1yuy N2ćueV2yuy... N_last (l)y` can be discharged by `ćeyly` to mean `‘<branch of N1>,V1 ‘<branch of N2>,V2 ... <branch of N_last>`.
+8.4. Interaction between lists:
+- When neither has been discharged, two contacting weak list phrases express a parallel relation (if their lengths differ, it indicates 'one item may correspond to multiple items', left to context; disallowed in strict grammar). 
+- When neither has been discharged, if a strong list is the head of another list (strong or weak), they form a larger weak list via Cartesian product. 
 
-8.5.2. When neither has been discharged by another discharger, two list phrases express a parallel relation (if their lengths differ, it indicates 'one item may correspond to multiple items', left to context; disallowed in strict grammar). 
+8.5. The anti-list has two ways of construction:
+- `N1ćy N2ćy ... N_last ćey`, which can zip a list.
+- `H ćye/yu Xye/yu ćye/yu ...`, which can unpack a list.
 
-8.5.3 When neither has discharged another list, two anti-lists meeting span a larger anti-list via Cartesian product. (All lists mentioned in 8.5 include lists returned after percolating upward distributively.)
+8.6. When an un-discharged list becomes an argument/genitive of an anti-list, zipping and unpacking are triggered, and the list structure ceases to exist. 
 
-8.6. Typically, the most common forms of anti-lists are `Nećyu/Nućyu`. If a `P_L` is terminated by `Nećyu/Nućyu`, that `P_L` is unpacked to become a series of arguments of that `Ne/Nu`.
+- When `N1ćueV1yuy N2ćueV2yuy... N_last (l)y` is discharged by `N01ćueV01yuy ćueV02yuy ... N0_last ćue V0_last yey`, it means `N01V01 ‘<branch of N1>,V1 N02V02 ‘<branch of N2>,V2 ... N0_last V_last <branch of N_last>`. When a term is `Nć(e)y` instead of `Nćue V yuy/yey`, its corresponding `V` is treated as `ly`. When the lengths differ, the shorter (anti-)list is seen to add `tć(e)y` terms at its end to compensate. `N1ćueV1yuy N2ćueV2yuy... N_last (l)y` can be discharged by solely `ćey` to mean `‘<branch of N1>,V1 ‘<branch of N2>,V2 ... <branch of N_last>`.
 
-8.7. `(leu) N1ćy N2ćy ... N_last yu/ye ćyu/ćye` and `N1ćy N2ćy ... N_last ly N01ćey...` are permitted, indicating the unpacking and elimination of a list followed by building a new list. (In this case, the list is not an argument/genitive of the anti-list, hence they are not reduced.)
+- Unpacking by `H ćye/yu Xye/yu ćye/yu ...`: The placeholder symbol `ć` inside a `u/e` argument denotes 'fill from list items'. If all remaining positions from a certain item onward are `ćyu/ćye`, one only needs to write a single `ćyu/ćye` as the last formal argument; the `yu/ye` of this formal argument also carries the responsibility of passing in the list. Even if the last argument is not `ć`, one still needs to form `ćyu/ćye` at the end to signal passing in the list.
 
-8.8. `Nićuo` (written in brief form `Nćo`) denotes a `ćy`-list composed of multiple instances of the same name/kind.
+*The 'list' mentioned in 8.4 and 8.6 includes lists returned after percolating upward distributively.*
 
-*For a chain of `Nly/ćy/ćey` light verbs where each verb except the first is eligible to form pseudo-left-associativity with its preceding verb, it follows complete inter-verb left-associativity. For example, `N0ly N1ćy N2ly N3ly V_ordinary` means '((V) of (N3 of (N1 and N2))) of N0'.*        
+8.7. Typically, the most common forms of anti-lists are `Nećyu/Nućyu`. If a `P_L` is terminated by `Nećyu/Nućyu`, that `P_L` is unpacked to become a series of arguments of that `Ne/Nu`.
+
+8.8. `(leu) N1ćy N2ćy ... N_last yu/ye ćyu/ćye` and `N1ćy N2ćy ... N_last ly ćey...` are permitted, indicating the unpacking and elimination of a list followed by building a new list. (In this case, the list is not an argument/genitive of the anti-list, hence they are not reduced.)
+
+8.9. `Nićuo` (written in brief form `Nćo`) denotes a `ćy`-list composed of multiple instances of the same name/kind.
+
+*For a chain of `Nl/ć` light verbs where each verb except the first is eligible to form pseudo-left-associativity with its preceding verb, it follows complete inter-verb left-associativity. For example, `N0ly N1ćy N2ly N3ly V_ordinary` means '((V) of (N3 of (N1 and N2))) of N0'.*        
 *What follows `ćeu ... yuy` and `leu ... yuy` are arguments that the verb needs to act upon, rather than serving to build lists and genitive sequences the way `ćy/ćey` and `ly` do.*
 
 ---
@@ -323,7 +333,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 10.13. 'Answering a question' or 'judging a statement' is the action the listener expresses the return value of the sentence they have listened. Such return value is refered to as the first `ro` in their response. Hence they can answer by `(ro lyl) vēri/nori/...`. (Specially, for a selective question, they only have to answer `<the noun preceding hü>` for branches that are true.)
 
-10.14. Quantifiers: `Nićuezyo` (or `Nizaćo` for vocal clarity) means 'for every `N`', while `Nićuegyo` (or `Nigoćo`) meas 'for at leat one `N`'. They have to be discharged by `ćeyly`.
+10.14. Quantifiers: `Nićuezyo` (or `Nćoza`) means 'for every `N`', while `Nićuegyo` (or `Nćogo`) meas 'for at leat one `N`'. They have to be discharged by `ćey`.
 
 ---
 ## USAGE
@@ -352,7 +362,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 ---
 ### 12. Expressions
 
-12.1. `by/bu` means 'exceed in degree'. Comparative sentences commonly use list expressions such as `bećyu Xy ... ćy ...`, `bećyu ... ćy ... ly X`, or `ćeyly Xy ... ćuebyu ...` to compare `X`. Comparing an instance with an instance is equivalent to the comparative; comparing an instance with a class indicates that the instance exceeds in degree all instances in that class other than itself; if this instance belongs to the latter class, the expression is equivalent to the superlative (however, forming this sentence does not automatically imply that the instance belongs to that class, which differs from ordinary languages). `b` can also have no specified object for comparison: `buo` means 'more ...', `beo` means 'less ...'.
+12.1. `by/bu` means 'exceed in degree'. Comparative sentences commonly use list expressions such as `bećyu Xy ... ćy ...`, `bećyu ... ćy ... ly X`, or `ćey Xy ... ćuebyu ...` to compare `X`. Comparing an instance with an instance is equivalent to the comparative; comparing an instance with a class indicates that the instance exceeds in degree all instances in that class other than itself; if this instance belongs to the latter class, the expression is equivalent to the superlative (however, forming this sentence does not automatically imply that the instance belongs to that class, which differs from ordinary languages). `b` can also have no specified object for comparison: `buo` means 'more ...', `beo` means 'less ...'.
 
 12.2. 'Because' is generally expressed with `gys-cey`. `gys-nävisoy` means 'but', `gys-pacoy` means 'although'.
 
