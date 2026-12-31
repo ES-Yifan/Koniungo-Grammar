@@ -16,6 +16,8 @@
     % `...` -> \code{...}. 
     % Any chunk of letter(s) denote specific spellings in this language must be put inside of \eg{}, including those already inside \code{...}
     % -... -... -> \begin{numlist} \item ... \item ... \end{numlist}
+    % Replace the the chapter headings and section numbering with \section, \subsection, \subsubsection, and \paragraph.
+
 
 ---
 ## MORPHOSYNTAX
@@ -207,9 +209,11 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 6.1. Numerals are generally placed after nouns so that in the form `N1 + <numeral> + N2` it is clear that the numeral acts only on `N1`. Cardinal numerals are `Ni + <numeral>` (`i` is often omitted), and ordinal numerals are `N + ro/so + <numeral>`. The classifier construction is `<classifier/counter> + <numeral> + N`. Rules not used in formal/strict language: when a numeral is at the very front of a noun phrase, it applies to the entire noun phrase.
 
-6.2. Prepositional roots must take `-ry/-sy/-ty/-śy/-oy` to be transitive in a 'relative to' manner. Directly adding `-y` usually cannot express a relative relation.
+6.2. `vo/ro/so/to` is usually placed after nouns when specifying an instance. Similar to numerals, when `vo/ro/so/to` is at the very front of a noun phrase, it may apply to the entire noun phrase.
 
-6.3. `A anry/anoy B` means '`A` is inside `B`', and `A ēxry/ēxoy B` means '`A` is outside `B`'. Standalone `A ēx` and `A an` mean '`A` is outside / inside'. To express 'the outside / inside of `A`', one needs to use `ēxry A` and `anry A`; to use a noun phrase, one needs to use `A re-ēxyo` and `A re-anyo`, or `ēxru Ayo` and `anru Ayo`. `då` means below/downward and `sop` means above/upward, with similar usage. (Note: `dåruz` means 'upper / above', and `sopruz` means 'lower / below' – the presence of `-uz` reverses the meaning.)
+6.3. Prepositional roots must take `-ry/-sy/-ty/-śy/-oy` to be transitive in a 'relative to' manner. Directly adding `-y` usually cannot express a relative relation.
+
+6.4. `A anry/anoy B` means '`A` is inside `B`', and `A ēxry/ēxoy B` means '`A` is outside `B`'. Standalone `A ēx` and `A an` mean '`A` is outside / inside'. To express 'the outside / inside of `A`', one needs to use `ēxry A` and `anry A`; to use a noun phrase, one needs to use `A re-ēxyo` and `A re-anyo`, or `ēxru Ayo` and `anru Ayo`. `då` means below/downward and `sop` means above/upward, with similar usage. (Note: `dåruz` means 'upper / above', and `sopruz` means 'lower / below' – the presence of `-uz` reverses the meaning.)
 
 
 ---
@@ -254,14 +258,14 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 - When neither has been discharged, if a strong list is the head of another list (strong or weak), they form a larger weak list via Cartesian product. 
 
 8.5. The anti-list has two ways of construction:
-- `N1ćy N2ćy ... N_last ćey`, which can zip a list.
+- `N1ćy N2ćy ... N_last ćey`, which can zip a list. (the form of `ćey` similar to `ćue...yuy` is `ćue...yey`)
 - `H ćye/yu Xye/yu ćye/yu ...`, which can unpack a list.
 
 8.6. When an un-discharged list becomes an argument/genitive of an anti-list, zipping and unpacking are triggered, and the list structure ceases to exist. 
 
-- When `N1ćueV1yuy N2ćueV2yuy... N_last (l)y` is discharged by `N01ćueV01yuy ćueV02yuy ... N0_last ćue V0_last yey`, it means `N01V01 ‘<branch of N1>,V1 N02V02 ‘<branch of N2>,V2 ... N0_last V_last <branch of N_last>`. When a term is `Nć(e)y` instead of `Nćue V yuy/yey`, its corresponding `V` is treated as `ly`. When the lengths differ, the shorter (anti-)list is seen to add `tć(e)y` terms at its end to compensate. `N1ćueV1yuy N2ćueV2yuy... N_last (l)y` can be discharged by solely `ćey` to mean `‘<branch of N1>,V1 ‘<branch of N2>,V2 ... <branch of N_last>`.
+- When `N1ćueV1yuy N2ćueV2yuy... N_last (l)y` is discharged by `N01ćueV01yuy ćueV02yuy ... N0_last ćue V0_last yey`, it means `N01V01 ‘<branch of N1>,V1 N02V02 ‘<branch of N2>,V2 ... N0_last V_last <branch of N_last>`. When a term is `Nć(e)y` instead of `Nćue V yuy/yey`, its corresponding `V` is treated as `ly`. When the lengths differ, the shorter (anti-)list is seen to add `t` items at its end to compensate. `N1ćueV1yuy N2ćueV2yuy... N_last (l)y` can be discharged by solely `ćey` to mean `‘<branch of N1>,V1 ‘<branch of N2>,V2 ... <branch of N_last>`.
 
-- Unpacking by `H ćye/yu Xye/yu ćye/yu ...`: The placeholder symbol `ć` inside a `u/e` argument denotes 'fill from list items'. If all remaining positions from a certain item onward are `ćyu/ćye`, one only needs to write a single `ćyu/ćye` as the last formal argument; the `yu/ye` of this formal argument also carries the responsibility of passing in the list. Even if the last argument is not `ć`, one still needs to form `ćyu/ćye` at the end to signal passing in the list.
+- In `H ćye/yu Xye/yu ćye/yu ...`, the placeholder symbol `ć` inside a `u/e` argument denotes 'filled by an item from "the list acting as the very last argument of `H`"'. If all remaining positions from a certain item onward are `ćyu/ćye`, one only needs to write a single `ćyu/ćye` as the last argument. The very last `yu/ye` of a `H` containing `ć` carries the responsibility of passing in the list to unpack, instead of filling the next trivial argument of `H`. (The actual number of arguments filled by list items is determined by the length of the list, hence `ćyu/ćye` as the last argument is not ambiguous; if the list is not long enough, redundant `ć`s are filled by `t`.)
 
 *The 'list' mentioned in 8.4 and 8.6 includes lists returned after percolating upward distributively.*
 
