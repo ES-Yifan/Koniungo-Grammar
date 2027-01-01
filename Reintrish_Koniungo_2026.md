@@ -67,7 +67,7 @@
 
 2.4.2 `-liy` (often written briefly as `-li`, sometimes even as `-l`) denotes a 'be/become'-type complement, and `-ly` (abbreviated to `-l`) denotes a 'then-do'-type complement. Except that in `lyl/lel` and in keyword arguments the `-l` means `-li(y)`, `-l` in other cases means `-ly` by default.
 
-2.5. If an argument is passed as `ty` and only `ty`, it indicates that this argument is skipped – it can be anything and we do not care – but it still occupies the slot. If the case occupied by `t` is the outermost ergative among all arguments, we can usually understand it as 'equivalent to not having been passed'.
+2.5. If an argument is passed as `t(y)` and only `t(y)`, it indicates that this argument is skipped – it can be anything and we do not care – but it still occupies the slot. If the case occupied by `t` is the outermost ergative among all arguments, we can usually understand it as 'equivalent to not having been passed'.
 
 2.6. For light verbs of the form `N1N2y/N1N2ey` and heavy verbs of the form `N1N2U` or `N1leuXyU`, the genitive `N1` is called the topic `T` of that (light/heavy) verb. The segmentation of `N1N2` is usually (but not necessarily) required such that `N2` is indivisible. When there is no `N1`, or in rigorous analysis that does not allow segmentation ambiguity, the topic is treated as `t`. `T` can *double-as* an argument of a light/heavy verb.
 
@@ -131,9 +131,9 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 3.8. `A dey X(y)` means that `A` 'is acted upon by `X`', treating `A` as the absolutive of `X` as a whole. In `A de Xyu/ye ...`, `A` fills the next absolutive / outer first absolutive of `X`, and subsequent `yu` starts from the next case following `A`; the ergative is unaffected by `A`'s presence. `A dy X(y)` means that `A` 'does `X`', treating `A` as the ergative of `X` as a whole. In `A du Xye/yu ...`, `A` serves as the next ergative / outer first ergative of `X`, and any `ye` added afterwards follows after it; the absolutive is unaffected by `A`'s presence.
 
-3.9. `j` has the same syntax as `d`. Although the semantics of `j` indicate that the participants of the first ergative and the first absolutive are identical, this does not mean both arguments are filled simultaneously in syntax. The first `ye` after `je` still indicates the first ergative, and the first `yu` after `ju` still indicates the first absolutive. This is mainly to express that having the same participant semantically in both cases does not mean the two arguments are completely identical, as well as to reserve an argument indicating the mode/pattern for later list constructions expressing actions upon oneself. `jyl` can mean 'do by oneself / on one's own'.
+3.9. `j` has the same syntax as `d`. Although the semantics of `j` indicate that the participants of the first ergative and the first absolutive are the same thing, this does not mean both arguments are filled simultaneously in syntax. The first `ye` after `je` still indicates the first ergative, and the first `yu` after `ju` still indicates the first absolutive. This is mainly to express that having the same participant semantically in both cases does not mean the two arguments are completely identical, as well as to reserve an argument indicating the mode/pattern for later a list's action upon itself. `jyl` can mean 'do by oneself / on one's own'.
 
-3.10. `x` has the same syntax as `d`, except that semantically it carries an 'adversative / involuntary' nuance, usually expressing doing something or having something done involuntarily or unfortunately. `xyl` can syntactically and trivially express 'do while suffering / do as a victim'.
+3.10. `x` has the same syntax as `d`, except that semantically it carries an 'adversative / involuntary' nuance, usually expressing doing something or having something done involuntarily or unfortunately. `xyl` can syntactically trivially express 'do while suffering / do as a victim'.
 
 ---
 
@@ -214,7 +214,7 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 6.5. `A anry/anoy B` means '`A` is inside `B`', and `A ēxry/ēxoy B` means '`A` is outside `B`'. Standalone `A ēx` and `A an` mean '`A` is outside / inside'. To express 'the outside / inside of `A`', one needs to use `ēxry A` and `anry A`; to use a noun phrase, one needs to use `A re-ēxyo` and `A re-anyo`, or `ēxru Ayo` and `anru Ayo`. `då` means below/downward and `sop` means above/upward, with similar usage. (Note: `dåruz` means 'upper / above', and `sopruz` means 'lower / below' – the presence of `-uz` results in the change of meaning.)
 
-6.6. The ablative can often express implicit negation; for example, `forp` means 'banning / prohibition', and `forpoy` means 'to prohibit / to forbid'. The first argument of `Nou` denotes the thing eliminated or moved away, and the second argument denotes another thing replacing it as a result of that action.
+6.6. The ablative can often express implicit negation; for example, `forp` means 'banning / prohibition', and `forpoy` means 'to prohibit / to forbid (from)'. The first argument of `Nou` denotes the thing eliminated or moved away, and the second argument denotes another thing replacing it as a result of that action.
 
 ---
 ### 7. Punctuation
@@ -223,11 +223,15 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 7.2. In this language, the question mark `?` and exclamation mark `!` are equivalent to light verbs, do not serve to segment sentences, and are placed at the beginning of an interrogative sentence or interrogative clause.
 
-7.3. Regarding 1.11, we consider full-stops and commas to have an inexhaustible supply of right parentheses. However, additional constituents may follow after a comma.
+7.3. Regarding 1.11, we consider full-stops and commas to have an inexhaustible supply of right parentheses. When additional constituents follow after a comma, we see the heavy verb(s) closed by the comma as nominalised and able to be a genitive.
 
-7.4. The comma in this language functions more like a parenthesis closer. For ordinary rhythmic pause markers, en-dashes (between words) and hyphens (within words) are used; neither of these two symbols has any effect on structure.  
+7.4. There is also an anti-comma `‘` that can pair with a comma. Unpaired `,` closes all unclosed parentheses before it. But when paired as `‘...,`, the comma closes only the unclosed parentheses within the paired region without affecting anything before the anti-comma, effectively making `‘...,` form a nominalised whole. 
 
-7.5. There is also a anti-comma `‘` that can pair with a comma; when paired as `‘...,`, the comma closes only the unclosed parentheses within the paired region without affecting anything before the anti-comma, effectively making `‘...,` form a nominal whole. Double anti-commas and double commas form quotation marks: `‘‘...,,`. However, using commas to close parentheses is generally not recommended.
+7.5. Double anti-commas and double commas form quotation marks: `‘‘...,,`. 
+
+7.6. The comma in this language functions more like a parenthesis closer. For ordinary rhythmic pause markers, en-dashes (between words) and hyphens (within words) are used; neither of these two symbols has any effect on syntax.  
+
+7.7. However, using commas to close parentheses is generally not recommended, since they are hard to vocally distinguish.
 
 
 ---
@@ -278,62 +282,86 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 ---
 ### 9. Interrogatives
 
-9.1. `his` and `hü` are interrogative percolators `P_Q`, whose discharger `D_Q` is the action of `z/g/f/?` on an absolutive. Something marked by `his` cancels its `his` marker and participates in the meaning when it becomes an absolutive (not an ergative) of `z/g/f/?`.
+9.1. `his` and `hü` are interrogative percolators `P_Q`, whose discharger `D_Q` is the action of `z/g/f/?` on an absolutive. Something marked by `his` loses its `his` marker and participates in the semantics when it becomes an absolutive (not an ergative) of `z/g/f/?`.
 
-9.2. Special (wh-) questions use `his`; polar (yes–no) questions and alternative questions use `hü`. Moreover, `his` and `hü` can be discharged simultaneously. An alternative question is simply a sentence that uses multiple `hü`s.
+9.2. `his/hü` is generally placed after the noun under discussion. If `his` is preceded by a noun, it means 'what `<noun>` / which `<noun>`' (querying an instance from the class represented by the preceding noun); if there is no preceding noun, it means 'what'.
 
-9.3. `his/hü/nü` is generally placed after the noun under discussion. If `his` is preceded by a noun, it means 'what `<noun>` / which `<noun>`' (querying an instance from the class represented by the preceding noun); if there is no preceding noun, it means 'what'.
+9.3. `hü` emphasises that its preceding noun is the interrogative focus (the key point of determining if the expression is true or false). The situation where no noun precedes `hü` is also allowed. Multiple occurrences of `hü` on the same branch before discharge denote multiple foci in a single question.
 
-9.4. `his/hü` forms restrictive clauses together with `z`, such as `zu ... his ... yo` or `his ... z`. The absolutive of `z` is the condition to be satisfied, and the ergative of `z` is the thing being restricted. `z` may lack an ergative.
+9.4. Special (wh-) questions use `his`; polar (yes–no) questions often use `hü` (when discharged by `?`, `hü` can be omitted). Lists can be used to question multiple things simultaneously. For example, a selective question is a sentence that uses multiple `hü`s on multiple list branches.
 
-9.5. `g/f` and `z` are syntactically identical, but semantically different. `g` denotes non-restrictive modification of an instance, whereas `z` denotes restriction of a class. `fu/fy` means 'when'. `z` finds an instance within a class, whereas `fu` finds a segment along an instance's worldline. `f/g` may also lack an ergative.
+9.5. `his` and `hü` can be discharged simultaneously. When both `his` and `hü` appear in the same list branch within the same `z/g/f/?` layer, it adds an interrogative focus on `hü`, but this expression still asks about `his`.
 
-9.6. The ergative of `z` generally takes `Ni`, because restriction operates on a class, even though this `-i` is almost always omitted. A noun preceding `his` always represents a class and does not need an extra `hi`. `f` and `g` take an instance as their ergative most of the time. `f` and `g` may also take `Ni` as their ergative, but this has no effect on restricting the class.
+9.6. If `his` appears repeatedly in a special question or on the same list branch within the same `z/g/f/?` layer, it refers to the same entity. To ask about different things simultaneously on the same list branch within the same `z/g/f/?` layer, use `hićis`, `hićas`, `hićos`. If `hićis/hićas/hićos` are used, `z/g/f/?` will return a list, or a list inside the original list.
 
-9.7. If `z` has multiple absolutives, it means finding an ergative for which the conjunction (AND) of those absolutives holds. If `g` has multiple absolutives, it means finding an ergative for which the disjunction (OR) of those absolutives holds. Multiple absolutives of `f`: `A fu B yu C yu D yo E` means 'if `A` satisfies 'if (if `B`, then `C`), then `D`', then `AE` holds'.
+---
 
-9.8. `<empty genitive> + zućyu` denotes the conjunction (AND) of all list elements; `<empty genitive> + gućyu` denotes the disjunction (OR) of all list elements. A `ćy`-list that remains undischarged at the end of a sentence defaults to 'and'.
+9.7.1. When an outermost `?` discharges a question (branch) whose `F_Q` does not contain `his`, it returns:
+- `vēri/<the noun preceding hü>`, if the expression is True;
+- `nori`, if the expression is False;
+- 'the question itself ("whether ...")', if the expression is Undetermined.
 
-9.9. Lists can be used to question multiple things simultaneously, which is the general way to construct alternative questions.
+9.7.2. When an outermost `?` discharges a question (branch) whose `F_Q` contains `his`, it returns:
+- the subset of the noun preceding `his` (or a noun class that can be put in the place of `his` when no noun precedes `his`, or different nouns precede `his` in multiple occurrences) or an instance of it, that can make the expression true;
+- `nori`, when the expression cannot be true whatever `his` takes;
+- 'the question itself ("whether ...")', if the expression is Undetermined.
 
-9.10. If `his` appears repeatedly in a special question or on the same list branch within the same `z/g/f/?` layer, it refers to the same entity. To ask about different things simultaneously on the same list branch within the same `z/g/f/?` layer, use `hićis`, `hićas`, `hićos`. If `hićis/hićas/hićos` are used, `z/g/f/?` will return a list, or a list inside the original list.
+9.8. `his/hü` forms restrictive clauses together with `z`, such as `zu ... his ... yo`. The absolutive of `z` is the condition to be satisfied, and the ergative of `z` is the thing being restricted. `z` may lack an ergative.
 
-9.11. If there are multiple nested layers of `z/g/f/?`, and a `his` belonging to an outer layer is placed inside an inner `z/g/f/?`, that `his` must become `lohis`.
+9.9. When a non-outermost `?` discharges a question (branch), or when a `z` discharges a question (branch) without `his`, it always returns the question itself.
 
-9.12. If a phrase ending in `z` is placed directly before a noun, that `z`-phrase is considered a pre-modifier of the noun. (Segmentation ambiguity also exists for the noun after `z`; in this case, `zey/ze` or `zly/zlu` can be used to indicate that everything following is what is being restricted.) Special rule: in `H...hisyoz`, if `z` is followed by a noun, it can be written in brief form as `H...z` (omitting both `his` and the right parenthesis), as if `z` itself contained the right parenthesis in this case (structurally, `z` in this situation can be treated as `o`). Examples include configurations such as `u/e...yz`, `Nuz`, and `Nez`. In `Nu Xyz M`, the `his` corresponding to `M` serves as an argument of `X` itself, whereas in `Nu Xyuz M`, it serves as the next argument of `N`.
+9.10. When a `z` discharges a question (branch) whose `F_Q` contains `his`, it returns:
+- the subset of the noun preceding `his` and of the ergative of `z` (or a subset of only the ergative of `z` when no noun precedes `his`, or different nouns precede `his` in multiple occurrences) or an instance of it, that can make the expression true; (as `z`'s return value often becomes an argument/genitive, hence it is usually an instance)
+- `nori`, when the expression cannot be true whatever `his` takes.
 
-9.13. In particular, if there is no `his` inside `zu/gu ... yo`, `his` defaults to being just before the final `yo`. If there is no `his` inside `fu ... yo`, it symply means the ergative of `f` does not correspond to a constituent in `fu ... yo`. (the ergative only gives a worldline to select from)
+---
+
+9.11. `g/f` and `z` are syntactically identical, but semantically different. `g` adds non-restrictive description of an instance, which carries affirmative percolator (see the next section); `fu/fy` means 'when'. `z` denotes restriction of a class (finding an instance within a class), whereas `fu` finds a segment along an instance's worldline. `f/g` does not affect the noun class and returns its original ergative (with time modification or affirmative percolator). `f/g` may also lack an ergative.
+
+9.12. The ergative of `z` generally takes `Ni`, because restriction operates on a class, even though this `-i` is almost always omitted. A noun preceding `his` always represents a class and does not need an extra `hi`. `f` and `g` take an instance as their ergative most of the time. `f` and `g` may also take `Ni` as their ergative, but this means a time modification or a description on each instance of the class, and has no effect on restricting the class.
+
+9.13. If `z` has multiple absolutives, it means finding an ergative for which the conjunction (AND) of those absolutives holds. If `g` has multiple absolutives, it means finding an ergative for which the disjunction (OR) of those absolutives holds. Multiple absolutives of `f`: `A fu B yu C yu D yo E` means 'if `A` satisfies 'if (if `B`, then `C`), then `D`', then `AE` holds'.
+
+9.14. `<empty genitive> + zućyu` denotes the conjunction (AND) of all list elements; `<empty genitive> + gućyu` denotes the disjunction (OR) of all list elements. A `ćy`-list that remains undischarged at the end of a sentence defaults to 'and'.
+
+9.15. If there are multiple nested layers of `z/g/f/?`, and a `his` belonging to an outer layer is placed inside an inner `z/g/f/?`, that `his` must become `lohis`.
+
+9.16. In particular, if there is no `his` inside `zu/gu ... yo`, `his` defaults to being just before the final `yo`. If there is no `his` inside `fu ... yo`, it symply means the ergative of `f` does not correspond to a constituent in `fu ... yo`. (the ergative only gives a worldline to select from)
 
 ---
 ### 10. Negation and Truthfulness
 
 10.1. `noy/nou ...` can express negation of an argument. Essentially, both `hin` and `noy/nou` output the negation of something as a single 'true' whole.
 
-10.2. `nü` is the negation percolator `P_N`, attached after a noun, whose discharger is `zućyu/gućyu`. `nü` turns the entire sentence branch (an item in a `ćy`-list) negative, and emphasises that the preceding noun is the focus of negation (meaning the source of negation most likely lies there, though not guaranteed).
+10.2. `nü` is the negation percolator `P_N`, attached after a noun, whose discharger is `zućyu/gućyu`. 
 
-10.3. Expressions like 'merely' and 'only' contain not only an affirmative component, but also the negation of other things. In this language, an affirmative word cannot negate the existence of other things, so this negation must be indicated explicitly. The full form for 'only `N`' is `N lu loćy hininü yo` (structure: `lu...yo` acts on the entire `ćy`-list structure; one branch of this list is the placeholder `lo`, and the other is `hini+nü` ('no non-...')). It is almost always written in brief form as `ćinin`.
+10.3. `nü` turns the entire sentence branch (an item in a `ćy`-list) negative, and emphasises that the preceding noun is the focus of negation (meaning the source of negation most likely lies there, though not guaranteed). The situation where no noun precedes `nü` is also allowed. Multiple occurrences of `nü` on the same branch before discharge denote a single negation with multiple foci.
 
-10.4. `nou/noy` originates from the ablative. `nou A yu B` means '`A` in not true, but `B` is true'.
+10.4. Expressions like 'merely' and 'only' contain not only an affirmative component, but also the negation of other things. In this language, an affirmative word cannot negate the existence of other things, so this negation must be indicated explicitly. The full form for 'only `N`' is `N lu loćy hininü yo` (structure: `lu...yo` acts on the entire `ćy`-list structure; one branch of this list is the placeholder `lo`, and the other is `hini+nü` ('no non-...')). It is almost always written in brief form as `ćinin`.
 
-10.5. The effect of `nü` penetrates through `noy/nou`. `noy A ly B nü` means 'It is false that `A` did not do `B`, and what `A` did not do is most likely non-`B`'.
+10.5. `nou/noy` originates from the ablative. `nou A yu B` means '`A` in not true, but `B` is true'.
 
-10.6. Multiple occurrences of `nü` on the same branch before discharge denote a single negation with multiple foci.
+10.6. The effect of `nü` penetrates through `noy/nou`. `noy A ly B nü` means 'It is false that `A` did not do `B`, and what `A` did not do is most likely non-`B`'.
 
 10.7. When an expression with `hin/noy/nou` negation or discharged `nü` is the argument of another nagation word, the expression as a whole is negated. It can hence construct double negation.
 
-10.8. When discharging a question (branch) whose only `F_Q` type is `hü`, it returns `vēri/<the noun preceding hü>` (True) or `nori` (False). A question (branch) with `his` but whose expression cannot be true whatever `his` is can also return `nori`.
+10.8. If a `nori` is returned by discharging a question with an interrogative focus(foci), the `nori` carries a discharged negation focus on where there is the interrogative focus.
 
-10.9. When both `his` and `hü` appear in the same list branch within the same `z/g/f/?` layer, it adds an interrogative focus on `hü`. This expression still asks about `his` (if the `his` can have a value to make the expression true) or a `nori` with a negation focus on the interrogative focus.
+---
 
-10.10. A statement (a whole sentence that is not an argument of anything (such as not acted on by `?`)) is seen as having a default outermost head: `<EVENT CHECKER>`. `<EVENT CHECKER>` is a discharger of any perlocator. `<EVENT CHECKER>` acting on a statement returns `vēri`/`nori` based on whether the listener thinks the statement is true.
+10.9. A statement (a whole sentence that is not an argument of anything (such as not acted on by `?`)) is seen as having a default outermost head: `<EVENT CHECKER>`. `<EVENT CHECKER>` is a discharger of any perlocator. 
 
-10.11.`?/<EVENT CHECKER>` also discharges `nü`. Hence, judging/answering a sentence with a `nü` not discharged by any word depeneds on the truthfulness of the whole expression after the `nü` has been discharged. Though `<EVENT CHECKER>` discharges `P_L` and `P_Q`, it still returns a list when there are multiple questions.
+10.10. `g` clause discharges a `P_Q` but forms another percolator dischargeable by `<EVEN CHECKER>`, which is called an affirmative percolator `P_A`. `gü` is also a `P_A` and can denote an affirmative focus.
 
-10.12. Finding a return value of `z/?/<EVENT CHECKER>` is a duty of the listener.
+10.11. When a speaker says a whole statement, they assert their whole sentence and all `g` clauses inside it are true. `<EVENT CHECKER>` acting on a statement returns `vēri`/`nori` based on whether the listener thinks the statement (along with all its `g` clauses) is true.
 
-10.13. 'Answering a question' or 'judging a statement' is the action the listener expresses the return value of the sentence they have listened. Such return value is refered to as the first `ro` in their response. Hence they can answer by `(ro lyl) vēri/nori/...`. (Specially, for a selective question, they only have to answer `<the noun preceding hü>` for branches that are true.)
+10.12.`?/<EVENT CHECKER>` also discharges `nü`. Hence, the return value of a sentence with a `nü` not discharged by any word depeneds on the truthfulness of the whole expression after the `nü` has been discharged. Though `<EVENT CHECKER>` discharges `P_L` and `P_Q`, it still returns a list when there are multiple questions.
 
-10.14. Quantifiers: `Nićuezyo` (or `Nćoza`) means 'for every `N`', while `Nićuegyo` (or `Nćogo`) meas 'for at leat one `N`'. They have to be discharged by `ćey`.
+10.13. Finding a return value of `z/f/?/<EVENT CHECKER>` is a duty of the listener.
+
+10.14. 'Answering a question' or 'judging a statement' is the action the listener expresses the return value of the sentence they have listened. Such return value is refered to as the first `ro` in their response. Hence they can answer by `(ro lyl) vēri/nori/...`. (Specially, for a selective question, they only have to answer `<the noun preceding hü>` for branches that are true.)
+
+10.15. Quantifiers: `Nićuezyo` (or `Nćoza`) means 'for every `N`', while `Nićuegyo` (or `Nćogo`) meas 'for at leat one `N`'. They have to be discharged by `ćey`.
 
 
 ---
@@ -345,13 +373,17 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 11.2. `fu his`, `zu his`, and `gu his` (when directly adjacent) can be written in brief form as `fus`, `zus`, and `gus`. Their `y`-versions work analogously: `fys/zys/gys`.
 
-11.3. The construction `N1z N2` is allowed for modifying `N2`, where `N1` does not contain `his`. This usage is common when `N1` denotes 'something with ... property' rather than the fact of 'having ... property', and one wants to express 'an `N2` with ... property'. However, things that can already be expressed with `N1 N2` need not be written as `N1z N2`.
+11.3.1. If a phrase ending in `z` is placed directly before a noun, that `z`-phrase is considered a pre-modifier of the noun. `...his...z N` can be seen as `...his...ze N yo`. (Segmentation ambiguity also exists for the noun after `z`; in this case, `zey/ze` or `zly/zlu` can be used to indicate what is being restricted.) 
 
-11.4. In pre-modifying `-z` modifiers, one generally tries to use constituent inversion to form the pattern in 9.12 so as to avoid an explicit `his`.
+11.3.2. Special rule: in `H...hisyoz`, if `z` is followed by a noun, it can be written in brief form as `H...z` (omitting both `his` and the right parenthesis), as if `z` itself contained the right parenthesis in this case (structurally, `z` in this situation can be treated as `o`). Examples include configurations such as `u/e...yz`, `Nuz`, and `Nez`. In `Nu Xyz M`, the `his` corresponding to `M` serves as an argument of `X` itself, whereas in `Nu Xyuz M`, it serves as the next argument of `N`.
+
+11.3.3. In pre-modifying `-z` modifiers, one generally tries to use constituent inversion to form the pattern in 11.3.2 so as to avoid an explicit `his`.
+
+11.4. The construction `N1z N2` is allowed for modifying `N2`, where `N1` does not contain `his`. This usage is common when `N1` denotes 'something with ... property' rather than the fact of 'having ... property', and one wants to express 'an `N2` with ... property'. However, things that can already be expressed with `N1 N2` need not be written as `N1z N2`.
 
 11.5. Adverbial clauses can use `...yue...`, `...yely...`, `...yozus...`, `...yofus...`, `<certain prepositional roots>+u...yu`, `yel...yul...`, and so on. One generally looks for the most concise way.
 
-11.6. `fu...yo` phrases can, but do not have to, be placed after a noun; they can actually also form `fu...yo N...`, or even `fu..., N...`. Additionally, `safu/safy` means 'if' (condition in the future), while `vafu/vafy` means conditions in the past. `vafu/vafy + <future tense>`, `safu/safy + <past tense>`, and `rafu/rafy + <any>` can denote subjunctive mood. (Notably, the head of `safu...o` do not have to add extra `say/sao`; same for `vafu`.)
+11.6. `fu...yo` phrases can, but do not have to, be placed after a noun; they can form  `N fu...yo ...`, `fu...yo N...`, or even `fu..., N...`. Additionally, `safu/safy` means 'if' (condition in the future), while `vafu/vafy` means conditions in the past. `vafu/vafy + <future tense>`, `safu/safy + <past tense>`, and `rafu/rafy + <any>` can denote subjunctive mood. (Notably, the head of `safu...o` do not have to add extra `say/sao`; same for `vafu`.)
 
 11.7. Pronouns can actually also be understood as percolators that 'discharge at certain specific heads' – for example, personal pronouns discharging at verbs capable of expressing reported speech, `vi` discharging at an exclamation mark, and so on. However, there is generally no need to make it that complicated.
 
