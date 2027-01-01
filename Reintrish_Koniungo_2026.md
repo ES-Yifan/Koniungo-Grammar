@@ -1,5 +1,5 @@
 # Reintrish Language Koniungo (2026 Edition)
-*by Emushi SAKURABA | ver 0.1.1*
+*by Emushi SAKURABA | ver 0.2.0*
 
 
 >**Notation Rules:**  
@@ -16,7 +16,7 @@
     % `...` -> \code{...}. 
     % Any chunk of letter(s) denote specific spellings in this language must be put inside of \eg{}, including those already inside \code{...}
     % -... -... -> \begin{numlist} \item ... \item ... \end{numlist}
-    % Replace the the chapter headings and section numbering with \section, \subsection, \subsubsection, and \paragraph.
+    % Replace the the chapter headings and section numbering (X., X.Y., X.Y.Z.) with \section, \subsection, \subsubsection, and \paragraph, respectively.
 
 
 ---
@@ -51,7 +51,6 @@
 1.12. By special convention, hereafter `Nuy` is always treated as macro-expanded to `Neoy`. (does not affect `-yuy`.)
 
 1.13. `Ho U/y` and `HYyo U/y` (excluding `No U/y`) mean the `H` reopens its scope, but the existence of `o` may have other effects, so it is different from `Hy`.
-
 
 ---
 ### 2. Cases
@@ -95,10 +94,9 @@
 
 2.11. Although the capacity for infinitely many arguments is reserved, most words only have one or two absolutives. Words can generally be used with only absolutive arguments supplied, and when there is no ergative (or when the sole ergative is equivalent to `t`), they behave like the middle voice. If a word receives more absolutives than defined, the additional absolutives semantically express 'then-do'-type complements (and can still take stacked complements), with no syntactic effect, as if temporarily extending the meaning of the absolutive. Arguments can also be freely added via 'keyword arguments'.
 
-
-*A 'then-do' type complement means: the constituent the complement refers to, in a 'as a result' manner, acts as a topic of the phrase inside the complement as a whole.*   
-*`No` cannot break left-associativity, hence in `N1o N2 V` the `N2` acts as an adverbial of `N2` instead of `V`. 
-*In rules 2.5 – end of Chapter 2, the `-ul/el/yl` notation also takes `-liy/li/ly` complements into account, as they are structuraly the same if considering its impact on other cases.*
+*A 'then-do' type complement means: the constituent the complement refers to, in a 'as a result' manner, acts as a topic of the phrase inside the complement as a whole.*    
+*`No` cannot break left-associativity, hence in `N1o N2 V` the `N2` acts as an adverbial of `N2` instead of `V`.* 
+*In rules 2.5 – end of Chapter 2, the `-ul/el/yl` notation also takes `-liy/li/ly` complements into account, as they are structuraly the same if considering its impact on other cases.* 
 
 ---
 ### 3. Copula Operator and Pipe Operators
@@ -139,7 +137,7 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 ---
 
-3.11. The standard nominalised SVO (EVA) sentence pattern is `N_E N_V u N_A yo`, and the standard SOV (EAV) sentence pattern is `N_E du/lu N_A (ly/dey) Vo`. However, there are many other ways to express these.
+3.11. The standard SVO (EVA) sentence pattern is `N_E N_V y N_A` or nominalised `N_E N_V u N_A yo`, and the standard SOV (EAV) sentence pattern is `N_E du/lu N_A (ly/dey) Vo`. However, there are many other ways to express these.
 
 3.12. A freer basic sentence pattern is `leu Aly Bly ... Xy Yy ... Zyu/ye Wyu/ye ... P(yo C)`, where the sentence-initial `leu` may be omitted. This allows sentences composed solely of `Ny`-form verbs without `Nu/Ne` forms, and `leu` can be added as needed as a standalone left parenthesis (even resembling *that* in English subordinate clauses). However, this usage does not completely replace `Nu/Ne`.
 
@@ -185,7 +183,7 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 5.5. The nouns `vao/rao/sao/tao` denote perfective (completed), progressive (ongoing), prospective (preparatory), and 'merely proposed', respectively.
 
-5.6. The verbs `vy/ry/sy/ty` carry both their original basic meanings and their aspectual meanings. `bay` means 'be able to / can'. These tense/aspect verbs do not automatically indicate that the 'subject' of the next verb is the same as that of the tense/aspect verb; to carry it over, `lo` is often inserted between the two verbs. (In fact, `-l/-ly` are more oftenly used, since ascpects are low-key complements of those physical directions).
+5.6. The verbs `vy/ry/sy/ty` carry both their original basic meanings and their aspectual meanings. `bay` means 'be able to / can'. These tense/aspect verbs do not automatically indicate that the topic of the next verb is the same as that of the tense/aspect verb; to carry it over, one may use `-l/-ly`, since aspects are low-key complements of those physical directions.
 
 5.7. `mi` is the first-person pronoun, `ria` is the second-person pronoun, and `sio` is the third-person pronoun. `milir` denotes the first-person plural, `vilir` denotes the first-and-second-person (inclusive) plural, `rialir` denotes the second-person plural, and `siolir` denotes the third-person plural.
 
@@ -204,15 +202,19 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 5.14. `mil/vil/rial/siol` indicates a trivial noun meaning 'person from us(exc.)/us(inc.)/you(plu.)/them'. `mili/vili/riali/sioli` hence forms a class.
 
 ---
-### 6. Numerals and Relative Positions
+### 6. Numerals, Relative Positions, etc.
 
 6.1. Numerals are generally placed after nouns so that in the form `N1 + <numeral> + N2` it is clear that the numeral acts only on `N1`. Cardinal numerals are `Ni + <numeral>` (`i` is often omitted), and ordinal numerals are `N + ro/so + <numeral>`. The classifier construction is `<classifier/counter> + <numeral> + N`. Rules not used in formal/strict language: when a numeral is at the very front of a noun phrase, it applies to the entire noun phrase.
 
-6.2. `vo/ro/so/to` is usually placed after nouns when specifying an instance. Similar to numerals, when `vo/ro/so/to` is at the very front of a noun phrase, it may apply to the entire noun phrase.
+6.2. Reading numbers: (incomplete)
 
-6.3. Prepositional roots must take `-ry/-sy/-ty/-śy/-oy` to be transitive in a 'relative to' manner. Directly adding `-y` usually cannot express a relative relation.
+6.3. `vo/ro/so/to` is usually placed after nouns when specifying an instance. Similar to numerals, when `vo/ro/so/to` is at the very front of a noun phrase, it may apply to the entire noun phrase.
 
-6.4. `A anry/anoy B` means '`A` is inside `B`', and `A ēxry/ēxoy B` means '`A` is outside `B`'. Standalone `A ēx` and `A an` mean '`A` is outside / inside'. To express 'the outside / inside of `A`', one needs to use `ēxry A` and `anry A`; to use a noun phrase, one needs to use `A re-ēxyo` and `A re-anyo`, or `ēxru Ayo` and `anru Ayo`. `då` means below/downward and `sop` means above/upward, with similar usage. (Note: `dåruz` means 'upper / above', and `sopruz` means 'lower / below' – the presence of `-uz` reverses the meaning.)
+6.4. Prepositional roots must take `-ry/-sy/-ty/-śy/-oy` to be transitive in a 'relative to' manner. Directly adding `-y` usually cannot express a relative relation.
+
+6.5. `A anry/anoy B` means '`A` is inside `B`', and `A ēxry/ēxoy B` means '`A` is outside `B`'. Standalone `A ēx` and `A an` mean '`A` is outside / inside'. To express 'the outside / inside of `A`', one needs to use `ēxry A` and `anry A`; to use a noun phrase, one needs to use `A re-ēxyo` and `A re-anyo`, or `ēxru Ayo` and `anru Ayo`. `då` means below/downward and `sop` means above/upward, with similar usage. (Note: `dåruz` means 'upper / above', and `sopruz` means 'lower / below' – the presence of `-uz` results in the change of meaning.)
+
+6.6. The ablative can often express implicit negation; for example, `forp` means 'banning / prohibition', and `forpoy` means 'to prohibit / to forbid'. The first argument of `Nou` denotes the thing eliminated or moved away, and the second argument denotes another thing replacing it as a result of that action.
 
 ---
 ### 7. Punctuation
@@ -269,7 +271,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 8.7. Typically, the most common forms of anti-lists are `Nećyu/Nućyu`. If a `P_L` is terminated by `Nećyu/Nućyu`, that `P_L` is unpacked to become a series of arguments of that `Ne/Nu`.
 
-8.8. `(leu) N1ćy N2ćy ... N_last yu/ye ćyu/ćye` and `N1ćy N2ćy ... N_last ly ćey...` are permitted, indicating the unpacking and elimination of a list followed by building a new list. (In this case, the list is not an argument/genitive of the anti-list, hence they are not reduced.)
+8.8. `(leu) N1ćy N2ćy ... N_last yu/ye ćyu/ćye` and `N1ćy N2ćy ... N_last ly ćey...` are permitted, indicating the unpacking/elimination of a list followed by building a new list. (In this case, the list is not an argument/genitive of the anti-list, hence they are not reduced.)
 
 8.9. `Nićuo` (written in brief form `Nćo`) denotes a `ćy`-list composed of multiple instances of the same name/kind.
 
@@ -311,7 +313,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 10.3. Expressions like 'merely' and 'only' contain not only an affirmative component, but also the negation of other things. In this language, an affirmative word cannot negate the existence of other things, so this negation must be indicated explicitly. The full form for 'only `N`' is `N lu loćy hininü yo` (structure: `lu...yo` acts on the entire `ćy`-list structure; one branch of this list is the placeholder `lo`, and the other is `hini+nü` ('no non-...')). It is almost always written in brief form as `ćinin`.
 
-10.4. The ablative can often express implicit negation; for example, `forp` means 'ban / prohibition', and `forpoy` means 'prohibit / forbid'. The first argument of `Nou` denotes the thing eliminated or moved away, and the second argument denotes another thing used to replace it in that action. In fact, `nou/noy` itself originates from the ablative. `nou A yu B` means '`A` in not true, but `B` is true'.
+10.4. `nou/noy` originates from the ablative. `nou A yu B` means '`A` in not true, but `B` is true'.
 
 10.5. The effect of `nü` penetrates through `noy/nou`. `noy A ly B nü` means 'It is false that `A` did not do `B`, and what `A` did not do is most likely non-`B`'.
 
@@ -358,11 +360,10 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 11.9. `lyl/lul + zu ...` and similar constructs can be used as lambda calculus.
 
 11.10. Pseudo-left-associativity:
-- Only in light-verb forms (including those formed from `Hy` but with no `-eu` in `H`) can a special verb perform the pseudo-left-associativity function on following arguments. 
-- When the next verb is a heavy verb, note that the outermost verb is not necessarily the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` still acts on `N1lu...o N2y` as a whole.*  
-- For a chain of `Nl/ć` light verbs where each verb except the first is eligible to form pseudo-left-associativity with its preceding verb, it follows complete inter-verb left-associativity. For example, `N0ly N1ćy N2ly N3ly V_ordinary` means '((V) of (N3 of (N1 and N2))) of N0'.*        
-- What follows `ćeu ... yuy` and `leu ... yuy` are arguments that the appositive verb needs to act upon, rather than serving to build lists and genitive sequences the way `ćy/ćey` and `ly` do.*
-
+- Only in light-verb forms (including those formed from `Hy` but with no `-eu` in `H`) can a special verb perform the pseudo-left-associativity function on following arguments.    
+- When the next verb is a heavy verb, note that the outermost verb is not necessarily the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` still acts on `N1lu...o N2y` as a whole.    
+- For a chain of `Nl/ć` light verbs where each verb except the first is eligible to form pseudo-left-associativity with its preceding verb, it follows complete inter-verb left-associativity. For example, `N0ly N1ćy N2ly N3ly V_ordinary` means '((V) of (N3 of (N1 and N2))) of N0'.     
+- What follows `ćeu ... yuy` and `leu ... yuy` are arguments that the appositive verb needs to act upon, rather than serving to build lists and genitive sequences the way `ćy` and `ly` do.
 
 ---
 ### 12. Expressions
@@ -387,9 +388,10 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 12.10. `Hz ...` usually means '... that is being `H`-en'; rather, `Htyulz ...` means '... that has been `H`-en' (resulted thing). But `Hz` is also used if it is not necessary to distinguish those meanings.
 
-12.11. *The North Wind and the Sun*:    
-    Vay Nortven konu Soryo ryl räsɜmy ? vilhis pom buo. Ro tamo ky kälz vēs tɜkuz vakzɜ var. Siolir föty – śuy dixy vilzus frimo cy vakzɜ roy lo vēsyo pom buo. Ky Nortvenly säpomo vennuo. Gys-nävisoy griqu sio ven pomyel vakzɜly majo śany lo vēs. Nortven xy oato dētanoy lo pēt. Posuo ky Sorly kälo lixuo. Vakzɜly brev tamo dētɜkoy lo vēs. Ro cy Nortven xy vērdixy bećyu Sorćy mily pom.
+12.11. Considering 5.6, though `nou/vy/ry/sy/bay... <topic> <predicate>` and `<topic> vyl/ryl/syl/bayl... <predicate>` are rigorous forms, one may use `<topic> nou/vy/ry/sy/bay... <predicate>` in casual speech, where an optional `lo` in the predicate can roughly refer to the original topic.
 
+12.12. *The North Wind and the Sun*:    
+    Vay Nortven konu Soryo ryl räsɜmy ? vilhis pom buo. Ro tamo ky kälz vēs tɜkuz vakzɜ var. Siolir föty – śuy dixy vilzus frimo cy vakzɜ roy lo vēsyo pom buo. Ky Nortvenly säpomo vennuo. Gys-nävisoy griqu sio ven pomyel vakzɜly majo śany lo vēs. Nortven xy oato dētanoy lo pēt. Posuo ky Sorly kälo lixuo. Vakzɜly brev tamo dētɜkoy lo vēs. Ro cy Nortven xy vērdixy bećyu Sorćy mily pom.
 
 ---
 ### 13. Glossary of Allowed Non-grammatical Omissions and Brief Forms
