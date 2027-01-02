@@ -1,7 +1,7 @@
-### 16. Root List
+### 19. Root List
 
 
-#### 16.1. Nature, Celestial Phenomena, and Geography
+#### 19.1. Nature, Celestial Phenomena, and Geography
 
 | Root | Core Meaning |
 | :--- | :--- |
@@ -55,7 +55,7 @@
 | `ajo` | silver |
 | `ferro` | iron |
 
-#### 16.2. Plants, Animals, and Life Ecology
+#### 19.2. Plants, Animals, and Life Ecology
 
 | Root | Core Meaning |
 | :--- | :--- |
@@ -106,7 +106,7 @@
 | `mäsr` | mouse; rat |
 | `kån` | horn |
 
-#### 16.3. Human Body, Physiology, and Medicine
+#### 19.3. Human Body, Physiology, and Medicine
 
 | Root | Core Meaning |
 | :--- | :--- |
@@ -159,7 +159,7 @@
 | `mɜt` | medical care; heal |
 | `kü` | care; treatment |
 
-#### 16.4. Perception, Psychology, and Emotion
+#### 19.4. Perception, Psychology, and Emotion
 
 | Root | Core Meaning |
 | :--- | :--- |
@@ -213,7 +213,7 @@
 | `pit` | pity; piety |
 | `las` | weary; tired |
 
-#### 16.5. Speech, Communication, and Symbolic Cognition
+#### 19.5. Speech, Communication, and Symbolic Cognition
 
 | Root | Core Meaning |
 | :--- | :--- |
@@ -264,7 +264,7 @@
 | `norm` | norm; standard |
 | `kiar` | clear; bright |
 
-#### 16.6. Motion, Space, and Orientation
+#### 19.6. Motion, Space, and Orientation
 
 | Root | Core Meaning |
 | :--- | :--- |
@@ -327,7 +327,7 @@
 | `nort` | north |
 | `soat` | south |
 
-#### 16.7. Action, Making, and Daily Labor
+#### 19.7. Action, Making, and Daily Labor
 
 | Root | Core Meaning |
 | :--- | :--- |
@@ -378,7 +378,7 @@
 | `terp` | guard; preserve |
 | `juv` | help; assist |
 
-#### 16.8. Matter, Tools, Food, and Dwelling
+#### 19.8. Matter, Tools, Food, and Dwelling
 
 | Root | Core Meaning |
 | :--- | :--- |
@@ -433,7 +433,7 @@
 | `olim` | oil |
 | `vanē` | poison; venom |
 
-#### 16.9. Society, Law, Economy, and Order
+#### 19.9. Society, Law, Economy, and Order
 
 | Root | Core Meaning |
 | :--- | :--- |
@@ -487,7 +487,7 @@
 | `part` | part; share |
 
 
-#### 16.10. Quantity, Time, Quality, and Abstract Relations
+#### 19.10. Quantity, Time, Quality, and Abstract Relations
 
 | Root | Core Meaning |
 | :--- | :--- |
@@ -506,7 +506,7 @@
 | `nor` | zero; numeral |
 | `sam` | half |
 | `tåt` | all; whole |
-| `omn` | all; everything |
+| `imćo` | all; everything |
 | `mult` | many; much |
 | `påk` | few; little |
 | `maj` | more; greater |
