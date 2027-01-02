@@ -315,7 +315,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 10.3.1. When a `z` discharges a question (branch) whose `F_Q` contains `his`, it returns:
 - the subset of the noun preceding `his` (the intersection of the the nouns preceding `his` in different occurrences) and of the union of ergatives of `z`, or an instance of it, that can make the expression true; (as `z`'s return value often becomes an argument/genitive, hence it is usually an instance)
-- `norzo`, (see 11.3), when the expression cannot be true whatever `his` takes.
+- `norzo`, (see 12.3), when the expression cannot be true whatever `his` takes.
 
 10.3.2. If there is no `his` inside an absolutive of `z`, but `z` has an ergative or other absolutive(s) containing `his`, that absolutive is treated as having a `his` just after its final `y`. 
 
@@ -469,11 +469,19 @@ affirmative percolator is True only if both the overall expression and `P_A`'s s
 
 15.9. Considering 4.6, though `nou/vy/ry/sy/bay... <topic> <predicate>` and `<topic> vyl/ryl/syl/bayl... <predicate>` are rigorous forms, one may use `<topic> nou/vy/ry/sy/bay... <predicate>` in casual speech, where an optional `lo` in the predicate can roughly refer to the original topic.
 
-15.11. Adverbial clauses can use `...yue...`, `...yely...`, `...yozus...`, `...yofus...`, `<certain prepositional roots>+u...yu`, `yel...yul...`, and so on. 
+15.10. Adverbial clauses can use `...yue...`, `...yely...`, `...yozus...`, `...yofus...`, `<certain prepositional roots>+u...yu`, `yel...yul...`, and so on. 
 
-15.12. *The North Wind and the Sun*:
+15.11. *The North Wind and the Sun*:
 
-    Vay Nortven konu Soryo ryl räsɜmy ? vilhis pom buo. Ro tamo ky kälz vēs tɜkuz vakzɜ var. Siolir föty – śuy dixy vilzus frimo cy vakzɜ roy lo vēsyo pom buo. Ky Nortvenly säpomo vennuo. Gys-nävisoy griqu sio ven pomyel vakzɜly majo śany lo vēs. Nortven xy oato dētanoy lo pēt. Posuo ky Sorly kälo lixuo. Vakzɜly brev tamo dētɜkoy lo vēs. Ro cy Nortven xy vērdixy bećyu Sorćy mily pom.
+    Vay Nortven konu Soryo ryl räsɜmy ? vilhis pom buo.     
+    Ro tamo ky kälz vēs tɜkuz vakzɜ var.      
+    Siolir föty – śuy dixy vilzus frimo cy vakzɜ roy lo vēsyo pom buo.      
+    Ky Nortvenly säpomo vennuo.      
+    Gys-nävisoy griqu sio ven pomyel vakzɜly majo śany lo vēs.      
+    Nortven xy oato dētanoy lo pēt.      
+    Posuo ky Sorly kälo lixuo.      
+    Vakzɜly brev tamo dētɜkoy lo vēs.      
+    Ro cy Nortven xy vērdixy bećyu Sorćy mily pom.
 
 ---
 ### 16. Glossary of Allowed Non-grammatical Omissions and Brief Forms
@@ -518,7 +526,6 @@ To prevent confusion with the particles `u/e`: if `u/e` is at the end of a root,
 When root vowels of two different syllables meet directly, they must be separated by `q`. But when `-ɜ` touches another vowel, it turns `-ɜr`.
 
 There is also an entirely newly designed script in which each consonant letter relies on stroke-corner shapes to attach vowel markings and adjust pronunciation, stacked within the same syllable like Hangul.
-
 
 ---
 ### 18. Selected Basic Morphology (Incomplete)
