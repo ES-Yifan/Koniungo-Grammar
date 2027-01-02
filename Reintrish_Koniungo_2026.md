@@ -156,52 +156,56 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 ---
 ## SEMANTIC BASICS
 
-### 4. Noun Classes
+### 4. Person, Reference, and Tense/Aspect
 
-4.1. In principle, `N` by itself can only denote a class; only an article + noun can denote an instance. In our language, however, for conciseness, every `N` automatically adds an article when it becomes the genitive or argument of something else. Therefore, we add `hi` after a noun to indicate that it is a class and to input it into the higher level as a class.
+4.1. Relative person and relative tense are used. A verb may overlay its arguments with a base layer of person and tense.
 
-4.2. Syntactically, `hi` removes automatic instantiation from the preceding noun as a whole and is called the 'anti-article'. When `hi` attaches to a non-single-letter noun, it is often shortened to `-i`.
+4.2. `v` means 'have'; `r` means 'be at / in'; `s` means 'towards' (abstract 'towards', whereas `ś` denotes physical 'towards'); `t` means 'about' / 'a matter of ...'.
 
-4.3. When a word containing `hi/i` is followed by another noun without `hi/i`, or by `vo/ro/to/so`, `zu...yo`, etc., it becomes instantiated.
+4.3. `vay/ray/say/tay` respectively impart a past, present, future, or temporally-neutral colouring to their arguments.
 
-4.4. `N1i N2` denotes an `N2` belonging to `N1` (instance of the intersection of `N1` and `N2`). `N1i N2i` denotes intersection. `A(h)iu B(h)iyu Chiyo(i)` denotes the union of `A`, `B`, and `C`.
+4.4. The nouns `vo/ro/so/to` denote proximal, medial, distal, and wildcard reference, respectively.
 
-4.5. `Nhin` returns a noun meaning 'something that is not `N`' (`N1hini N2` means 'an `N2` that is not `N1`').
+4.5. The nouns `vao/rao/sao/tao` denote perfective (completed), progressive (ongoing), prospective (preparatory), and 'merely proposed', respectively.
 
-4.6. If a class is to be instantiated as an instance different from a current entity of the same name, it can end in `-io`. For example, 'a new sun' is expressed as `sori novio` or `novz sorio` (`sor`: sun; `nov`: something new).
+4.6. The verbs `vy/ry/sy/ty` carry both their original basic meanings and their aspectual meanings. `bay` means 'be able to / can'. These tense/aspect verbs do not automatically indicate that the topic of the next verb is the same as that of the tense/aspect verb; to carry it over, one may use `-l/-ly`, since aspects are low-key complements of those physical directions.
 
-4.7. When a class `Ni` in put in a 'be/become' complement, it means 'is a `N`'.
+4.7. `mi` is the first-person pronoun, `ria` is the second-person pronoun, and `sio` is the third-person pronoun. `milir` denotes the first-person plural, `vilir` denotes the first-and-second-person (inclusive) plural, `rialir` denotes the second-person plural, and `siolir` denotes the third-person plural. `vi` is a pronoun dedicated to imperative sentences.
+
+4.8. `mil/vil/rial/siol` is a trivial noun meaning 'person from us(exc.)/us(inc.)/you(plu.)/them'. 
+
+4.9. A common noun placed before a proper noun or pronoun acts as an appositive.
+
+4.10. Because pronouns use relative reference, the same pronoun in different verb layers does not necessarily refer to the same entity. `lo + <pronoun>` can be used to carry over the reference from the previous layer. In colloquial speech, two pronouns can also be used consecutively, such as `sovo/siomi` in reported speech.
+
+4.11. Tenses and aspects can have addition. Such as `vaysay` (would), `sayvy` (will have done), etc.
+
+4.12. `k` denotes entry into or switching of tense/aspect (`ky` denotes the ingressive/inchoative punctual aspect of an action, e.g., `kyvy`: 'become completed'), and can also denote the boundary of a physical region.
+
+4.13. In this language, the outermost tense is not marked unless necessary. 
 
 ---
-### 5. Person, Reference, and Tense/Aspect
+### 5. Noun Classes
 
-5.1. Relative person and relative tense are used. A verb may overlay its arguments with a base layer of person and tense.
+5.1. In principle, `N` by itself can only denote a class; only an article + noun can denote an instance. In our language, however, for conciseness, every `N` automatically adds an article when it becomes the genitive or argument of something else. Therefore, we add `hi` after a noun to indicate that it is a class and to input it into the higher level as a class.
 
-5.2. `v` means 'have'; `r` means 'be at / in'; `s` means 'towards' (abstract 'towards', whereas `ś` denotes physical 'towards'); `t` means 'about' / 'a matter of ...'.
+5.2. Syntactically, `hi` removes automatic instantiation from the preceding noun as a whole and is called the 'anti-article'. When `hi` attaches to a non-single-letter noun, it is often shortened to `-i`.
 
-5.3. `vay/ray/say/tay` respectively impart a past, present, future, or temporally-neutral colouring to their arguments.
+5.3. When a word containing `hi/i` is followed by another noun without `hi/i`, or by `vo/ro/to/so`, `zu...yo`, etc., it becomes instantiated.
 
-5.4. The nouns `vo/ro/so/to` denote proximal, medial, distal, and wildcard reference, respectively.
+5.4. `hi/i` may be omitted before `vo/ro/to/so` and `z`. (This actually stems from two different equivalent interpretations: intersecting first and then instantiating; or instantiating as usual while taking apposition into account.)
 
-5.5. The nouns `vao/rao/sao/tao` denote perfective (completed), progressive (ongoing), prospective (preparatory), and 'merely proposed', respectively.
+5.5. When `N(i) vo/ro/to/so`, `lo`, or a proper noun is used as a class, it means a class that contains this instance only.
 
-5.6. The verbs `vy/ry/sy/ty` carry both their original basic meanings and their aspectual meanings. `bay` means 'be able to / can'. These tense/aspect verbs do not automatically indicate that the topic of the next verb is the same as that of the tense/aspect verb; to carry it over, one may use `-l/-ly`, since aspects are low-key complements of those physical directions.
+5.6. `N1i N2` denotes an `N2` belonging to `N1` (instance of the intersection of `N1` and `N2`). `N1i N2i` denotes intersection. `A(h)iu B(h)iyu Chiyo(i)` denotes the union of `A`, `B`, and `C`.
 
-5.7. `mi` is the first-person pronoun, `ria` is the second-person pronoun, and `sio` is the third-person pronoun. `milir` denotes the first-person plural, `vilir` denotes the first-and-second-person (inclusive) plural, `rialir` denotes the second-person plural, and `siolir` denotes the third-person plural.
+5.7. `Nhin` returns a noun meaning 'something that is not in the class `N`' (`N1hini N2` means 'an `N2` that is not `N1`').
 
-5.8. `vi` is a pronoun dedicated to imperative sentences.
+5.8. If a class is to be instantiated as an instance different from a current entity of the same name, it can end in `-io`. For example, 'a new sun' is expressed as `sori novio` or `novz sorio` (`sor`: sun; `nov`: something new).
 
-5.9. A common noun placed before a proper noun or pronoun acts as an appositive.
+5.9. When a class `Ni` in put in a 'be/become' complement, it means 'is a `N`'.
 
-5.10. Because pronouns use relative reference, the same pronoun in different verb layers does not necessarily refer to the same entity. `lo + <pronoun>` can be used to carry over the reference from the previous layer. In colloquial speech, two pronouns can also be used consecutively, such as `sovo/siomi` in reported speech.
-
-5.11. Tenses and aspects can have addition. Such as `vaysay` (would), `sayvy` (will have done), etc.
-
-5.12. `k` denotes entry into or switching of tense/aspect (`ky` denotes the ingressive/inchoative punctual aspect of an action, e.g., `kyvy`: 'become completed'), and can also denote the boundary of a physical region.
-
-5.13. In this language, the outermost tense is not marked unless necessary. 
-
-5.14. `mil/vil/rial/siol` indicates a trivial noun meaning 'person from us(exc.)/us(inc.)/you(plu.)/them'. `mili/vili/riali/sioli` hence forms a class.
+5.10. `mili/vili/riali/sioli` can form a class of 'persons of from us(exc.)/us(inc.)/you(plu.)/them'.
 
 ---
 ### 6. Numerals, Relative Positions, etc.
@@ -380,7 +384,12 @@ affirmative percolator is True only if both the overall expression and `P_A`'s s
 
 12.5. A stronger negation method is `nü`. `nü` is the negation percolator `P_N`, attached after `N` or `Ni`, whose discharger is a discharger of `P_A` and `P_L` at the same time, such as `zućyu/zećye/gućyu/gećye`. 
 
-12.6. `nü` turns the entire sentence branch (an item in a `ćy`-list) negative, and emphasises that the preceding noun is the focus of negation (meaning the source of negation most likely lies there, though not guaranteed). The situation where no noun precedes `nü` is also allowed. Multiple occurrences of `nü` on the same branch before discharge denote a single negation with multiple foci.
+12.6.1 `nü` turns the entire sentence branch (an item in a `ćy`-list) negative, and emphasises that the preceding noun is the focus of negation (meaning the source of negation most likely lies there, though not guaranteed). The situation where no noun precedes `nü` is also allowed. Multiple occurrences of `nü` on the same branch before discharge denote a single negation with multiple foci.
+
+12.6.2. Different types of `nü` negation:
+- `Nnü` means this instance `N` makes the expression false and a different instance (can be of the same class) may make the expression true;
+- `Ninü` means every instance of the class `N` makes the expression false and an instance of a different class may make the expression true;
+- `Nnühi` means `N` as a class filling a genitive/argument makes the expression false and a different class may make the expression true;
 
 12.7. Expressions like 'merely' and 'only' contain not only an affirmative component, but also the negation of other things. In this language, an affirmative word cannot negate the existence of other things, so this negation must be indicated explicitly. The full form for '`N1` as the only `N2`' is `N1 lu loćy lohini N2inü yo` (structure: `lu...yo` acts on the entire `ćy`-list structure; one branch of this list is the placeholder `lo`, and the other is `hini+nü` ('no non-...')). It is almost always written in brief form as `N1 ćinin N2`. `N1 ćinin` with `N2` omitted can mean 'only `N1`'.
 
@@ -417,13 +426,9 @@ affirmative percolator is True only if both the overall expression and `P_A`'s s
 
 ### 14. Notes to the Previous Sections
 
-14.1. `hi/i` may be omitted before `vo/ro/to/so` and `z`. (This actually stems from two different equivalent interpretations: intersecting first and then instantiating; or instantiating as usual while taking apposition into account.)
+14.1. Pronouns can actually also be understood as percolators that 'discharge at certain specific heads' – for example, personal pronouns discharging at verbs capable of expressing reported speech, `vi` discharging at an exclamation mark, and so on. However, there is generally no need to make it that complicated.
 
-14.2. Adverbial clauses can use `...yue...`, `...yely...`, `...yozus...`, `...yofus...`, `<certain prepositional roots>+u...yu`, `yel...yul...`, and so on. One generally looks for the most concise way.
-
-14.3. Pronouns can actually also be understood as percolators that 'discharge at certain specific heads' – for example, personal pronouns discharging at verbs capable of expressing reported speech, `vi` discharging at an exclamation mark, and so on. However, there is generally no need to make it that complicated.
-
-14.4. Pseudo-left-associativity:
+14.2. Pseudo-left-associativity:
 - Only in light-verb forms (including those formed from `Hy` but with no `-eu` in `H`) can a special verb perform the pseudo-left-associativity function on following arguments.    
 - When the next verb is a heavy verb, note that the outermost verb is not necessarily the leftmost verb. For example, in `ly N1lu...o N2y`, `ly` still acts on `N1lu...o N2y` as a whole.    
 - For a chain of `Nl/ć` light verbs where each verb except the first is eligible to form pseudo-left-associativity with its preceding verb, it follows complete inter-verb left-associativity. For example, `N0ly N1ćy N2ly N3ly V_ordinary` means '((V) of (N3 of (N1 and N2))) of N0'.     
@@ -452,7 +457,9 @@ affirmative percolator is True only if both the overall expression and `P_A`'s s
 
 15.10. Considering 5.6, though `nou/vy/ry/sy/bay... <topic> <predicate>` and `<topic> vyl/ryl/syl/bayl... <predicate>` are rigorous forms, one may use `<topic> nou/vy/ry/sy/bay... <predicate>` in casual speech, where an optional `lo` in the predicate can roughly refer to the original topic.
 
-15.11. *The North Wind and the Sun*:    
+15.11. Adverbial clauses can use `...yue...`, `...yely...`, `...yozus...`, `...yofus...`, `<certain prepositional roots>+u...yu`, `yel...yul...`, and so on. One generally looks for the most concise way.
+
+15.12. *The North Wind and the Sun*:    
     Vay Nortven konu Soryo ryl räsɜmy ? vilhis pom buo. Ro tamo ky kälz vēs tɜkuz vakzɜ var. Siolir föty – śuy dixy vilzus frimo cy vakzɜ roy lo vēsyo pom buo. Ky Nortvenly säpomo vennuo. Gys-nävisoy griqu sio ven pomyel vakzɜly majo śany lo vēs. Nortven xy oato dētanoy lo pēt. Posuo ky Sorly kälo lixuo. Vakzɜly brev tamo dētɜkoy lo vēs. Ro cy Nortven xy vērdixy bećyu Sorćy mily pom.
 
 ---
