@@ -197,7 +197,7 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 5.5. When `N(i) vo/ro/to/so`, `lo`, or a proper noun is used as a class, it means a class that contains this instance only.
 
-5.6. `N1i N2` denotes an `N2` belonging to `N1` (instance of the intersection of `N1` and `N2`). `N1i N2i` denotes intersection. `A(h)iu B(h)iyu Chiyo(i)` denotes the union of `A`, `B`, and `C`.
+5.6. If `N2` is a trivial noun, `N1i N2` denotes an `N2` belonging to `N1` (instance of the intersection of `N1` and `N2`). `N1i N2i` denotes intersection. `A(h)iu B(h)iyu Chiyo(hi)` denotes the union of `A`, `B`, and `C`.
 
 5.7. `Nhin` returns a noun meaning 'something that is not in the class `N`' (`N1hini N2` means 'an `N2` that is not `N1`').
 
@@ -206,6 +206,8 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 5.9. When a class `Ni` in put in a 'be/become' complement, it means 'is a `N`'.
 
 5.10. `mili/vili/riali/sioli` can form a class of 'persons of from us(exc.)/us(inc.)/you(plu.)/them'.
+
+5.11. `Nismi` can denote a class broader than `Ni`.
 
 ---
 ### 6. Numerals, Relative Positions, etc.
@@ -298,7 +300,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 9.5. `his` and `hü` can be discharged simultaneously. When both `his` and `hü` appear in the same list branch within the same `z/g/f/?` layer, it adds an interrogative focus on `hü`, but this expression still asks about `his`.
 
-9.6. If `his` appears repeatedly in a special question or on the same list branch within the same `z/g/f/?` layer, it refers to the same entity. To ask about different things simultaneously on the same list branch within the same `z/g/f/?` layer, use `hićis`, `hićas`, `hićos`. If `hićis/hićas/hićos` are used, `z/g/f/?` will return a list, or a list inside the original list.
+9.6. If `his` appears repeatedly in a special question or on the same list branch within the same `z/g/f/?` layer (or on different branches but discharged before the `z/g/f/?`), it refers to the same entity. To ask about different things simultaneously on the same list branch within the same `z/g/f/?` layer, use `hićis`, `hićas`, `hićos`. If `hićis/hićas/hićos` are used, `z/g/f/?` will return a list, or a list inside the original list.
 
 9.7. If there are multiple nested layers of `z/g/f/?`, and a `his` belonging to an outer layer is placed inside an inner `z/g/f/?`, that `his` must become `lohis`. 
 
@@ -325,7 +327,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 10.5. `<empty genitive> + zućyu` denotes the conjunction (AND) of all list elements; `<empty genitive> + zećye` denotes the disjunction (OR) of all list elements. A `ćy`-list that remains undischarged at the end of a sentence defaults to 'and'.
 
-10.6. Alternative ways of expressing unions and intersections: `N2 zu N1 his yo(i)`; `ze Aye Bye Cyo(i)`.
+10.6. Alternative ways of expressing unions and intersections: `N2 zu N1 his yo(hi)`; `ze Aye Bye Cyo(hi)`.
 
 10.7. When restricting a pronoun, it is `mil/vil/rial/siol` that should be used as the ergative of `z`.
 
@@ -400,7 +402,7 @@ affirmative percolator is True only if both the overall expression and `P_A`'s s
 ---
 ### 13. Truthfulness
 
-13.1. `vēriu noriyo(i)` is the class of 'True/False'. `vēr/nor` means 'status of being a true/false thing'. 
+13.1. `vēriu noriyo(hi)` is the class of 'True/False'. `vēr/nor` means 'status of being a true/false thing'. 
 
 13.2. A statement (a whole sentence that is not an argument of any word or `?`, or the whole clause enclosed by `‘‘...,,`) is seen as having a default outermost head: `<EVENT CHECKER>`. `<EVENT CHECKER>` is a discharger of any perlocator. 
 
@@ -467,11 +469,13 @@ affirmative percolator is True only if both the overall expression and `P_A`'s s
 
 15.8. `Hz ...` usually means '... that is being `H`-en'; rather, `Htyulz ...` means '... that has been `H`-en' (resulted thing). But `Hz` is also used if it is not necessary to distinguish those meanings.
 
-15.9. Considering 4.6, though `nou/vy/ry/sy/bay... <topic> <predicate>` and `<topic> vyl/ryl/syl/bayl... <predicate>` are rigorous forms, one may use `<topic> nou/vy/ry/sy/bay... <predicate>` in casual speech, where an optional `lo` in the predicate can roughly refer to the original topic.
+15.9. `tyli N` means something that is 'quasi-`N`' or will become `N`. `V tyli N` can has an approximate meaning to `H_V tyuyli N`. 
 
-15.10. Adverbial clauses can use `...yue...`, `...yely...`, `...yozus...`, `...yofus...`, `<certain prepositional roots>+u...yu`, `yel...yul...`, and so on. 
+15.10. Considering 4.6, though `nou/vy/ry/sy/bay... <topic> <predicate>` and `<topic> vyl/ryl/syl/bayl... <predicate>` are rigorous forms, one may use `<topic> nou/vy/ry/sy/bay... <predicate>` in casual speech, where an optional `lo` in the predicate can roughly refer to the original topic.
 
-15.11. *The North Wind and the Sun*:
+15.11. Adverbial clauses can use `...yue...`, `...yely...`, `...yozus...`, `...yofus...`, `<certain prepositional roots>+u...yu`, `yel...yul...`, and so on. 
+
+15.12. *The North Wind and the Sun*:
 
     Vay Nortven konu Soryo ryl räsɜmy ? vilhis pom buo.     
     Ro tamo ky kälz vēs tɜkuz vakzɜ var.      
