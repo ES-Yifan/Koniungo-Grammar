@@ -191,9 +191,9 @@ The first case following `du/de` is always the verb-core (called the 'zeroth cas
 
 5.2. Syntactically, `hi` removes automatic instantiation from the preceding noun as a whole and is called the 'anti-article'. When `hi` attaches to a non-single-letter noun, it is often shortened to `-i`.
 
-5.3. When a word containing `hi/i` is followed by another noun without `hi/i`, or by `vo/ro/to/so`, `zu...yo`, etc., it becomes instantiated.
+5.3. When a word containing `hi/i` is followed by another noun without `hi/i`, or by `vo/ro/to/so`, `zu...yo`, etc., it becomes instantiable again.
 
-5.4. `hi/i` may be omitted before `vo/ro/to/so` and `z`. (This actually stems from two different equivalent interpretations: intersecting first and then instantiating; or instantiating as usual while taking apposition into account.)
+5.4. `hi/i` may be omitted before `vo/ro/to/so` and `z`.
 
 5.5. When `N(i) vo/ro/to/so`, `lo`, or a proper noun is used as a class, it means a class that contains this instance only.
 
