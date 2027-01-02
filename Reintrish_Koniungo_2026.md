@@ -325,7 +325,7 @@ For a feature `F`, its percolator is denoted `P_F`. If a constituent contains a 
 
 10.5. `<empty genitive> + zućyu` denotes the conjunction (AND) of all list elements; `<empty genitive> + zećye` denotes the disjunction (OR) of all list elements. A `ćy`-list that remains undischarged at the end of a sentence defaults to 'and'.
 
-10.6. Alternative way of expressing unions and intersections: `N2 zu N1 his yo(i)`; `ze Aye Bye Cyo(i)`.
+10.6. Alternative ways of expressing unions and intersections: `N2 zu N1 his yo(i)`; `ze Aye Bye Cyo(i)`.
 
 10.7. When restricting a pronoun, it is `mil/vil/rial/siol` that should be used as the ergative of `z`.
 
@@ -355,7 +355,7 @@ affirmative percolator is True only if both the overall expression and `P_A`'s s
 - `g` adds non-restrictive description of an instance. `g` clause discharges a `P_Q` but forms an affirmative percolator `P_A`; 
 - `fu/fy` means 'when'. `z` denotes restriction of a class (finding an instance within a class), whereas `fu` finds a segment along an instance's worldline. 
 
-11.4.. If `g` has multiple absolutives, it asserts its ergative makes each those absolutives true. Multiple absolutives of `f`: `A fu B yu C yu D yo E` means 'if `A` satisfies 'if (if `B`, then `C`), then `D`', then `AE` holds'. `f/g` may also lack an ergative but cannot have more than one ergative.
+11.4. If `g` has multiple absolutives, it asserts its ergative makes each those absolutives true. Multiple absolutives of `f`: `A fu B yu C yu D yo E` means 'if `A` satisfies 'if (if `B`, then `C`), then `D`', then `AE` holds'. `f/g` may also lack an ergative but cannot have more than one ergative.
 
 11.5. `f/g` does not affect the noun class and returns its original ergative with time modification or affirmative percolator.
 
@@ -404,11 +404,11 @@ affirmative percolator is True only if both the overall expression and `P_A`'s s
 
 13.2. A statement (a whole sentence that is not an argument of any word or `?`, or the whole clause enclosed by `‘‘...,,`) is seen as having a default outermost head: `<EVENT CHECKER>`. `<EVENT CHECKER>` is a discharger of any perlocator. 
 
-13.3. When a speaker says a whole statement, they assert their whole sentence and all `g` clauses (not yet discharged) inside it are true. `<EVENT CHECKER>` acting on a statement returns `vēri`/`nori` based on whether the listener thinks the statement (along with all its `g` clauses) is true.
+13.3. When a speaker says a whole statement, they assert their whole sentence and all `g` clauses (not yet discharged) inside it are true. `<EVENT CHECKER>` acting on a statement returns `vēr`/`nor` based on whether the listener thinks the statement (along with all its `g` clauses) is true.
 
 13.4.1. When an outermost `?` discharges a question (branch) whose `F_Q` does not contain `his`, it returns:
-- `vēri/<the noun preceding hü>`, if the expression is True;
-- `nori`, if the expression is False;
+- `vēr/<the noun preceding hü>`, if the expression is True;
+- `nor`, if the expression is False;
 
 13.4.2. When an outermost `?` discharges a question (branch) whose `F_Q` contains `his`, it returns the same way `z` does.
 
@@ -418,7 +418,7 @@ affirmative percolator is True only if both the overall expression and `P_A`'s s
 
 13.7. 'Answering a question' or 'judging a statement' is the action the listener expresses the return value of the sentence they have listened. Such return value is refered to as the first `ro` in their response. Hence they can answer by `(ro lyl) vēri/nori/...`. (Specially, for a selective question, they only have to answer `<the noun preceding hü>` for branches that are true.)
 
-13.8. Expression with quantifiers: `zućyu Aimćo ...` means 'for every `N`, ...', while `zećye Aimćo ...` means 'for at leat one `A`, ...'.
+13.8. Expression with quantifiers: `zućyu Nimćo ...` means 'for every `N`, ...', while `zećye Nimćo ...` means 'for at leat one `N`, ...'.
 
 
 ---
@@ -437,29 +437,42 @@ affirmative percolator is True only if both the overall expression and `P_A`'s s
 ---
 ### 15. Common Expressions
 
-15.1. `by/bu` means 'exceed in degree'. Comparative sentences commonly use list expressions such as `bećyu Xy ... ćy ...`, `bećyu ... ćy ... ly X`, or `ćey Xy ... ćuebyu ...` to compare `X`. Comparing an instance with an instance is equivalent to the comparative; comparing an instance with a class indicates that the instance exceeds in degree all instances in that class other than itself; if this instance belongs to the latter class, the expression is equivalent to the superlative (however, forming this sentence does not automatically imply that the instance belongs to that class, which differs from ordinary languages). `b` can also have no specified object for comparison: `buo` means 'more ...', `beo` means 'less ...'.
+15.1.1 Expressing comparisons: `by/bu` means 'exceed in degree'. Comparative sentences commonly use list expressions such as `bećyu Xy ... ćy ...`, `bećyu ... ćy ... ly X`, or `ćey Xy ... ćuebyu ...` to compare `X`. 
+- Comparing an instance with an instance is equivalent to the comparative. 
+- Comparing an instance with a class indicates that the instance exceeds in degree all instances in that class other than itself;
+- if this instance belongs to the latter class, the expression is equivalent to the superlative (however, forming this sentence does not automatically imply that the instance belongs to that class, which differs from ordinary languages). 
 
-15.2. 'Because' is generally expressed with `gys-cey`. `gys-nävisoy` means 'but', `gys-pacoy` means 'although'.
+15.1.2. `b` can also have no specified object for comparison: `buo` means 'more ...', `beo` means 'less ...'.
+
+15.2. Connections between clauses are usually realised by `g...`:
+- `gys-cey` means 'because';
+- `gys-cy` means 'therefore';
+- `gys-nävisoy` means 'but';
+- `gys-pacoy` means 'although'.
 
 15.3. `ve ... yu ...` can express the meaning 'give'.
 
 15.4. `N + ś + y/u` can transitivise a noun. For example, `mor` means 'mouth', and `morśy` means 'eat'. Notably, if one wish invert `Nś`'s arguments, speical constructs such as `l...eu NśyU` and `śU NyU/yo` must be used. (e.g. `śey mory` or `leu morśye` means `be eaten by`)
 
-15.5. Some other basic vocabulary: `c` means 'cause / prompt', `p` means 'force / compel'. `kon` means 'common / together', and `kony/konu` means 'and / with' in the sense of 'together'.
+15.5. Some other basic vocabulary:
+- `c` means 'cause / prompt';
+- `p` means 'force / compel';
+- `kon` means 'common / together', and `kony/konu` means 'and / with' in the sense of 'together'.
+- `vl` is the root meaning 'want / desire', forming e.g. `vly/vlo`, etc. 
+- `śuy/śeo/śeo-u` means `should`.
 
-15.6. `vl` is the root meaning 'want / desire', forming e.g. `vly/vlo`, etc. `śuy/śeo/śeo-u` means `should`.
+15.6. When `N mo` and `N co` form an ergative, they can express a putative or emphatic causative meaning.
 
-15.7. When `N mo` and `N co` form an ergative, they can express a putative or emphatic causative meaning.
+15.7. `griqu ... yel ... (gri) ...` means `the more ..., the more ...`.
 
-15.8. `griqu ... yel ... (gri) ...` means `the more ..., the more ...`.
+15.8. `Hz ...` usually means '... that is being `H`-en'; rather, `Htyulz ...` means '... that has been `H`-en' (resulted thing). But `Hz` is also used if it is not necessary to distinguish those meanings.
 
-15.9. `Hz ...` usually means '... that is being `H`-en'; rather, `Htyulz ...` means '... that has been `H`-en' (resulted thing). But `Hz` is also used if it is not necessary to distinguish those meanings.
+15.9. Considering 4.6, though `nou/vy/ry/sy/bay... <topic> <predicate>` and `<topic> vyl/ryl/syl/bayl... <predicate>` are rigorous forms, one may use `<topic> nou/vy/ry/sy/bay... <predicate>` in casual speech, where an optional `lo` in the predicate can roughly refer to the original topic.
 
-15.10. Considering 5.6, though `nou/vy/ry/sy/bay... <topic> <predicate>` and `<topic> vyl/ryl/syl/bayl... <predicate>` are rigorous forms, one may use `<topic> nou/vy/ry/sy/bay... <predicate>` in casual speech, where an optional `lo` in the predicate can roughly refer to the original topic.
+15.11. Adverbial clauses can use `...yue...`, `...yely...`, `...yozus...`, `...yofus...`, `<certain prepositional roots>+u...yu`, `yel...yul...`, and so on. 
 
-15.11. Adverbial clauses can use `...yue...`, `...yely...`, `...yozus...`, `...yofus...`, `<certain prepositional roots>+u...yu`, `yel...yul...`, and so on. One generally looks for the most concise way.
+15.12. *The North Wind and the Sun*:
 
-15.12. *The North Wind and the Sun*:    
     Vay Nortven konu Soryo ryl räsɜmy ? vilhis pom buo. Ro tamo ky kälz vēs tɜkuz vakzɜ var. Siolir föty – śuy dixy vilzus frimo cy vakzɜ roy lo vēsyo pom buo. Ky Nortvenly säpomo vennuo. Gys-nävisoy griqu sio ven pomyel vakzɜly majo śany lo vēs. Nortven xy oato dētanoy lo pēt. Posuo ky Sorly kälo lixuo. Vakzɜly brev tamo dētɜkoy lo vēs. Ro cy Nortven xy vērdixy bećyu Sorćy mily pom.
 
 ---
