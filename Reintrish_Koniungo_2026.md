@@ -400,7 +400,7 @@ affirmative percolator is True only if both the overall expression and `P_A`'s s
 ---
 ### 13. Truthfulness
 
-13.1. `vēriu noriyo(i)` is the class of 'True/False'. `vēr/nor` means `status of being a true thing`. 
+13.1. `vēriu noriyo(i)` is the class of 'True/False'. `vēr/nor` means 'status of being a true/false thing'. 
 
 13.2. A statement (a whole sentence that is not an argument of any word or `?`, or the whole clause enclosed by `‘‘...,,`) is seen as having a default outermost head: `<EVENT CHECKER>`. `<EVENT CHECKER>` is a discharger of any perlocator. 
 
@@ -437,7 +437,7 @@ affirmative percolator is True only if both the overall expression and `P_A`'s s
 ---
 ### 15. Common Expressions
 
-15.1.1 Expressing comparisons: `by/bu` means 'exceed in degree'. Comparative sentences commonly use list expressions such as `bećyu Xy ... ćy ...`, `bećyu ... ćy ... ly X`, or `ćey Xy ... ćuebyu ...` to compare `X`. 
+15.1.1. Expressing comparisons: `by/bu` means 'exceed in degree'. Comparative sentences commonly use list expressions such as `bećyu Xy ... ćy ...`, `bećyu ... ćy ... ly X`, or `ćey Xy ... ćuebyu ...` to compare `X`. 
 - Comparing an instance with an instance is equivalent to the comparative. 
 - Comparing an instance with a class indicates that the instance exceeds in degree all instances in that class other than itself;
 - if this instance belongs to the latter class, the expression is equivalent to the superlative (however, forming this sentence does not automatically imply that the instance belongs to that class, which differs from ordinary languages). 
@@ -544,8 +544,8 @@ There is also an entirely newly designed script in which each consonant letter r
 - `-ɜ` denotes 'a person associated with ...', often forming `-zɜ`.
 
 18.3. Some prefixes:
-- `sä` denotes the extreme of a degree; for example, `smy` means 'be like / resemble', and `säsmy` means 'be identical to'.
-- `nä ...` means 'not sufficiently', 'unsuccessfully'.
+- `sä-` denotes the extreme of a degree; for example, `smy` means 'be like / resemble', and `säsmy` means 'be identical to'.
+- `nä- ...` means 'not sufficiently', 'unsuccessfully'.
 - `dē-` means 'in reverse / anti-'. `dēNoy` can have a meaning of 'eliminating the result of `Ny`', often forming the antonym of `Ny`.
 - `rē-` means 'repeated'.
 - `rä-` means 'backwards'. 
